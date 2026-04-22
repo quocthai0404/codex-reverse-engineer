@@ -3,6 +3,9 @@ app.asar
 logs_snapshot_readonly/
 logs_snapshot_auth.sqlite
 asar_extract/
+app_asar_extract/*.js
+codex_*_report.json
+codex_*.py
 codex_backfill_reset_backup_*/
 codex_chat_rebuild_backup_*/
 codex_home_backup_before_old_overlay_*/
