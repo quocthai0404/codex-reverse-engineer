@@ -1,0 +1,2203 @@
+{
+  "relativePath": "comments-collab-store-CaMLpxiK.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/comments-collab-store-CaMLpxiK.js",
+  "hash": "eed45ecfad27cc4503cdda4b519a184f0a8600fb00d70212efd0bafcff97b13e",
+  "size": 333797,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 5920 low-signal rename candidates before batching",
+    "llm_note: Renames are conservative and based only on provided member/literal hints, without assuming unavailable call-site semantics.",
+    "llm_note: Skipped many function-level candidates (e.g., wt, Fn, In, q, J) due insufficient semantic evidence for safe naming.",
+    "llm_note: No stable exported API names or string protocol markers were changed.",
+    "llm_note: Renames are conservative and localized to non-export-stable bindings only.",
+    "llm_note: Several geometry temporaries are intentionally prefixed with `tmp` to avoid overcommitting to a specific semantic role.",
+    "llm_note: No string protocol markers or import/export API names were renamed.",
+    "llm_note: Renames are conservative and local; no exported API names or protocol strings were changed.",
+    "llm_note: Several style-object pairs (e.g., n@1828 and r@1829) are ambiguous without full AST flow; names chosen to reflect likely merge direction.",
+    "llm_note: The module summary is inferred from sampled bindings and string hints; the full file likely includes additional unrelated helpers.",
+    "llm_note: Renames are conservative and scoped to listed bindings only.",
+    "llm_note: No exported API names or protocol/string markers were changed.",
+    "llm_note: For `k`/`A`, names remain tentative due to ambiguous surrounding control flow.",
+    "llm_note: Renames are conservative and scoped to local bindings only.",
+    "llm_note: No exported API names or protocol/string markers were renamed.",
+    "llm_note: Several names (e.g., chartConfig vs chartData) are intentionally generic due to limited surrounding code context.",
+    "llm_note: Renames are conservative and scoped to local bindings only.",
+    "llm_note: No stable exported API names or protocol/string markers were renamed.",
+    "llm_note: Where exact semantic role was uncertain, generic but descriptive names were chosen (e.g., v, cosTerm, frameInfo).",
+    "llm_note: Renames are conservative and limited to bindings with clear structural/member evidence.",
+    "llm_note: Skipped several ambiguous temporaries (e.g., vector/math locals and Jc(...) result at 13638:6) to avoid over-claiming intent.",
+    "llm_note: No exported API names or protocol-like string markers were renamed.",
+    "llm_note: Renames are conservative and local; no exported API names or protocol strings were changed.",
+    "llm_note: Several symbols are typed by usage patterns from Three.js-style classes; names avoid over-specific assumptions where evidence is partial.",
+    "llm_note: I skipped renaming z@15940:4 and B@15941:4 due to insufficient semantic evidence beyond 'called as function'.",
+    "llm_note: Repeated names like ctx/trendlineOptions are in separate scopes and are intentionally consistent.",
+    "llm_note: No exported API names or string protocol markers were renamed.",
+    "llm_note: Renames are conservative and local; no exported API names or protocol/string markers were changed.",
+    "llm_note: Repeated `ctx` naming is intentional across different function scopes where the parameter is clearly a CanvasRenderingContext2D-like object.",
+    "llm_note: Some semantic names (e.g., `legendItem`, `radarLayout`) are inferred from member usage and may be adjusted after full-function review.",
+    "llm_note: Renames are conservative and limited to local bindings in provided dossiers.",
+    "llm_note: No exported API names or protocol/string markers were renamed.",
+    "llm_note: `ctx` and `plotRect/plotBounds` are repeated intentionally across independent scopes for readability.",
+    "llm_note: Renames are conservative and based only on observed member usage patterns.",
+    "llm_note: No exported API names or protocol strings were renamed.",
+    "llm_note: For ambiguous geometry variables, neutral names (rect/layoutRect/contentRect) were preferred over domain-specific guesses."
+  ],
+  "moduleSummary": "This module appears to combine chart rendering/layout logic (including box/whisker-style geometry, canvas drawing helpers, theme/style resolution, legend/title/layout handling, and trendline config access) with a collaboration-facing comments integration path. The scoped class-method parameter at 20583 is most likely a collaboration context/service object used to read/apply comments via local transactions at a workspace/root boundary.",
+  "interestingStrings": [
+    "./linear-HF6Q3h6E.js",
+    "./ordinal-CKesWtne.js",
+    "./min-DnKeVSl_.js",
+    "./band-C1ZabCVI.js",
+    "./string-C0UcCJF8.js",
+    "./path-YQDbu8e7.js",
+    "./defaultLocale--qCljKnP.js",
+    "./treemap-BPRysptW.js",
+    "./init-C9xlLIAu.js",
+    "./Tableau10-CoasLrak.js",
+    "./arc-DGZn5-AR.js",
+    "./array-BqYdCIE6.js",
+    "./monotone-BjQ5pSqN.js",
+    "./line-DC3u1Ihu.js",
+    "./pie-CeOB3DMq.js",
+    "./presentation-BWF2spxt.js",
+    "./comments-BL219IPZ.js",
+    "function",
+    "object",
+    "string",
+    "nextto",
+    "nextTo",
+    "nexttoaxis",
+    "next_to_axis",
+    "next-to-axis",
+    "high",
+    "low",
+    "none",
+    "proto",
+    "text",
+    "textStyle",
+    "deleted",
+    "boolean",
+    "visible",
+    "axisType",
+    "tickLabelInterval",
+    "tickLabelDistanceFromAxis",
+    "numberFormatCode",
+    "numberFormatSourceLinked",
+    "min",
+    "max",
+    "majorUnit",
+    "minorUnit",
+    "position",
+    "orientation",
+    "majorTickMark",
+    "minorTickMark",
+    "tickLabelPosition",
+    "crossBetween",
+    "crosses",
+    "crossesAt",
+    "crossValue",
+    "line",
+    "majorGridlines",
+    "minorGridlines",
+    "title",
+    "dataCallout",
+    "left",
+    "top",
+    "topright",
+    "top_right",
+    "top-right",
+    "topRight",
+    "right",
+    "bottom",
+    "Unsupported legend position:",
+    "legend.visible is not available without a chart host.",
+    "legend.visible must be a boolean.",
+    "ChartSeries.categories must be a string[] (e.g. ['2020','2021']). If you have a Range, pass range.values and flatten to 1D first.",
+    "Chart series at index",
+    "not found",
+    "number",
+    "y =",
+    "x +",
+    "ln(x) +",
+    "movingAverage",
+    "Moving average (period =",
+    "polynomial",
+    "R^2 =",
+    "logarithmic",
+    "Chart.categories must be a string[] (e.g. ['2020','2021']). If you have a Range, pass range.values and flatten to 1D first.",
+    "scatter",
+    "bubble",
+    "linear",
+    ".schemaVersion",
+    ".state.",
+    "meta",
+    "schemaVersion",
+    "workbookState",
+    "Carlito, Segoe UI, Helvetica, Arial, sans-serif",
+    "#666",
+    "Item",
+    "total",
+    "increase",
+    "decrease",
+    "__trendpad_before_",
+    "__trendpad_after_",
+    "bold",
+    "10px",
+    "center",
+    "middle",
+    "accent1",
+    "accent2",
+    "accent3",
+    "accent4",
+    "accent5",
+    "accent6",
+    "mapbox://mapbox.country-boundaries-v1",
+    "country_boundaries",
+    "map",
+    "#d6dbe1",
+    "#c1e4ff",
+    "#0f5aad",
+    "chart",
+    "granola-map-source-",
+    "granola-map-fill-",
+    "granola-map-outline-",
+    "vector",
+    "fill-color",
+    "fill-opacity",
+    "fill",
+    "source-layer",
+    "line-color",
+    "#ffffff",
+    "line-width",
+    "line-opacity",
+    "styledata",
+    "load",
+    "case",
+    "any",
+    "upcase",
+    "coalesce",
+    "get",
+    "name_en",
+    "name",
+    "iso_3166_1_alpha_2",
+    "iso_3166_1_alpha_3",
+    "transparent",
+    "rgba(0,0,0,0)",
+    "butt",
+    "bevel",
+    "miter",
+    "dots",
+    "horz",
+    "horzDashed",
+    "vert",
+    "vertDashed",
+    "cross",
+    "grid",
+    "check",
+    "trellis",
+    "confettiSmall",
+    "confettiLarge",
+    "horizontalBrick",
+    "diagonalBrick",
+    "solidDiamond",
+    "openDiamond",
+    "dottedDiamond",
+    "plaid",
+    "sphere",
+    "weave",
+    "divot",
+    "shingle",
+    "wave",
+    "zigZag",
+    "OffscreenCanvas API not available for pattern tiles.",
+    "repeat",
+    "root",
+    "#999999",
+    "Increase",
+    "#5b9bd5",
+    "Decrease",
+    "#ed7d31",
+    "Total",
+    "#a5a5a5",
+    "Slice",
+    "Series",
+    "legend-label",
+    "layout",
+    "#d0d0d0",
+    "legend",
+    "rgba(0, 0, 0, 0.12)",
+    "#fff",
+    "pie",
+    ".2~f",
+    "stacked",
+    "percent",
+    "clustered",
+    "bar-horizontal",
+    "datacallout",
+    "inbase",
+    "inend",
+    "outend",
+    "#b0b0b0",
+    "bar-vertical",
+    "srgb",
+    "srgb-linear",
+    "00.01.02.03.04.05.06.07.08.09.0a.0b.0c.0d.0e.0f.10.11.12.13.14.15.16.17.18.19.1a.1b.1c.1d.1e.1f.20.21.22.23.24.25.26.27.28.29.2a.2b.2c.2d.2e.2f.30.31.32.33.34.35.36.37.38.39.3a.3b.3c.3d.3e.3f.40.41.42.43.44.45.46.47.48.49.4a.4b.4c.4d.4e.4f.50.51.52.53.54.55.56.57.58.59.5a.5b.5c.5d.5e.5f.60.61.62.63.64.65.66.67.68.69.6a.6b.6c.6d.6e.6f.70.71.72.73.74.75.76.77.78.79.7a.7b.7c.7d.7e.7f.80.81.82.83.84.85.86.87.88.89.8a.8b.8c.8d.8e.8f.90.91.92.93.94.95.96.97.98.99.9a.9b.9c.9d.9e.9f.a0.a1.a2.a3.a4.a5.a6.a7.a8.a9.aa.ab.ac.ad.ae.af.b0.b1.b2.b3.b4.b5.b6.b7.b8.b9.ba.bb.bc.bd.be.bf.c0.c1.c2.c3.c4.c5.c6.c7.c8.c9.ca.cb.cc.cd.ce.cf.d0.d1.d2.d3.d4.d5.d6.d7.d8.d9.da.db.dc.dd.de.df.e0.e1.e2.e3.e4.e5.e6.e7.e8.e9.ea.eb.ec.ed.ee.ef.f0.f1.f2.f3.f4.f5.f6.f7.f8.f9.fa.fb.fc.fd.fe.ff",
+    "XYX",
+    "YZY"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "M@28:8",
+      "oldName": "M",
+      "newName": "presentationPatternType",
+      "reason": "Imported namespace is used via PATTERN_TYPE_* members, indicating a pattern-type enum/object from presentation definitions.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "P@31:8",
+      "oldName": "P",
+      "newName": "presentationDataLabelPosition",
+      "reason": "Referenced through DATA_LABEL_POSITION_* members, strongly indicating a data-label-position enum/object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "I@34:8",
+      "oldName": "I",
+      "newName": "presentationLegendPosition",
+      "reason": "Referenced via LEGEND_POSITION_* members, consistent with legend placement enum/object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "se@44:8",
+      "oldName": "se",
+      "newName": "presentationLineStyle",
+      "reason": "Used with LINE_STYLE_* members, indicating a line-style enum/object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "V@45:8",
+      "oldName": "V",
+      "newName": "presentationTrendlineType",
+      "reason": "Used through TRENDLINE_TYPE_* members, indicating trendline-type enum/object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "H@48:8",
+      "oldName": "H",
+      "newName": "presentationChartType",
+      "reason": "Used via CHART_TYPE_* members, indicating chart-type enum/object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "Vo@8652:4",
+      "oldName": "Vo",
+      "newName": "colorSpaceConverters",
+      "reason": "Object exposes colorSpaceToWorking, workingColorSpace, and workingToColorSpace; this matches color-space conversion helpers.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "ts@9692:2",
+      "oldName": "ts",
+      "newName": "tempVectorA",
+      "reason": "Vector-like temporary with methods fromArray/fromBufferAttribute/applyMatrix4/distanceToSquared suggests reusable temp vector.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "os@9697:2",
+      "oldName": "os",
+      "newName": "tempVectorB",
+      "reason": "Vector temporary used with subVectors and x/y/z component access.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "ss@9698:2",
+      "oldName": "ss",
+      "newName": "tempVectorC",
+      "reason": "Second vector temporary near other vector math locals, also used with subVectors and x/y/z.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "vs@9822:2",
+      "oldName": "vs",
+      "newName": "tempVectorD",
+      "reason": "Vector-like temp used with subVectors/copy/distanceToSquared/dot in geometry math.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "xs@9825:2",
+      "oldName": "xs",
+      "newName": "tmpEdgeVector",
+      "reason": "Used with vector ops (`copy`, `subVectors`, `dot`, `lengthSq`), consistent with a temporary edge/direction vector.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "js@10863:2",
+      "oldName": "js",
+      "newName": "tmpCrossVector",
+      "reason": "Uses `crossVectors`, `normalize`, and component access, indicating a temporary cross-product vector.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "Ns@10865:2",
+      "oldName": "Ns",
+      "newName": "tmpDirectionVector",
+      "reason": "Uses `subVectors`, `normalize`, `lengthSq`, and xyz components, suggesting a temporary direction/offset vector.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "Vs@11059:2",
+      "oldName": "Vs",
+      "newName": "tmpLookAtMatrix",
+      "reason": "Matrix-like operations (`lookAt`, `extractRotation`, `multiply`, `copy`) suggest a temporary orientation matrix.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "yc@12243:2",
+      "oldName": "yc",
+      "newName": "tmpColor",
+      "reason": "Carries `r/g/b` and `copy`, clearly a temporary color object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "Z@12681:2",
+      "oldName": "Z",
+      "newName": "tmpVertexVector",
+      "reason": "Reads from buffer attributes and applies matrix/normal/direction transforms, matching a temporary vertex vector.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "Ac@12906:2",
+      "oldName": "Ac",
+      "newName": "tmpTransformMatrix",
+      "reason": "Built via rotation/translation/scale constructors, indicating a reusable temporary transform matrix.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "Nc@12909:2",
+      "oldName": "Nc",
+      "newName": "tmpBoundingBox",
+      "reason": "Uses `min/max`, `expandByPoint`, `getCenter`, and buffer attribute reads, consistent with a temporary bounding box.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "Q@12911:2",
+      "oldName": "Q",
+      "newName": "tmpNormalVector",
+      "reason": "Combines vectors from attributes and normalizes xyz, typical temporary normal accumulation.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "$c@13825:2",
+      "oldName": "$c",
+      "newName": "tmpTransformedVector",
+      "reason": "Reads attribute data then applies matrix/normal transforms and direction conversion.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "r@303:21",
+      "oldName": "r",
+      "newName": "node",
+      "reason": "Has `children`, `depth`, and layout coordinates, indicating iteration over hierarchy nodes.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "i@390:11",
+      "oldName": "i",
+      "newName": "stackConfig",
+      "reason": "Contains `keys`, `value`, `order`, `offset`, matching stack-series configuration shape.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@466:8",
+      "oldName": "e",
+      "newName": "fillStyleSpec",
+      "reason": "Properties (`color`, `gradientStops`, `gradientKind`, `pattern`, `imageReference`) indicate fill/style spec input.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@482:8",
+      "oldName": "e",
+      "newName": "textStyleSpec",
+      "reason": "Font/alignment/inset/rotation properties clearly represent text style settings.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@584:16",
+      "oldName": "e",
+      "newName": "axisOptions",
+      "reason": "Includes axis-specific fields (`position`, tick marks, `crossBetween`, `crosses`).",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@795:10",
+      "oldName": "e",
+      "newName": "axisModel",
+      "reason": "Aggregates axis title, number format, range, units, and line/text styles.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@969:10",
+      "oldName": "e",
+      "newName": "barSeriesOptions",
+      "reason": "Fields (`gapWidth`, `gapDepth`, `overlap`, `bar3dShape`, `grouping`) map to bar/column series settings.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@1004:10",
+      "oldName": "e",
+      "newName": "boxWhiskerOptions",
+      "reason": "Flags like `showMeanLine`, `showOutliers`, `quartileMethod` indicate box-and-whisker series options.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@1324:10",
+      "oldName": "e",
+      "newName": "dataLabelOptions",
+      "reason": "Includes `position`, `overlay`, `textStyle`, `fill`, `stroke`, matching data-label rendering options.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@1388:16",
+      "oldName": "e",
+      "newName": "geoSeriesOptions",
+      "reason": "Parameter members (mapArea, projection, labelLayout, dataLevel) indicate geographic/map series configuration.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "i@1437:8",
+      "oldName": "i",
+      "newName": "normalizedGeoOptions",
+      "reason": "Local object extends geo-related options and includes visibility toggles like showUnknown/onlyRegionsWithData.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "a@1601:8",
+      "oldName": "a",
+      "newName": "dataLabelOptions",
+      "reason": "Contains label fields (text, position, showValue/showPercent, textStyle, fill).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "i@1875:10",
+      "oldName": "i",
+      "newName": "richTextOptions",
+      "reason": "Includes text, number formatting, manualLayout, textStyle, fill/stroke.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@1996:8",
+      "oldName": "n",
+      "newName": "trendlineLabelOptions",
+      "reason": "Carries trendline-related metadata plus label/stroke/displayEquation/displayRSquared.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@2025:11",
+      "oldName": "t",
+      "newName": "trendlineInput",
+      "reason": "Method parameter with polynomial/movingAverage/forecast/intercept/display flags and line/stroke.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "n@2026:10",
+      "oldName": "n",
+      "newName": "normalizedTrendline",
+      "reason": "Derived local object with type + trendline properties from input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@2059:12",
+      "oldName": "e",
+      "newName": "sourceTextOptions",
+      "reason": "Function parameter appears as source rich text object including textRuns.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "t@2059:15",
+      "oldName": "t",
+      "newName": "targetTextOptions",
+      "reason": "Second parameter has same text option shape and likely receives merged/copied values.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "e@2401:18",
+      "oldName": "e",
+      "newName": "lineEndStyleOptions",
+      "reason": "Members type/value/endStyle/line suggest line ending style configuration.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@2796:12",
+      "oldName": "e",
+      "newName": "trendlineSeries",
+      "reason": "Parameter includes points plus forecast/order/intercept/display equation options.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "n@2798:4",
+      "oldName": "n",
+      "newName": "validPoints",
+      "reason": "Initialized from filter and later length/map are used.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "u@2861:6",
+      "oldName": "u",
+      "newName": "regressionResult",
+      "reason": "Object contains evalY/equation/rSquared and is produced by a computation call.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@3262:21",
+      "oldName": "e",
+      "newName": "trendlineOptions",
+      "reason": "Arrow parameter is a compact trendline option shape.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "E@3315:10",
+      "oldName": "E",
+      "newName": "chartStyleOptions",
+      "reason": "Large local object with title/dataTable/dataLabels/chartFill/chartLine/plotArea styling fields.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@3380:16",
+      "oldName": "e",
+      "newName": "collabStoreAdapter",
+      "reason": "Parameter exposes root/prefix/schemaVersion and snapshot/transaction/collab-origin adapter methods.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@3563:12",
+      "oldName": "e",
+      "newName": "chartSpec",
+      "reason": "Function parameter includes type, per-series options, and series list.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@3684:12",
+      "oldName": "e",
+      "newName": "categoryChartData",
+      "reason": "Parameter has categories, series, type, and barOptions.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "t@3684:15",
+      "oldName": "t",
+      "newName": "plotRect",
+      "reason": "Parameter members x/y/width/height indicate drawing rectangle.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@3921:11",
+      "oldName": "t",
+      "newName": "ctx",
+      "reason": "Used with save/translate/rotate/fillText/restore; canonical canvas 2D context usage.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@4073:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Heavily used canvas context methods/properties (beginPath, lineTo, stroke, measureText, font).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@4073:15",
+      "oldName": "t",
+      "newName": "chartData",
+      "reason": "Second parameter contains categories/series/xAxis/yAxis and is consumed by drawing routine.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "r@4073:21",
+      "oldName": "r",
+      "newName": "rect",
+      "reason": "Parameter is used via `x`, `y`, `width`, and `height`, matching a rectangle/bounds object.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "l@4082:6",
+      "oldName": "l",
+      "newName": "resolvedStyle",
+      "reason": "Initialized from a helper call and carries style fields (`lineColor`, `textColor`, `gridLineColor`, `fontSize`).",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "E@4178:4",
+      "oldName": "E",
+      "newName": "axisGridOptions",
+      "reason": "Contains axis/grid toggles like `majorTickMark`, `minorGridlines`, and `majorGridlines`.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@4288:15",
+      "oldName": "t",
+      "newName": "bounds",
+      "reason": "Function parameter exposing `x`, `y`, `width`, `height`, suggesting bounds/rect input.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "a@4342:6",
+      "oldName": "a",
+      "newName": "mapInstance",
+      "reason": "Uses Mapbox-like methods (`getSource`, `addSource`, `getLayer`, `addLayer`, `setPaintProperty`, `jumpTo`).",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "h@4479:4",
+      "oldName": "h",
+      "newName": "sortedItems",
+      "reason": "Derived from `sort` and then iterated/validated via `forEach`/`every`.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "j@4540:4",
+      "oldName": "j",
+      "newName": "sortedItems",
+      "reason": "Same behavioral pattern as another sorted collection (`sort`, `forEach`, `every`).",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@4576:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canonical CanvasRenderingContext2D stroke/path APIs.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4624:11",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas fill/path APIs (`fillStyle`, `fillRect`, `arc`, `fill`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4639:14",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas stroke/path APIs (`strokeStyle`, `lineWidth`, `moveTo`, `lineTo`, `stroke`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4653:17",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context operations with fill/stroke styles and path drawing methods.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4668:17",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context operations with fill/stroke styles and path drawing methods.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4688:22",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Heavy use of 2D context methods (`fillRect`, `beginPath`, `moveTo`, `lineTo`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4714:20",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Heavy use of 2D context methods (`fillRect`, `beginPath`, `moveTo`, `lineTo`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4738:19",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas fill path methods (`beginPath`, `moveTo`, `lineTo`, `closePath`, `fill`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4752:18",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas fill/stroke properties and line path methods.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4772:20",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas arc/fill primitives typical of a 2D rendering context.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4808:13",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas arc/fill primitives typical of a 2D rendering context.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4825:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses combined fill/stroke arc drawing on CanvasRenderingContext2D.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4841:14",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses combined fill/stroke arc drawing on CanvasRenderingContext2D.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4856:11",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas path APIs including `bezierCurveTo` for symbol drawing.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@4869:13",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas stroke/fill path operations (`moveTo`, `lineTo`, `stroke`).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "j@5227:4",
+      "oldName": "j",
+      "newName": "patternCanvas",
+      "reason": "Created via helper call, has width/height, and getContext access; likely an intermediate canvas for pattern generation.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "N@5228:4",
+      "oldName": "N",
+      "newName": "patternCtx",
+      "reason": "Obtained from getContext and used with canvas 2D methods/properties (createPattern, save/restore, translate/rotate, fillRect).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@5244:18",
+      "oldName": "n",
+      "newName": "fillSpec",
+      "reason": "Parameter carries type/gradientKind/gradientStops/pattern/color fields, consistent with a fill style descriptor.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@5314:12",
+      "oldName": "e",
+      "newName": "layoutNode",
+      "reason": "Has x0/y0/x1/y1 plus data/parent/value/depth, matching hierarchical layout node structure.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@5341:12",
+      "oldName": "e",
+      "newName": "treemapNode",
+      "reason": "Uses data/depth with rectangle bounds x0/y0/x1/y1, consistent with treemap node handling.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "s@5443:4",
+      "oldName": "s",
+      "newName": "valueScale",
+      "reason": "Initialized from range() and then used with domain(), consistent with a continuous scale.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "n@5577:6",
+      "oldName": "n",
+      "newName": "seriesEntry",
+      "reason": "Object-like usage with categories/values/valuesFormatCode/name suggests a single series descriptor.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "o@5611:6",
+      "oldName": "o",
+      "newName": "legendLabels",
+      "reason": "Derived helper result containing minLabel/maxLabel/seriesName, likely label metadata for legend/range display.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "e@5761:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Extensive 2D canvas API usage (save/restore/font/path/fill/stroke/globalAlpha).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@5761:15",
+      "oldName": "t",
+      "newName": "chartConfig",
+      "reason": "Carries series/legend/type, indicating chart configuration/data container.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "n@5761:18",
+      "oldName": "n",
+      "newName": "plotRect",
+      "reason": "Contains x/y/width/height and is used as drawing bounds.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@5838:15",
+      "oldName": "n",
+      "newName": "legendItem",
+      "reason": "Includes seriesIndex/pointIndex/label/fillColor, typical of legend entry metadata.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@5971:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas APIs for gradients, text measurement/alignment, fill/stroke rectangles, and labels.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "n@5971:18",
+      "oldName": "n",
+      "newName": "boundsRect",
+      "reason": "x/y/width/height parameter used as rectangular render bounds.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "c@5972:6",
+      "oldName": "c",
+      "newName": "rampLabels",
+      "reason": "Helper output includes minLabel/maxLabel/seriesName/rampStart/rampEnd, matching gradient ramp annotation metadata.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "a@6065:6",
+      "oldName": "a",
+      "newName": "cellRect",
+      "reason": "Frequently manipulated as x/y/width/height unit during rendering; likely per-cell/per-item rectangle.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@6205:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas drawing context operations (save/translate/fill/stroke/lineJoin/restore).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@6205:15",
+      "oldName": "t",
+      "newName": "pieChartConfig",
+      "reason": "Contains series/type and pie/doughnut options plus categories; specific to pie-family chart rendering.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "o@6206:6",
+      "oldName": "o",
+      "newName": "seriesEntry",
+      "reason": "Has values/categories/name fields, consistent with one series payload.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "n@6227:18",
+      "oldName": "n",
+      "newName": "arcDatum",
+      "reason": "Includes startAngle/endAngle/index/value, matching pie/doughnut arc data.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@6337:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context methods/properties for line/text/paint operations.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@6337:15",
+      "oldName": "t",
+      "newName": "cartesianConfig",
+      "reason": "Contains categories/series/xAxis/yAxis for Cartesian chart rendering.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "r@6337:21",
+      "oldName": "r",
+      "newName": "chartRect",
+      "reason": "x/y/width/height parameter used as chart-area rectangle.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "r@6420:4",
+      "oldName": "r",
+      "newName": "filteredSeries",
+      "reason": "Initialized via filter and then used with length/forEach/map, indicating a filtered series collection.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@6492:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Parameter is used with CanvasRenderingContext2D-style methods/properties (beginPath, moveTo, arcTo, fillStyle, strokeStyle).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "c@6494:4",
+      "oldName": "c",
+      "newName": "segmentContext",
+      "reason": "Initialized from Oa(...) and carries categories/mode/visibleSeries/segmentsByCategory.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "c@6538:15",
+      "oldName": "c",
+      "newName": "segment",
+      "reason": "Arrow parameter has segment-like fields (seriesIndex, valueRaw, start, end).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "S@6547:8",
+      "oldName": "S",
+      "newName": "minValue",
+      "reason": "Initialized via min(...) call.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "C@6548:8",
+      "oldName": "C",
+      "newName": "maxValue",
+      "reason": "Initialized via max(...) call.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@6660:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas text/drawing context usage (font, textBaseline, measureText, globalAlpha, drawing path methods).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "h@6673:4",
+      "oldName": "h",
+      "newName": "bounds",
+      "reason": "Object-like usage with x/y/width/height indicates rectangle bounds.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@6757:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas path/fill/stroke method usage matches 2D context.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "c@6761:4",
+      "oldName": "c",
+      "newName": "segmentContext",
+      "reason": "Same Oa(...) pattern with categories/mode/visibleSeries/segmentsByCategory.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "c@6804:16",
+      "oldName": "c",
+      "newName": "segment",
+      "reason": "Parameter fields indicate a data segment/range entry.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "w@6815:8",
+      "oldName": "w",
+      "newName": "minValue",
+      "reason": "Initialized with min(...) in local aggregation logic.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "M@6867:10",
+      "oldName": "M",
+      "newName": "labelOptions",
+      "reason": "Result from ja(...) exposes show/text/position/positionName/textStyle fields.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@7717:10",
+      "oldName": "e",
+      "newName": "quaternionLike",
+      "reason": "Parameter has _x/_y/_z/_w fields, typical quaternion-shaped object.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@8562:25",
+      "oldName": "e",
+      "newName": "color",
+      "reason": "Uses r/g/b channels and applyMatrix3, consistent with color transformation.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@8663:22",
+      "oldName": "e",
+      "newName": "imageSource",
+      "reason": "Parameter contains src/width/height, consistent with image-like source.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@8679:24",
+      "oldName": "e",
+      "newName": "imageData",
+      "reason": "Fields width/height/data strongly match ImageData shape.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@8726:10",
+      "oldName": "t",
+      "newName": "frameInfo",
+      "reason": "Contains videoWidth/videoHeight/displayWidth/displayHeight/width/height/depth metadata.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@8867:9",
+      "oldName": "e",
+      "newName": "texture",
+      "reason": "Parameter fields (mapping, wrapS/wrapT, magFilter/minFilter, anisotropy, mipmaps) match texture object.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@8966:16",
+      "oldName": "e",
+      "newName": "uv",
+      "reason": "2D coordinate with x/y and applyMatrix3 suggests UV vector.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@9381:16",
+      "oldName": "e",
+      "newName": "vec4",
+      "reason": "Parameter carries x/y/z/w components in class math method.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@9506:19",
+      "oldName": "e",
+      "newName": "object3D",
+      "reason": "Uses updateWorldMatrix, matrixWorld, geometry, children, mesh checks; fits 3D scene object input.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "d@9961:8",
+      "oldName": "d",
+      "newName": "tempVec3",
+      "reason": "Local mutable value with x/y/z fields likely temporary vector storage.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@10160:26",
+      "oldName": "e",
+      "newName": "euler",
+      "reason": "Parameter has x/y/z/order fields, matching Euler rotation representation.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "a@10165:8",
+      "oldName": "a",
+      "newName": "cosTerm",
+      "reason": "Local initialized from cos(...); generic trig-term name is safest without full expression context.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@11228:8",
+      "oldName": "e",
+      "newName": "childObject",
+      "reason": "Parameter is checked via isObject3D and participates in parent/removeFromParent/dispatchEvent child-management flow.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@11277:11",
+      "oldName": "e",
+      "newName": "childObject",
+      "reason": "Parameter is re-parented/transformed (parent, applyMatrix4, removeFromParent, updateWorldMatrix, dispatchEvent), matching attach/add child object behavior.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@11395:11",
+      "oldName": "e",
+      "newName": "meta",
+      "reason": "Parameter contains serialization registries (geometries, shapes, skeletons, materials, animations, textures, images, nodes).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@11397:8",
+      "oldName": "n",
+      "newName": "output",
+      "reason": "Local aggregates metadata plus geometries/materials/textures/images/shapes/skeletons/animations/nodes/object, consistent with final serialized output object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "r@11414:10",
+      "oldName": "r",
+      "newName": "objectData",
+      "reason": "Local carries serialized object-level fields like uuid/type/name/shadow/visibility/renderOrder/userData/layers.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@11550:9",
+      "oldName": "e",
+      "newName": "sourceObject",
+      "reason": "Parameter exposes transform/state fields (up, position, rotation, quaternion, scale, matrix, matrixWorld, matrixAutoUpdate), indicating source object for copy/serialization.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@12343:10",
+      "oldName": "n",
+      "newName": "materialData",
+      "reason": "Local holds serialized material properties (color, roughness, metalness, sheen, emissive, etc.) alongside uuid/type/name.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@12567:9",
+      "oldName": "e",
+      "newName": "material",
+      "reason": "Parameter includes core material config fields (blending, side, vertexColors, opacity, transparent, blend factors/equations).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@12656:9",
+      "oldName": "e",
+      "newName": "material",
+      "reason": "Parameter includes texture/map-related material fields (map, lightMap, aoMap, specularMap, alphaMap, envMap, envMapRotation).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@12720:9",
+      "oldName": "e",
+      "newName": "attribute",
+      "reason": "Parameter matches BufferAttribute shape (array, itemSize, count, normalized, usage, gpuType).",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@13292:17",
+      "oldName": "e",
+      "newName": "attribute",
+      "reason": "Function parameter is treated as (interleaved) buffer attribute with array/itemSize/normalized/data/offset fields.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@13396:9",
+      "oldName": "e",
+      "newName": "geometry",
+      "reason": "Parameter has canonical geometry fields (index, attributes, morphAttributes, groups, bounding volumes, drawRange, userData).",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@13465:9",
+      "oldName": "e",
+      "newName": "mesh",
+      "reason": "Parameter combines geometry/material with morphTargetInfluences/morphTargetDictionary, matching mesh-like serialization source.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "D@13698:10",
+      "oldName": "D",
+      "newName": "tempVec3",
+      "reason": "Used through x/y/z members as a reusable 3D vector-like temporary.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "t@13732:20",
+      "oldName": "t",
+      "newName": "boxParams",
+      "reason": "Parameter fields match box geometry options (width/height/depth and segment counts).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@14032:9",
+      "oldName": "e",
+      "newName": "pointsMaterialParams",
+      "reason": "Fields align with points/sprite material options (sizeAttenuation, map, alphaMap, fog).",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@14080:12",
+      "oldName": "e",
+      "newName": "raycaster",
+      "reason": "Contains camera/ray/near/far members, matching raycasting input.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@14158:9",
+      "oldName": "e",
+      "newName": "lineMaterialParams",
+      "reason": "Fields include linewidth/linecap/linejoin/color/map/fog, typical line material configuration.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@14217:10",
+      "oldName": "n",
+      "newName": "geometry",
+      "reason": "Accesses drawRange, boundingSphere, index, attributes, and computeBoundingSphere().",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@14422:20",
+      "oldName": "t",
+      "newName": "cylinderParams",
+      "reason": "Parameter keys match cylinder/cone geometry settings.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@14476:9",
+      "oldName": "e",
+      "newName": "standardMaterialParams",
+      "reason": "Includes roughness/metalness/lightMap/aoMap/emissive fields typical of standard material params.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@14605:9",
+      "oldName": "e",
+      "newName": "physicalMaterialParams",
+      "reason": "Contains clearcoat/anisotropy/dispersion-related fields characteristic of physical material params.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@14843:18",
+      "oldName": "e",
+      "newName": "trackLike",
+      "reason": "Uses constructor/name/times/values/getInterpolation/ValueTypeName, consistent with keyframe-track-like object.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@14994:8",
+      "oldName": "t",
+      "newName": "valuesCopy",
+      "reason": "Also produced by slice alongside times and value-size computations.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "n@14995:8",
+      "oldName": "n",
+      "newName": "valueSize",
+      "reason": "Initialized from getValueSize() call.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "r@15115:10",
+      "oldName": "r",
+      "newName": "managerCallbacks",
+      "reason": "Holds onStart/onProgress/onLoad/onError callback set.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@15393:10",
+      "oldName": "t",
+      "newName": "targetObject",
+      "reason": "Interacts with material/skeleton/geometry/morphTargetDictionary and object predicates.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "n@15394:8",
+      "oldName": "n",
+      "newName": "parsedTrackPath",
+      "reason": "Contains objectName/propertyName/propertyIndex/nodeName/objectIndex fields from path parsing.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "l@15672:6",
+      "oldName": "l",
+      "newName": "textCanvas",
+      "reason": "Has width/height and getContext usage, indicating a canvas used for text rendering.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "u@15673:4",
+      "oldName": "u",
+      "newName": "textContext2d",
+      "reason": "Initialized from getContext and uses font/measureText/fillText/clearRect APIs.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "n@15699:18",
+      "oldName": "n",
+      "newName": "bounds",
+      "reason": "Parameter has width/height/x/y fields, likely rectangular bounds input.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "a@15700:6",
+      "oldName": "a",
+      "newName": "maxDimension",
+      "reason": "Initialized from Math.max-style call in width/height context.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "s@15718:6",
+      "oldName": "s",
+      "newName": "categorySegments",
+      "reason": "Result includes categories/mode/visibleSeries/segmentsByCategory.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "c@15896:4",
+      "oldName": "c",
+      "newName": "renderer",
+      "reason": "Uses renderer viewport/scissor getters/setters and render().",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "l@15897:4",
+      "oldName": "l",
+      "newName": "camera",
+      "reason": "Manipulates aspect/fov/near/far/lookAt/updateProjectionMatrix and matrix data.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "ve@16110:6",
+      "oldName": "ve",
+      "newName": "tempClonedVec3",
+      "reason": "Initialized via clone() and used as a temporary Vector3 with x/y/z access.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "Ce@16118:4",
+      "oldName": "Ce",
+      "newName": "tempTargetVec3",
+      "reason": "Mutable Vector3-like value with set()/clone(), likely reused target vector.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "je@16132:4",
+      "oldName": "je",
+      "newName": "scaledDirectionVec3",
+      "reason": "Uses multiplyScalar() and length with x/y/z, indicating a scaled direction vector.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "Fe@16141:6",
+      "oldName": "Fe",
+      "newName": "normalizedCrossVec3",
+      "reason": "Initialized from crossVectors() and normalized via lengthSq()/normalize().",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@16306:6",
+      "oldName": "n",
+      "newName": "renderer",
+      "reason": "Uses renderer APIs: get/setViewport, get/setScissor, get/setScissorTest, render.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "r@16307:4",
+      "oldName": "r",
+      "newName": "camera",
+      "reason": "Has camera properties/methods: fov, aspect, near/far, lookAt, projection/matrix updates.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "f@16319:6",
+      "oldName": "f",
+      "newName": "tempClonedVec3",
+      "reason": "Clone()-initialized Vector3 temporary with x/y/z fields.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "g@16324:4",
+      "oldName": "g",
+      "newName": "tempTargetVec3",
+      "reason": "Mutable Vector3 helper with set()/clone().",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "w@16338:4",
+      "oldName": "w",
+      "newName": "scaledDirectionVec3",
+      "reason": "Vector3 value used with multiplyScalar() and length.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "k@16347:6",
+      "oldName": "k",
+      "newName": "normalizedCrossVec3",
+      "reason": "Cross-product vector normalized with lengthSq()/normalize().",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "r@16437:4",
+      "oldName": "r",
+      "newName": "filteredItems",
+      "reason": "Result of filter() then iterated/mapped; generic filtered collection.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@16576:15",
+      "oldName": "t",
+      "newName": "rect",
+      "reason": "Parameter exposes x/y/w/h rectangle-like shape.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@16588:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas 2D drawing context methods/properties: save, fillStyle, rect, fill, stroke, restore.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "a@16590:6",
+      "oldName": "a",
+      "newName": "textLayout",
+      "reason": "Computed object with manualLayout, paragraphs, resolvedStyle from layout helper call.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "o@16592:6",
+      "oldName": "o",
+      "newName": "layoutBounds",
+      "reason": "Has width/height/x/y from secondary layout helper call.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "i@16644:26",
+      "oldName": "i",
+      "newName": "trendlineOptions",
+      "reason": "Parameter contains trendline configuration fields (type, order, period, intercept, display flags).",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "i@16722:26",
+      "oldName": "i",
+      "newName": "trendlineOptions",
+      "reason": "Same configuration shape as the similar arrow function in adjacent scope.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@16784:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context used for line path drawing (beginPath/moveTo/lineTo/stroke).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@16818:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context used for stroked line plus filled arc marker drawing.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "o@16823:8",
+      "oldName": "o",
+      "newName": "seriesStyle",
+      "reason": "Object includes stroke, marker, trendlines, errorBars and series-identifying fields.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "r@16908:12",
+      "oldName": "r",
+      "newName": "labelOptions",
+      "reason": "Result from helper with show/text/position/positionName/textStyle label-related fields.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "r@16942:4",
+      "oldName": "r",
+      "newName": "filteredItems",
+      "reason": "Initialized from a call and then used with filter/map/forEach/length, indicating a processed collection.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@17016:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas 2D context methods/properties (fillStyle, strokeStyle, beginPath, lineTo, fill, stroke).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@17128:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas drawing context based on save/restore, path operations, stroke style, and font usage.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@17128:15",
+      "oldName": "t",
+      "newName": "chartModel",
+      "reason": "Carries chart structure fields (xAxis, yAxis, radarOptions, series).",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "o@17129:6",
+      "oldName": "o",
+      "newName": "radarLayout",
+      "reason": "Computed object includes categories/visibleSeries/domain/layers and comes from helper call, consistent with radar layout derivation.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@17582:15",
+      "oldName": "t",
+      "newName": "chartModel",
+      "reason": "Contains categories, series, axes, and barOptions; acts as chart input model.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@17582:18",
+      "oldName": "n",
+      "newName": "plotRect",
+      "reason": "Uses x/y/width/height as a rectangular plotting region.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@17744:15",
+      "oldName": "t",
+      "newName": "bounds",
+      "reason": "Parameter is a rectangle-like structure with x/y/width/height.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "c@17840:4",
+      "oldName": "c",
+      "newName": "axisLayoutPlan",
+      "reason": "Contains axis deletion flags, label/title metrics, and yAxisPlan, indicating computed axis layout/planning output.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@17886:15",
+      "oldName": "t",
+      "newName": "bounds",
+      "reason": "Rectangular geometry argument (x/y/width/height).",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@17923:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Strong canvas context usage (fillRect, setLineDash, stroke, path ops, save/restore).",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "n@17923:18",
+      "oldName": "n",
+      "newName": "panelRect",
+      "reason": "Rectangle coordinates used for panel/background/border drawing.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "a@17924:6",
+      "oldName": "a",
+      "newName": "legendKeyStyle",
+      "reason": "Computed style object includes showLegendKey, fill, stroke, and textStyle.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@18014:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Used for clipping via beginPath/rect/clip with save/restore on canvas context.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@18044:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context drawing fill/stroke for a shape with save/restore.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@18044:15",
+      "oldName": "t",
+      "newName": "shapeRect",
+      "reason": "Shape geometry uses x/y/width/height and fill color/style.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@18055:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas text rendering context (textAlign, textBaseline, font, fillText) with clipping.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "t@18055:15",
+      "oldName": "t",
+      "newName": "legendItem",
+      "reason": "Includes name/value plus fill and bounds fields, consistent with legend row/item rendering.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@18126:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas text/clip drawing context with save/restore and fillText.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "e@18148:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Path-construction calls (moveTo/lineTo/quadraticCurveTo/closePath) indicate drawing context.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@18163:6",
+      "oldName": "t",
+      "newName": "rgbColor",
+      "reason": "Object has r/g/b channels and is used with rgb-related call.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@18252:12",
+      "oldName": "e",
+      "newName": "treemapNode",
+      "reason": "Has hierarchical + tiling fields (data, value, depth, x0/x1/y0/y1), typical treemap node shape.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "s@18365:4",
+      "oldName": "s",
+      "newName": "colorScale",
+      "reason": "Callable with domain/range methods, consistent with a d3-like scale function.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@18373:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas context methods save/translate/beginPath/fillStyle/fill/restore.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@18399:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses canvas context methods/properties (`save`, `font`, `fillStyle`, `fillText`, `restore`).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "n@18439:6",
+      "oldName": "n",
+      "newName": "rgbColor",
+      "reason": "Initialized via `rgb` call and accessed as `.r`, `.g`, `.b`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@18458:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Primary drawing parameter with line/text canvas operations.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "r@18458:21",
+      "oldName": "r",
+      "newName": "plotRect",
+      "reason": "Referenced via `x`, `y`, `width`, `height`, consistent with plotting bounds.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "s@18462:15",
+      "oldName": "s",
+      "newName": "primaryStyle",
+      "reason": "Style-like object containing `lineColor`, `textColor`, `gridLineColor`, `fontSize`.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "c@18463:15",
+      "oldName": "c",
+      "newName": "secondaryStyle",
+      "reason": "Second style object with same style fields as sibling binding.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@18695:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas draw context for stroked/filled arcs and markers.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "o@18701:30",
+      "oldName": "o",
+      "newName": "seriesOptions",
+      "reason": "Object parameter exposes `trendlines`, `errorBars`, `marker`, `name` for a data series.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "h@18797:10",
+      "oldName": "h",
+      "newName": "labelOptions",
+      "reason": "Derived config with `show`, `text`, `position`, `positionName`, `textStyle`.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@18812:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas context used for filled/stroked circular drawing.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "c@18821:15",
+      "oldName": "c",
+      "newName": "point",
+      "reason": "Param has point-like fields `x`, `y`, `size`, `idx`.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@19045:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas rectangle drawing (`rect`, `fill`, `stroke`) with style settings.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@19118:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas line drawing routine (`moveTo`, `lineTo`, `stroke`).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@19129:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Builds path (`arcTo`, `closePath`) and fills/strokes shape on canvas.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@19129:15",
+      "oldName": "t",
+      "newName": "segment",
+      "reason": "Contains `start`, `end`, `index`, `kind`, suggesting segment/range descriptor.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "u@19132:4",
+      "oldName": "u",
+      "newName": "minValue",
+      "reason": "Initialized from `min` call.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "d@19133:4",
+      "oldName": "d",
+      "newName": "maxValue",
+      "reason": "Initialized from `max` call.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@19175:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas text drawing context (`font`, `textAlign`, `fillText`).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "i@19175:24",
+      "oldName": "i",
+      "newName": "plotBounds",
+      "reason": "Uses layout bounds fields (`x`, `width`, `top`, `bottom`).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "s@19178:6",
+      "oldName": "s",
+      "newName": "labelConfig",
+      "reason": "Config object from `ja` with `show`, `text`, `position`, `textStyle`.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@19213:22",
+      "oldName": "n",
+      "newName": "waterfallDatum",
+      "reason": "Datum-like object with `category`, `value`, `cumulativeBefore`, `cumulativeAfter`, `kind`.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@19257:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "High-frequency canvas drawing parameter in this function scope.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "r@19257:21",
+      "oldName": "r",
+      "newName": "plotRect",
+      "reason": "Rectangular frame parameter with `x`, `y`, `width`, `height`.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "l@19261:4",
+      "oldName": "l",
+      "newName": "axisGridTextStyle",
+      "reason": "Similar style object as above, but also includes gridLineColor, suggesting axis+grid styling.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "e@19396:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses CanvasRenderingContext2D-like methods (save, beginPath, moveTo, fill, stroke).",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "t@19402:23",
+      "oldName": "t",
+      "newName": "datum",
+      "reason": "Carries per-item geometry/value fields (y0/y1/index/category/value and corner coordinates).",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "b@19639:10",
+      "oldName": "b",
+      "newName": "boxStats",
+      "reason": "Holds min/max/whiskerLow/whiskerHigh/outliers fields consistent with box-plot statistics.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@19703:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas path/arc/fill/stroke usage indicates drawing context parameter.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@19730:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Canvas rect/line drawing operations indicate rendering context.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@19730:15",
+      "oldName": "t",
+      "newName": "chartSpec",
+      "reason": "Accesses series/id and boxWhiskerOptions, suggesting chart-level spec/config.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "f@19747:24",
+      "oldName": "f",
+      "newName": "seriesPoint",
+      "reason": "Contains q1/q3/median/whiskers/outliers/mean and seriesIndex for one rendered item.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "k@19771:10",
+      "oldName": "k",
+      "newName": "shapeStyle",
+      "reason": "Derived style object with fillColor/strokeColor/strokeWidth.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@19922:12",
+      "oldName": "e",
+      "newName": "ctx",
+      "reason": "Uses fillRect/strokeRect/setLineDash/save/restore, clearly canvas context.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "n@19922:18",
+      "oldName": "n",
+      "newName": "rect",
+      "reason": "Has x/y/width/height fields and is used in rectangle drawing.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@19951:15",
+      "oldName": "t",
+      "newName": "rect",
+      "reason": "Carries x/y/width/height only, likely rectangle input.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "p@19974:6",
+      "oldName": "p",
+      "newName": "bounds",
+      "reason": "Initialized from helper and used with x/y/width/height geometry fields.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@20015:15",
+      "oldName": "t",
+      "newName": "chartConfig",
+      "reason": "High-level chart definition fields (type, options, categories, series, yAxis, legend/title settings).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@20015:18",
+      "oldName": "n",
+      "newName": "layoutRect",
+      "reason": "x/y/width/height region passed into main render/layout function.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "h@20038:4",
+      "oldName": "h",
+      "newName": "titleLayout",
+      "reason": "Includes text/layoutHeight/reserved fields from a layout helper.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "g@20039:4",
+      "oldName": "g",
+      "newName": "contentRect",
+      "reason": "Frequently used geometry object with x/y/width/height after layout adjustments.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@20231:32",
+      "oldName": "t",
+      "newName": "trendlineSpec",
+      "reason": "Fields type/order/period/forward/backward/intercept match trendline configuration.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "r@20553:21",
+      "oldName": "r",
+      "newName": "rect",
+      "reason": "Parameter shape is geometry-only (x/y/width/height).",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@20583:14",
+      "oldName": "e",
+      "newName": "collabContext",
+      "reason": "Exposes root/prefix and comment transaction APIs (runLocalTransaction, getCollabOrigins, readComments, applyComments).",
+      "confidence": 0.92
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "ec@11583:4",
+      "oldName": "ec",
+      "newName": "tmpTriangleNormal",
+      "reason": "Vector arithmetic with `subVectors`, `cross`, `dot` is typical of triangle-plane normal computations. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "$@15255:2",
+      "oldName": "$",
+      "newName": "propertyBindingUtils",
+      "reason": "References `parseTrackName`, `Composite`, and `prototype`, suggesting an internal animation/property-binding utility object. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "h@187:6",
+      "oldName": "h",
+      "newName": "pathSegments",
+      "reason": "Initialized from a call and manipulated via `length`, `pop`, `slice`, consistent with segment/token array processing. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "i@291:13",
+      "oldName": "i",
+      "newName": "rootNode",
+      "reason": "Carries layout fields (`x0/x1/y0/y1/height`) and `eachBefore`, typical hierarchy root input. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "e@830:12",
+      "oldName": "e",
+      "newName": "baseAxis",
+      "reason": "First parameter in an axis merge/compare-like function with axis fields and deletion flag. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "t@830:15",
+      "oldName": "t",
+      "newName": "nextAxis",
+      "reason": "Second parameter with overlapping axis properties, likely compared/merged against the first. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "n@1828:10",
+      "oldName": "n",
+      "newName": "baseTextStyle",
+      "reason": "One of two closely related style objects with font/fill/bold/italic/alignment fields. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "r@1829:10",
+      "oldName": "r",
+      "newName": "resolvedTextStyle",
+      "reason": "Companion style object with same shape; likely merged/resolved output. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "r@2691:4",
+      "oldName": "r",
+      "newName": "pointByXMap",
+      "reason": "Initialized via map call and has .map usage pattern consistent with lookup map of points. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "k@4254:6",
+      "oldName": "k",
+      "newName": "tallestLabelSpec",
+      "reason": "Object-like value with text/font/rotation fields and `height`; likely label spec selected by height. (low_confidence<0.7)",
+      "confidence": 0.6
+    },
+    {
+      "bindingId": "A@4255:4",
+      "oldName": "A",
+      "newName": "widestLabelSpec",
+      "reason": "Object-like value with text/font/rotation fields and `width`; likely label spec selected by width. (low_confidence<0.7)",
+      "confidence": 0.6
+    },
+    {
+      "bindingId": "y@5202:4",
+      "oldName": "y",
+      "newName": "canvasSurface",
+      "reason": "Initialized via call and then used with width/height and get-like initialization; likely a canvas-like surface object. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "e@7615:23",
+      "oldName": "e",
+      "newName": "v",
+      "reason": "Vector-like parameter with x/y/z and dot usage in class math method. (collision)",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "o@10166:8",
+      "oldName": "o",
+      "newName": "sinA",
+      "reason": "Initialized from sin(...) and used with neighboring trig temporaries. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "s@10167:8",
+      "oldName": "s",
+      "newName": "cosA",
+      "reason": "Initialized from cos(...) and paired with nearby sin/cos temporaries. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "c@10168:8",
+      "oldName": "c",
+      "newName": "sinB",
+      "reason": "Initialized from sin(...) as part of a trig temporary group. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "l@10169:8",
+      "oldName": "l",
+      "newName": "cosB",
+      "reason": "Initialized from cos(...) in the same trig computation block. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "u@10170:8",
+      "oldName": "u",
+      "newName": "sinC",
+      "reason": "Initialized from sin(...) and appears to be another angle component temporary. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@14993:10",
+      "oldName": "e",
+      "newName": "timesCopy",
+      "reason": "Initialized via slice and indexed from start; likely cloned time array. (indexed_value_non_tuple_name)",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@15889:12",
+      "oldName": "e",
+      "newName": "renderState",
+      "reason": "Parameter includes renderer/camera/dims/chartGroup/scene and clear flag. (action_name_non_function)",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "E@15918:4",
+      "oldName": "E",
+      "newName": "maxViewportSize",
+      "reason": "Initialized by max() in the renderer sizing/camera setup block. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "e@16305:12",
+      "oldName": "e",
+      "newName": "renderContext",
+      "reason": "Parameter carries renderer, camera, dims, chartGroup, and scene fields. (action_name_non_function)",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "T@16342:6",
+      "oldName": "T",
+      "newName": "tempClonedValue",
+      "reason": "Clone()-initialized temporary; type is less explicit than surrounding Vector3 values. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "n@17568:6",
+      "oldName": "n",
+      "newName": "sortedSeries",
+      "reason": "Value is produced via sort and accessed by index/length, suggesting ordered series data. (indexed_value_non_tuple_name)",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "b@18475:21",
+      "oldName": "b",
+      "newName": "yAxisLabelMetrics",
+      "reason": "Contains text metrics-like fields (`height`, `fontPx`, `rotationRad`, `text`, `isBold`) and paired with x-metric object. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "x@18476:21",
+      "oldName": "x",
+      "newName": "xAxisLabelMetrics",
+      "reason": "Contains `width`, `fontPx`, `rotationRad`, `text`, `isBold`; likely axis label metrics. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "c@19260:4",
+      "oldName": "c",
+      "newName": "axisTextStyle",
+      "reason": "Initialized from a style helper and used with text-related members like lineColor/fontSize/textColor. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "o@19623:12",
+      "oldName": "o",
+      "newName": "sortedValues",
+      "reason": "Array derived then sorted and iterated; first element access and length checks imply sorted numeric values. (indexed_value_non_tuple_name)",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@19730:18",
+      "oldName": "n",
+      "newName": "plotRect",
+      "reason": "Contains x/y and xSeries coordinates; used like plotting bounds/scales input. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "a@19893:12",
+      "oldName": "a",
+      "newName": "sortedValues",
+      "reason": "Same sort/iterate pattern as other stats derivation variable. (indexed_value_non_tuple_name)",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "r@20015:21",
+      "oldName": "r",
+      "newName": "renderEnv",
+      "reason": "Contains theme/defaults/collector/cache/hover targets and rendering control flags. (action_name_non_function)",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "T@4177:6",
+      "oldName": "T",
+      "newName": "resolvedStyle",
+      "reason": "Same shape as another style object from a resolver call with color/font properties. (collision)",
+      "confidence": 0.85
+    }
+  ],
+  "renameMode": "applied",
+  "outputPath": "readable/comments-collab-store-CaMLpxiK.js"
+}

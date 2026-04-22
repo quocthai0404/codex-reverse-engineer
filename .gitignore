@@ -1,0 +1,17 @@
+app.asar
+*.sqlite
+logs_snapshot_readonly/
+logs_snapshot_auth.sqlite
+asar_extract/
+codex_backfill_reset_backup_*/
+codex_chat_rebuild_backup_*/
+codex_home_backup_before_old_overlay_*/
+codex_projectless_sidebar_fix_backup_*/
+codex_recovery_output/
+codex_session_enrich_backup_*/
+codex_session_git_backfill_backup_*/
+codex_workspace_hint_fix_backup_*/
+debundle-humanizer/node_modules/
+debundle-humanizer/dist/
+debundle-humanizer/coverage/
+debundle-humanizer/tmp/

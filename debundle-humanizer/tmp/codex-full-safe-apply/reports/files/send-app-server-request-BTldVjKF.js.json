@@ -1,0 +1,1922 @@
+{
+  "relativePath": "send-app-server-request-BTldVjKF.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/send-app-server-request-BTldVjKF.js",
+  "hash": "09e763bd3c1260266111ac1a17a803aae440ab17313720c9ad37a575feeef5f8",
+  "size": 273232,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 4175 low-signal rename candidates before batching",
+    "llm_note: Most `./vscode-api-D-CkvzxH.js` imports were left unchanged due to insufficient per-binding semantic evidence.",
+    "llm_note: String protocol markers (e.g., `ipc-broadcast`, `vscode://codex/ipc-request`) were intentionally not renamed.",
+    "llm_note: Renames are conservative and avoid changing any suspected stable exported API surface.",
+    "llm_note: Most listed symbols (especially those initialized via `t(...)`) look like generic transpiler/bundler helper wrappers with insufficient local semantics; leaving them unchanged is safer.",
+    "llm_note: No stable exported API name or string protocol marker was renamed.",
+    "llm_note: Given the mixed bundled content (IPC + library internals), broader renaming would risk mislabeling third-party implementation details.",
+    "llm_note: Renames were limited to bindings with strong structural/member evidence; many hoisted functions were left unchanged due to insufficient semantic clues.",
+    "llm_note: No stable exported API names or protocol marker strings were renamed.",
+    "llm_note: Some map-like bindings may be interchangeable (`cacheMap`/`entryMap`); names were kept generic to stay conservative.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol marker strings were changed.",
+    "llm_note: Several helpers appear to be third-party/minified internals (especially Immer-like sections); names there are descriptive but non-committal where semantics are uncertain.",
+    "llm_note: Conversation/thread/workspace-root domain hints were prioritized where member fields clearly matched request payload structures.",
+    "llm_note: Renames are conservative and localized to provided bindings only.",
+    "llm_note: No exported API names or protocol string markers were renamed.",
+    "llm_note: Several string-slicing helpers had ambiguous semantics; generic names were chosen to avoid overfitting.",
+    "llm_note: Names were kept conservative and local; no exported protocol strings or stable API markers were changed.",
+    "llm_note: Several callback/function locals had limited context (`o@4872:4`, `o@4922:12`, `e@5120:6`, `t@5139:4`), so confidence is intentionally lower.",
+    "llm_note: Repeated `conversationRequest` renames occur in separate function scopes and are intentionally consistent.",
+    "llm_note: Names were kept conservative and local; no exported API names or protocol marker strings were changed.",
+    "llm_note: Several early class-method callback names (`onResolve`, `onReject`, `dispatchResponse`, `onTimeout`) are lower-confidence due to limited member hints.",
+    "llm_note: High-confidence renames are primarily deferred objects, trackers, string buffers, and parser state containers with strong structural clues.",
+    "llm_note: Skipped `h@7578:11` due to insufficient semantic evidence beyond being a callable helper.",
+    "llm_note: For repeated parser params, reused `tokenizer` where method signatures strongly match micromark-style tokenizer context.",
+    "llm_note: No exported API names or protocol marker strings were renamed.",
+    "llm_note: Renames are conservative and based only on observed member usage and call-site hints in the provided dossier.",
+    "llm_note: No exported API names or protocol marker strings were renamed.",
+    "llm_note: Names were kept conservative and local to each binding scope; no exported API or protocol string markers were renamed.",
+    "llm_note: Several comparator-like parameters were named as previous/next pairs due to identical field sets.",
+    "llm_note: Given minified context and no full AST body, some turn/conversation labels remain moderately uncertain.",
+    "llm_note: Renames are conservative and avoid changing any apparent protocol strings or exported API surfaces.",
+    "llm_note: Bindings tied to helper callee `P` were named with lower confidence because helper semantics are not explicit in provided context.",
+    "llm_note: Where multiple similarly shaped params exist across methods, consistent names (e.g., threadInput/threadRecord/threadId) were used to reduce ambiguity.",
+    "llm_note: Skipped renaming `ie@13853:8`, `n@15965:10`, and `s@16196:8` due to insufficient semantic evidence beyond 'local helper function'.",
+    "llm_note: Names were chosen to be conservative and internal-facing, avoiding changes to protocol strings or exported API contracts."
+  ],
+  "moduleSummary": "This module appears to implement a client-side request manager for Codex app/server communication over IPC, centered on conversations/threads and turn lifecycle updates. It builds method+params request envelopes, tracks pending requests in a map-like store, handles resolve/reject/timeout flows, watches state/error streams, and computes per-turn timing/metrics from work items (including success/error/status updates).",
+  "interestingStrings": [
+    "./react-BE0_fAZJ.js",
+    "./logger-BJWlfVIC.js",
+    "./vscode-api-D-CkvzxH.js",
+    "./v4-yNApTAaM.js",
+    "./statsig-BxGAmDt2.js",
+    "./lib-Bp2TAtv6.js",
+    "./use-window-type-D713C7pS.js",
+    "./ccount-CqOziAUI.js",
+    "function",
+    "pending",
+    "fulfilled",
+    "rejected",
+    "number",
+    "[DEPRECATED] delay option is deprecated and will be removed in v3.\n\nMigration guide:\n\nCreate a custom hook like the following.\n\nfunction useAtomValueWithDelay<Value>(\n  atom: Atom<Value>,\n  options: { delay: number },\n): Value {\n  const { delay } = options\n  const store = useStore(options)\n  const [value, setValue] = useState(() => store.get(atom))\n  useEffect(() => {\n    const unsub = store.sub(atom, () => {\n      setTimeout(() => setValue(store.get(atom)), delay)\n    })\n    return unsub\n  }, [store, atom, delay])\n  return value\n}",
+    "ipc-broadcast",
+    "Ignoring ipc-broadcast",
+    "vscode://codex/ipc-request",
+    "response",
+    "error",
+    "unknown-error",
+    "/thread-overlay",
+    "initialRoute",
+    "immer-nothing",
+    "immer-draftable",
+    "immer-state",
+    "[Immer] minified error nr:",
+    ". Full error at: https://bit.ly/3cXEKWf",
+    "object",
+    "constructor",
+    "class_only",
+    "Patches",
+    "symbol",
+    "length",
+    "value",
+    "boolean",
+    "replace",
+    "MapSet",
+    "remove",
+    "add",
+    "string",
+    "__proto__",
+    "prototype",
+    "[object Symbol]",
+    "Expected a function",
+    "host_config",
+    "local",
+    "<heartbeat>",
+    "</heartbeat>",
+    "current_time_iso",
+    "instructions",
+    "automation_id",
+    "text",
+    ">\\s*([\\s\\S]*?)\\s*<\\/",
+    "session",
+    "always",
+    "tool_suggestion",
+    "install",
+    "enable",
+    "codex_approval_kind",
+    "tool_type",
+    "connector",
+    "plugin",
+    "mcp_tool_call",
+    "low",
+    "high",
+    "form",
+    "toolSuggestion",
+    "mcpToolCall",
+    "generic",
+    "accept",
+    "decline",
+    "cancel",
+    "requestedSchema",
+    "view",
+    "create",
+    "update",
+    "delete",
+    "suggested_create",
+    "suggested_update",
+    "suggested-create",
+    "suggested-update",
+    "ACTIVE",
+    "PAUSED",
+    "worktree",
+    "thread",
+    "custom",
+    "Invalid cwds",
+    "Missing id",
+    "Unexpected id",
+    "Missing kind",
+    "kind",
+    "Missing name",
+    "name",
+    "Missing prompt",
+    "prompt",
+    "Missing rrule",
+    "rrule",
+    "Missing status",
+    "status",
+    "heartbeat",
+    "Missing targetThreadId or destination=thread",
+    "targetThreadId",
+    "destination=thread requires kind=heartbeat",
+    "destination",
+    "Missing cwds",
+    "cwds",
+    "Missing executionEnvironment",
+    "executionEnvironment",
+    "Missing model",
+    "model",
+    "Missing reasoningEffort",
+    "reasoningEffort",
+    "automation_update",
+    "Render an automation create/edit/view card in the app, or delete an existing automation. Use this when the user explicitly asks for automation, a recurring run, or a repeated task. Use mode=view to show an existing automation, mode=create to immediately create a new automation, mode=update to immediately update an existing automation, and mode=delete to immediately delete an existing automation.",
+    "Automation id. Required for mode=view, mode=update, mode=delete, and mode=suggested_update. Omit for mode=create and mode=suggested_create.",
+    "One of view, create, update, delete, suggested_create, or suggested_update.",
+    "One of cron or heartbeat. Required for create, update, suggested_create, and suggested_update. Cron automations are standalone recurring jobs; heartbeat automations are proactive follow-ups attached to a thread.",
+    "The automation prompt. Describe only the task itself; do not include schedule or workspace details.",
+    "RRULE schedule string. Cron automations use hourly interval or weekly schedules. Heartbeat automations attached to a thread can use minute-based intervals such as FREQ=MINUTELY;INTERVAL=30 or daily/weekly wall-clock schedules.",
+    "array",
+    "Optional automation destination. Use thread for heartbeat automations attached to the current local thread.",
+    "One of worktree or local. Cron automations only.",
+    "null",
+    "Optional local environment config path for worktree setup scripts. Omit to preserve the existing selection on update, or pass null to clear it. Cron automations only.",
+    "Model to use for cron automations.",
+    "Reasoning effort to use for cron automations. One of none, minimal, low, medium, high, or xhigh.",
+    "Target thread id for heartbeat automations. Prefer destination=thread when the automation should attach to the current local thread.",
+    "One of ACTIVE or PAUSED.",
+    "Render an automation create/edit/view card in the app, or delete an existing automation. Use this when the user explicitly asks for automation, a recurring run, or a repeated task. Use mode=view to show an existing automation, mode=create to immediately create a new automation, mode=update to immediately update an existing automation, and mode=delete to immediately delete an automation.",
+    "cron",
+    "Use cron for standalone recurring jobs. Required for create, update, suggested_create, and suggested_update.",
+    "RRULE schedule string. Cron automations use hourly interval or weekly schedules.",
+    "One of worktree or local.",
+    "Optional local environment config path for worktree setup scripts. Omit to preserve the existing selection on update, or pass null to clear it.",
+    "Model to use.",
+    "Reasoning effort to use. One of none, minimal, low, medium, high, or xhigh.",
+    "inputText",
+    "Rendered automation card in the app.",
+    "Created automation in the app.",
+    "Updated automation in the app.",
+    "not_found",
+    "Automation already does not exist in the app.",
+    "Deleted automation in the app.",
+    "PLEASE IMPLEMENT THIS PLAN:",
+    "item/plan/requestImplementation",
+    "NOTIFY",
+    "DONT_NOTIFY",
+    "patch is correct",
+    "patch is incorrect",
+    "localImage",
+    "/dev/null",
+    "left",
+    "browser:",
+    "## Code review guidelines:",
+    "## Pull request fix:",
+    "## Pull request merge task:",
+    "## Auto resolve merge:",
+    "## Prior conversation with Codex:",
+    "# Diff comments:",
+    "# Selected text:",
+    "# Failing PR checks:",
+    "# Review findings:",
+    "# In app browser (IAB):",
+    "# Files mentioned by the user:",
+    "## My request for Codex:",
+    "## Comment",
+    "element",
+    ") in",
+    "viewport",
+    "## Active file:",
+    "## Active selection of the file:",
+    "## Open tabs:",
+    "# Context from my IDE setup:",
+    "(lines",
+    "(line",
+    "File:",
+    "Side:",
+    "Lines:",
+    "Node position:",
+    "Diff hunk:\n```diff",
+    "```",
+    "Page URL:",
+    "Frame:",
+    "Frame URL:",
+    "Storybook story:",
+    "Target:",
+    "Target role:",
+    "Target selector:",
+    "Target path:",
+    "Nearby text:",
+    "Saved marker screenshot: attached as a labeled image for Comment",
+    "Annotated screenshot: attached as a labeled image for Comment",
+    "Attached image: 1 additional labeled image for Comment",
+    "Attached images:",
+    "additional labeled images for Comment",
+    "Comment:",
+    "## Selection",
+    "## Check",
+    "Workflow:",
+    "State:"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "i@3:22",
+      "oldName": "i",
+      "newName": "loggerChannel",
+      "reason": "Imported from logger module and used with `subscribe`/`dispatchMessage`, indicating a message channel or bus object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "a@3:30",
+      "oldName": "a",
+      "newName": "logger",
+      "reason": "Imported from logger module and used with standard log-level methods (`warning`, `error`, `info`, `debug`, `trace`).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "I@79:14",
+      "oldName": "I",
+      "newName": "uuidV4",
+      "reason": "Imported from `./v4-yNApTAaM.js` and called as a function; strongly matches a UUID v4 generator utility.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "R@105:4",
+      "oldName": "R",
+      "newName": "React",
+      "reason": "Initializer exposes core React APIs (`createContext`, `useContext`, `useEffect`, `useReducer`, etc.), indicating the React namespace object.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "K@4578:4",
+      "oldName": "K",
+      "newName": "memoryRolloutConfig",
+      "reason": "Object members are strongly memory-rollout specific (`generateMemories`, `maxUnusedDays`, `maxRolloutsPerStartup`, `consolidationModel`, etc.), indicating a configuration object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "q@4993:2",
+      "oldName": "q",
+      "newName": "cacheMap",
+      "reason": "Used with full Map-like API (`has/get/set/delete/keys/clear`), suggesting a mutable cache container.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "Am@12650:2",
+      "oldName": "Am",
+      "newName": "entryMap",
+      "reason": "Also map-like (`size/get/set/delete`) but with less semantic context than `q`; conservative generic naming fits.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@131:8",
+      "oldName": "e",
+      "newName": "settledResult",
+      "reason": "Parameter is inspected via `status`, `value`, and `reason`, matching a promise-settled result shape.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@145:6",
+      "oldName": "e",
+      "newName": "settledResult",
+      "reason": "Same promise-settled discriminant fields (`status`, `value`, `reason`) as nearby logic.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "i@182:4",
+      "oldName": "i",
+      "newName": "store",
+      "reason": "Initialized from a call and then used with `get`/`sub`, which is a strong store interface pattern.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@488:15",
+      "oldName": "t",
+      "newName": "immerScope",
+      "reason": "Carries scope-level Immer bookkeeping (`unfinalizedDrafts_`, `drafts_`, `patches_`, `inversePatches_`, `patchListener_`).",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "r@510:6",
+      "oldName": "r",
+      "newName": "draftState",
+      "reason": "Fields (`modified_`, `base_`, `copy_`, `finalized_`, `type_`, `scope_`) match Immer draft state records.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@572:8",
+      "oldName": "e",
+      "newName": "draftState",
+      "reason": "Parameter has canonical draft-state fields (`finalized_`, `base_`, `copy_`).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@589:8",
+      "oldName": "e",
+      "newName": "proxyState",
+      "reason": "Uses Immer proxy internals (`draft_`, `modified_`, `copy_`, `assigned_`, `base_`), indicating a proxy/draft tracking object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@605:19",
+      "oldName": "e",
+      "newName": "draftState",
+      "reason": "Interacts with `base_`, `assigned_`, and `copy_`, consistent with an Immer draft/proxy state argument.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@774:6",
+      "oldName": "t",
+      "newName": "draftState",
+      "reason": "Uses Immer-like internal fields (modified_, base_, finalized_, scope_), strongly indicating a draft state record.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "o@929:10",
+      "oldName": "o",
+      "newName": "collectionCopy",
+      "reason": "Interacts with set/push/splice/add/delete, suggesting a generic mutable copy for Array/Set/Map-like operations.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@983:13",
+      "oldName": "e",
+      "newName": "mapLike",
+      "reason": "Parameter is consumed via .entries and .map-related iteration patterns, indicating a map-like input.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "c@1340:14",
+      "oldName": "c",
+      "newName": "requiredModule",
+      "reason": "Directly initialized via require(...) and then invoked; generic but accurate for CommonJS import temp.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@1385:15",
+      "oldName": "e",
+      "newName": "inputValue",
+      "reason": "Parameter uses valueOf and slice, indicating a coercible/value-like input being normalized.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@1457:6",
+      "oldName": "t",
+      "newName": "trimmedText",
+      "reason": "Initialized with trim and checked with startsWith/endsWith, matching normalized text token handling.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@1520:6",
+      "oldName": "t",
+      "newName": "primaryParseResult",
+      "reason": "Result of safeParse with success/data checks; likely first schema parse result in flow.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "r@1522:4",
+      "oldName": "r",
+      "newName": "fallbackParseResult",
+      "reason": "Also safeParse success/data object, likely an alternate/fallback parse path.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "n@1622:8",
+      "oldName": "n",
+      "newName": "normalizedPath",
+      "reason": "trim + startsWith/endsWith/split usage is consistent with path-like normalization.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@1669:18",
+      "oldName": "e",
+      "newName": "conversationInput",
+      "reason": "Includes id/kind/name/prompt/status/targetThreadId/destination/cwds fields typical of conversation/thread request data.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@1669:21",
+      "oldName": "t",
+      "newName": "issueCollector",
+      "reason": "Second parameter exposing addIssue strongly indicates validation context/error collector.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@1915:12",
+      "oldName": "e",
+      "newName": "newConversationRequest",
+      "reason": "Contains prompt/model/reasoningEffort plus thread/environment fields, fitting creation request payload.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@1938:12",
+      "oldName": "e",
+      "newName": "conversationUpdateRequest",
+      "reason": "Similar to request payload but includes status and id, suggesting update/patch semantics.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@1999:6",
+      "oldName": "t",
+      "newName": "trimmedPrompt",
+      "reason": "trim + matchAll + replace + length usage aligns with prompt text normalization/counting.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@2090:6",
+      "oldName": "t",
+      "newName": "pathSegments",
+      "reason": "Created via replace(...).split(...), a typical segment extraction pattern.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "r@2252:4",
+      "oldName": "r",
+      "newName": "normalizedPrefix",
+      "reason": "replace + startsWith + indexOf + slice suggests prefix/path-head normalization.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "t@2274:6",
+      "oldName": "t",
+      "newName": "trimmedContent",
+      "reason": "trim + matchAll + slice + length indicates normalized content text prior to slicing/counting.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@2402:17",
+      "oldName": "e",
+      "newName": "contentItem",
+      "reason": "Carries fields like diff hunk, position, comment metadata, browser context/screenshot/attached images, matching a heterogeneous message/content item.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@2458:17",
+      "oldName": "e",
+      "newName": "workflowEvent",
+      "reason": "Includes `name`, `description`, `workflow`, `state`, `event`, `link`, and timestamps, indicating workflow event records.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "t@2541:6",
+      "oldName": "t",
+      "newName": "normalizedText",
+      "reason": "Starts with `trim` and multiple string boundary checks/transforms (`startsWith`, `endsWith`, `indexOf`, `lastIndexOf`, `slice`, `match`).",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@2691:15",
+      "oldName": "t",
+      "newName": "diffInput",
+      "reason": "Parameter has `type`, `move_path`, `unified_diff`, and `content`, which aligns with diff payload input.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@3082:12",
+      "oldName": "e",
+      "newName": "imageAsset",
+      "reason": "Fields `asset_pointer`, `width`, `height`, `size_bytes` indicate image/file asset metadata.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@3201:6",
+      "oldName": "t",
+      "newName": "trimmedRoute",
+      "reason": "Trimmed string checked for leading/trailing delimiters via `startsWith`/`endsWith`.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@3221:6",
+      "oldName": "t",
+      "newName": "validationResult",
+      "reason": "Another `safeParse` output with `success` and `data`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "l@3398:4",
+      "oldName": "l",
+      "newName": "automationContext",
+      "reason": "Object includes `instructions`, `automationId`, and `currentTimeIso`, matching automation context payload.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@3488:6",
+      "oldName": "t",
+      "newName": "normalizedRouteFragment",
+      "reason": "String normalized via `trim`, boundary checks, and regex `match`.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@3521:12",
+      "oldName": "e",
+      "newName": "turnMetrics",
+      "reason": "Contains timing/status/work-item fields (`turnStartedAtMs`, `finalAssistantStartedAtMs`, `firstTurnWorkItemStartedAtMs`, `items`, `status`, `diff`), indicating per-turn execution metrics.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@4062:31",
+      "oldName": "e",
+      "newName": "questionOption",
+      "reason": "Param has fields `id`, `header`, `question`, `isOther`, `options`, consistent with a question/option model.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@4130:12",
+      "oldName": "e",
+      "newName": "approvalResponse",
+      "reason": "Param includes `status`, `riskLevel`, `userAuthorization`, and `rationale`, indicating an approval decision payload.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@4214:6",
+      "oldName": "t",
+      "newName": "filteredItems",
+      "reason": "Initialized from `filter`, then read via `length`/`map`.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "w@4384:4",
+      "oldName": "w",
+      "newName": "stack",
+      "reason": "Array-like usage with `push`, `pop`, and `length` indicates stack semantics.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@4634:6",
+      "oldName": "n",
+      "newName": "memoryConfig",
+      "reason": "Object fields are memory feature flags and limits (`generate_memories`, `max_unused_days`, models).",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "n@4975:18",
+      "oldName": "n",
+      "newName": "storageAdapter",
+      "reason": "Param supplies `getItem`, `setItem`, `removeItem`, `subscribe`.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@5051:14",
+      "oldName": "t",
+      "newName": "listenerSet",
+      "reason": "Derived from `get`, then uses `size` and `delete`, consistent with a `Set` of listeners/subscribers.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "a@5155:8",
+      "oldName": "a",
+      "newName": "unsubscribe",
+      "reason": "Initialized from `subscribe`, usually returns an unsubscribe/dispose function.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@5155:58",
+      "oldName": "e",
+      "newName": "ipcResponse",
+      "reason": "Param has `requestId`, `ok`, `result`, `errorMessage`, matching IPC response envelope.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "s@5235:6",
+      "oldName": "s",
+      "newName": "conversationRequest",
+      "reason": "Initialized from `getConversationRequest`, then `method` is read.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@5324:12",
+      "oldName": "e",
+      "newName": "conversationRequestStore",
+      "reason": "Param exposes `getConversationRequest`, `removeConversationRequest`, and approval application methods.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "s@5343:6",
+      "oldName": "s",
+      "newName": "conversationRequest",
+      "reason": "Result of `getConversationRequest` with `method` and `params` access.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "s@5395:6",
+      "oldName": "s",
+      "newName": "conversationRequest",
+      "reason": "Result of `getConversationRequest` with `method` and `params` access.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "s@5445:6",
+      "oldName": "s",
+      "newName": "conversationRequest",
+      "reason": "Result of `getConversationRequest` with `method` and `params` access.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@5500:17",
+      "oldName": "t",
+      "newName": "workerMessage",
+      "reason": "Carries `type`, `event`, `response`, `workerId`, indicating a worker/IPC message object.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "o@5513:6",
+      "oldName": "o",
+      "newName": "pendingRequest",
+      "reason": "Fetched via `get` and contains `resolve`, `reject`, `method`, and disposal flags/listener cleanup.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "s@5645:8",
+      "oldName": "s",
+      "newName": "deferredRequest",
+      "reason": "Initialized from a deferred factory call (`Oe`) and exposes `promise`, `resolve`, and `reject`.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "l@5786:8",
+      "oldName": "l",
+      "newName": "deferredOperation",
+      "reason": "Deferred-like object from `Oe` with `promise`/`resolve`/`reject` members.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@5836:10",
+      "oldName": "n",
+      "newName": "deferredResult",
+      "reason": "Deferred container from `Oe` used in promise completion flow.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "i@6656:6",
+      "oldName": "i",
+      "newName": "sortedItems",
+      "reason": "Array-like variable that is pushed, sorted, then mapped.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@6687:12",
+      "oldName": "e",
+      "newName": "conversation",
+      "reason": "Parameter has members `title`, `turns`, `cwd`, and `id`, matching conversation-like shape.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@7088:12",
+      "oldName": "e",
+      "newName": "compiledSegment",
+      "reason": "Parameter exposes `_compiled`, `before`, `after`, `character`, `atBreak`, consistent with compiled text segment metadata.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@7103:15",
+      "oldName": "t",
+      "newName": "encodeContext",
+      "reason": "Carries `indexStack`, `createTracker`, `handle`, and `attentionEncodeSurroundingInfo` for encoding workflow.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "a@7106:4",
+      "oldName": "a",
+      "newName": "outputParts",
+      "reason": "Used as an array buffer with `push`, `length`, `join`.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "l@7111:6",
+      "oldName": "l",
+      "newName": "tracker",
+      "reason": "Initialized via `createTracker` and then used with `current`/`move`.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@7158:15",
+      "oldName": "t",
+      "newName": "listEncodeContext",
+      "reason": "Similar context object shape to other encoder path, plus `bulletLastUsed`.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "a@7161:4",
+      "oldName": "a",
+      "newName": "tracker",
+      "reason": "Initialized from `createTracker` and used via navigation-style methods.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@7215:18",
+      "oldName": "n",
+      "newName": "encoder",
+      "reason": "Parameter has `before`, `after`, and `encode` methods/fields.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "r@7216:6",
+      "oldName": "r",
+      "newName": "sourceText",
+      "reason": "String-like variable accessed with `slice`, `charAt`, `charCodeAt`, `length`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "i@7217:4",
+      "oldName": "i",
+      "newName": "breakPositions",
+      "reason": "Array that collects indices (`push`), deduplicates/checks (`includes`), sorts, and inspects length.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "n@7306:6",
+      "oldName": "n",
+      "newName": "segments",
+      "reason": "Initialized from `split` call and used via `length`.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "r@7317:4",
+      "oldName": "r",
+      "newName": "handlerStack",
+      "reason": "State object references `handle`, `handlers`, `stack`, `options`, and `join` behavior.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "i@7343:6",
+      "oldName": "i",
+      "newName": "handledText",
+      "reason": "Initialized from `handle(...)` call and then processed as string (`length`, `charCodeAt`).",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@7455:12",
+      "oldName": "e",
+      "newName": "inputText",
+      "reason": "Parameter is string-like (`length`, `slice`, `charCodeAt`) in parser-style function.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "t@7654:6",
+      "oldName": "t",
+      "newName": "stringifyOptions",
+      "reason": "Object members (`quote`, `preferShortcut`, `collapseEmptyAttributes`, `preferUnquoted`, `quoteSmart`) match HTML/AST stringification option flags.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@7694:13",
+      "oldName": "e",
+      "newName": "node",
+      "reason": "Parameter is accessed with `type`, `name`, and `children`, consistent with an AST node input.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@7694:19",
+      "oldName": "n",
+      "newName": "context",
+      "reason": "Used for parser/serializer context operations such as `createTracker`, `enter`, and container checks.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "a@7695:8",
+      "oldName": "a",
+      "newName": "tracker",
+      "reason": "Initialized via `createTracker` and then used with `move`/`current`, matching a position tracker.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "a@7742:6",
+      "oldName": "a",
+      "newName": "buffer",
+      "reason": "Array-like usage (`push`, `unshift`, `length`, `join`) indicates a temporary output buffer.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "e@7920:12",
+      "oldName": "e",
+      "newName": "tokenizer",
+      "reason": "Heavy `enter`/`consume`/`exit` usage is characteristic of tokenizer state handlers.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@8056:12",
+      "oldName": "e",
+      "newName": "tokenizer",
+      "reason": "Same parser-state interface (`enter`, `consume`, `exit`) as other tokenizer callbacks.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@8126:12",
+      "oldName": "e",
+      "newName": "tokenizer",
+      "reason": "Uses parser callback methods plus `attempt`/`check`, typical of micromark tokenizer context.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "r@8127:6",
+      "oldName": "r",
+      "newName": "parserState",
+      "reason": "Carries `events`, `interrupt`, and `parser`, indicating mutable parser execution state.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@8445:6",
+      "oldName": "e",
+      "newName": "extensionRegistry",
+      "reason": "Holds `micromarkExtensions`, `fromMarkdownExtensions`, and `toMarkdownExtensions` from a `data()` call.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@8535:9",
+      "oldName": "e",
+      "newName": "elementNode",
+      "reason": "Parameter has `data`, `name`, `attributes`, and `children`, consistent with an element-like AST node.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@8537:8",
+      "oldName": "t",
+      "newName": "hastData",
+      "reason": "Reads `hName`, `hProperties`, and `hChildren`, which are standard hast data override fields.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@8760:18",
+      "oldName": "e",
+      "newName": "conversationStore",
+      "reason": "Used for conversation suppression/archive operations (`archiveThread`, cache removal, suppression id tracking).",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@8844:12",
+      "oldName": "e",
+      "newName": "archiveContext",
+      "reason": "Carries directive key tracking, conversation lookup, archive action, and recents refresh flow.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "c@8868:4",
+      "oldName": "c",
+      "newName": "archivableConversations",
+      "reason": "Derived from `filter`, then inspected via `length`/`reduce`, indicating filtered conversation candidates.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "a@8874:12",
+      "oldName": "a",
+      "newName": "displayConversation",
+      "reason": "Object includes `id`, `title`, `summary`, `description`, `subtitle`, suggesting UI-ready conversation metadata.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@8974:12",
+      "oldName": "e",
+      "newName": "deltaEvent",
+      "reason": "Includes `delta`, `conversationId`, `turnId`, `itemId`, and `target`, matching a streamed change event payload.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@9028:13",
+      "oldName": "e",
+      "newName": "itemTarget",
+      "reason": "Contains `target` plus conversation/turn/item identifiers, indicating a resolved target descriptor.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@9103:22",
+      "oldName": "e",
+      "newName": "workspaceQueryRequest",
+      "reason": "Payload fields `sessionId`, `query`, and `roots` align with request data for workspace-root search/query.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@9173:12",
+      "oldName": "e",
+      "newName": "errorLike",
+      "reason": "Only `code` and `message` are used; conservative generic error-shape naming is safest.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "f@9205:4",
+      "oldName": "f",
+      "newName": "filteredItems",
+      "reason": "Initialized from `filter` and then consumed with `length`/`map`, indicating a filtered collection.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@9333:8",
+      "oldName": "t",
+      "newName": "inactiveOwnerConversationIds",
+      "reason": "Initialized from getInactiveOwnerConversationIdsToUnsubscribe and used like an array (length/map).",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "t@9439:10",
+      "oldName": "t",
+      "newName": "conversation",
+      "reason": "Initialized from getConversation and accessed via resumeState.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@9564:12",
+      "oldName": "e",
+      "newName": "conversationDeltaEvent",
+      "reason": "Parameter carries delta plus conversationId/turnId/itemId fields, consistent with a streamed conversation delta payload.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@9818:42",
+      "oldName": "e",
+      "newName": "terminalSession",
+      "reason": "Parameter has sessionId, cwd, and shell fields typical of terminal session metadata.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@9948:14",
+      "oldName": "e",
+      "newName": "sessionIdSet",
+      "reason": "Initialized via get(...), then uses size/delete, consistent with a Set of session IDs.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "r@9987:10",
+      "oldName": "r",
+      "newName": "sessionGroupSnapshot",
+      "reason": "Initialized from get(...) and contains activeSessionId and sessionIds fields.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "t@10051:30",
+      "oldName": "t",
+      "newName": "sessionSnapshotInput",
+      "reason": "Parameter carries cwd/rawShellTitle/title/shell fields used to create or update a snapshot.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@10052:10",
+      "oldName": "n",
+      "newName": "sessionSnapshot",
+      "reason": "Result of getOrCreateSnapshot and then read/written through snapshot-like fields.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "c@10078:10",
+      "oldName": "c",
+      "newName": "sessionGroup",
+      "reason": "Initialized from get(...) and includes activeSessionId/sessionIds.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@10123:25",
+      "oldName": "t",
+      "newName": "terminalEvent",
+      "reason": "Parameter with type/cwd/command/data fits a terminal event payload.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@10184:12",
+      "oldName": "e",
+      "newName": "shellBufferSnapshot",
+      "reason": "Parameter contains cwd/shell/buffer/truncated fields, indicating shell output snapshot data.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "n@10259:6",
+      "oldName": "n",
+      "newName": "normalizedFilterConfig",
+      "reason": "Local object uses inherit/include_only/ignore_default_excludes/experimental_use_profile/exclude and set operations.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@10289:12",
+      "oldName": "e",
+      "newName": "filterConfig",
+      "reason": "Function parameter exposes the same include/exclude/inherit-style config keys.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@10373:12",
+      "oldName": "e",
+      "newName": "conversationUpdateContext",
+      "reason": "Parameter holds conversations and updateConversationState plus synthetic-item upsert helpers.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@10435:6",
+      "oldName": "n",
+      "newName": "trimmedLine",
+      "reason": "Initialized from trim() and processed with startsWith/slice/length.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "t@10469:6",
+      "oldName": "t",
+      "newName": "trimmedText",
+      "reason": "Initialized via trim() and checked by length.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@10484:12",
+      "oldName": "e",
+      "newName": "threadItemContext",
+      "reason": "Parameter includes item and threadsById, indicating per-item thread lookup/update context.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@10502:12",
+      "oldName": "e",
+      "newName": "collabToolCallContext",
+      "reason": "Parameter includes onCollabAgentToolCall, item, and threadsById.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@10517:12",
+      "oldName": "e",
+      "newName": "threadConversationContext",
+      "reason": "Contains thread/threadsById plus conversations and updateConversationState.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@10527:12",
+      "oldName": "e",
+      "newName": "threadStateContext",
+      "reason": "Contains threadId, threadsById, conversations, and updateConversationState for thread-scoped state transitions.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@10557:12",
+      "oldName": "e",
+      "newName": "reviewPaneState",
+      "reason": "Groups conversations, recentConversationIds, streamingConversations, pendingRequestCount, and reviewPaneSnapshotMetrics.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@10611:6",
+      "oldName": "t",
+      "newName": "filteredItems",
+      "reason": "Initialized from a call and then used with .length/.map plus filter hint, suggesting a filtered collection.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@10754:2",
+      "oldName": "e",
+      "newName": "conversationStore",
+      "reason": "Provides get/set/update/read methods for conversation/thread state and streaming checks.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "l@10766:6",
+      "oldName": "l",
+      "newName": "conversation",
+      "reason": "Loaded via getConversation and accessed for resumeState.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@10848:38",
+      "oldName": "e",
+      "newName": "conversationMeta",
+      "reason": "Contains rolloutPath/cwd/source/gitInfo/title/updatedAt fields consistent with conversation metadata.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@10939:34",
+      "oldName": "e",
+      "newName": "conversationWithTurns",
+      "reason": "Extends metadata shape with turns/latestModel/latestReasoningEffort/resumeState.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@11026:12",
+      "oldName": "e",
+      "newName": "previousTurn",
+      "reason": "Compared against another turn-like object using items/diff/interruption/timing fields.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@11026:15",
+      "oldName": "t",
+      "newName": "nextTurn",
+      "reason": "Second parameter with same turn-shape fields, likely target/current in diffing.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@11048:12",
+      "oldName": "e",
+      "newName": "turnLike",
+      "reason": "Has status/error/params/items and appears to be normalized as a turn payload.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@11070:12",
+      "oldName": "e",
+      "newName": "turnUpdate",
+      "reason": "Includes turnId plus status/error/items, suggesting an incremental update object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@11163:12",
+      "oldName": "e",
+      "newName": "previousConversationSummary",
+      "reason": "Compared with another object containing summary fields (turn counts, last status, timestamps, unread, resume).",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@11163:15",
+      "oldName": "t",
+      "newName": "nextConversationSummary",
+      "reason": "Paired comparator argument with same summary-shaped fields.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@11198:10",
+      "oldName": "e",
+      "newName": "workspaceContext",
+      "reason": "Destructured parameter includes source/modelProvider/path/gitInfo/cwd for workspace/environment context.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@11246:6",
+      "oldName": "n",
+      "newName": "newConversation",
+      "reason": "Object-like variable with hostId/createdAt/updatedAt/title/turns, consistent with newly built conversation state.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@11272:34",
+      "oldName": "e",
+      "newName": "conversationRecord",
+      "reason": "Arrow param includes turns/requests/resumeState/runtime status and metadata, indicating a stored conversation record.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "c@11289:4",
+      "oldName": "c",
+      "newName": "currentConversation",
+      "reason": "Initialized from getConversation and accessed for turns.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "f@11328:6",
+      "oldName": "f",
+      "newName": "conversationState",
+      "reason": "Loaded from getConversation and read for latest model/mode/effort plus workspace and cwd details.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@11407:32",
+      "oldName": "e",
+      "newName": "conversationSnapshot",
+      "reason": "Carries prior/current model/collaboration/turns and updatedAt, consistent with a snapshot for comparison/serialization.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@11446:12",
+      "oldName": "t",
+      "newName": "pendingTurn",
+      "reason": "Contains turnId/items/status and likely represents an in-flight turn object.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "t@11457:12",
+      "oldName": "t",
+      "newName": "failedTurn",
+      "reason": "Has items/status/error shape, suggesting terminal error state for a turn.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "o@11496:6",
+      "oldName": "o",
+      "newName": "conversation",
+      "reason": "Initialized via getConversation and accessed with turns/cwd, indicating a fetched conversation object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "d@11514:4",
+      "oldName": "d",
+      "newName": "sandboxApprovalConfig",
+      "reason": "Carries approvalPolicy, approvalsReviewer, and sandboxPolicy fields; likely grouped execution/approval configuration.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@11562:12",
+      "oldName": "e",
+      "newName": "conversation",
+      "reason": "Function parameter with id and turns fields; likely the conversation being transformed/inspected.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "r@11573:6",
+      "oldName": "r",
+      "newName": "turnState",
+      "reason": "Contains turnId/status/timestamps/error/items/params, matching a turn lifecycle state object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "o@11739:6",
+      "oldName": "o",
+      "newName": "conversation",
+      "reason": "Another getConversation result with turns usage.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "r@12066:8",
+      "oldName": "r",
+      "newName": "watchState",
+      "reason": "Fields watchId/isStarted/shouldUnwatchOnStart indicate watcher lifecycle tracking.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@12130:18",
+      "oldName": "e",
+      "newName": "conversationService",
+      "reason": "Parameter exposes methods like getConversation, getConversationCwd, sendThreadFollowerRequest, updateConversationState.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "o@12280:8",
+      "oldName": "o",
+      "newName": "removeConversationCallback",
+      "reason": "Initialized from addConversationCallback call and likely stores unsubscribe/removal function.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@12390:12",
+      "oldName": "e",
+      "newName": "conversationRecord",
+      "reason": "Has conversation-shaped fields (id, turns, title, requests, createdAt/updatedAt, resume/runtime status).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "a@12473:10",
+      "oldName": "a",
+      "newName": "threadMeta",
+      "reason": "Destructured parameter includes name/status/source/modelProvider/cwd/path/gitInfo and timestamps; metadata-like.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@12489:10",
+      "oldName": "e",
+      "newName": "threadSummary",
+      "reason": "Includes title/source/modelProvider/hostId/cwd/workspaceKind and status-related fields used for display/summary.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "n@12623:8",
+      "oldName": "n",
+      "newName": "threadStats",
+      "reason": "Object contains aggregate counts for threads/turns/items/pending/inflight metrics.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "r@12624:8",
+      "oldName": "r",
+      "newName": "snapshotStats",
+      "reason": "Derived from getSnapshot with count/sum accessors, likely helper aggregate snapshot.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "a@12669:6",
+      "oldName": "a",
+      "newName": "chainedPromise",
+      "reason": "Used with then/finally and initialized from then call; clearly a promise chain intermediate.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@13177:45",
+      "oldName": "e",
+      "newName": "threadInput",
+      "reason": "Method parameter includes id/name/source/path/cwd/modelProvider/gitInfo representing thread creation/update input.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@13193:23",
+      "oldName": "t",
+      "newName": "threadRecord",
+      "reason": "Arrow param has rolloutPath/cwd/source/modelProvider/gitInfo/workspaceKind/title/turns/resumeState.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@13251:33",
+      "oldName": "e",
+      "newName": "threadInput",
+      "reason": "Similar to other method param with id/name/source/path/cwd/modelProvider/gitInfo/preview fields.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@13262:23",
+      "oldName": "t",
+      "newName": "threadRecord",
+      "reason": "Arrow param contains rollout/workspace/cwd/title/resume/update metadata typical of a stored thread record.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "n@13923:10",
+      "oldName": "n",
+      "newName": "existingRequestEntry",
+      "reason": "Initialized from `.requests.get(...)`, suggesting lookup of an already-tracked request record.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@14067:47",
+      "oldName": "e",
+      "newName": "turnMessageRequest",
+      "reason": "Parameter fields (`conversationId`, `turnId`, `message`, `agentMode`) indicate a message/update scoped to a specific turn.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "n@14382:10",
+      "oldName": "n",
+      "newName": "serverRequest",
+      "reason": "Object uses `method` and `params` repeatedly, matching a generic RPC/IPC request envelope.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@14555:45",
+      "oldName": "e",
+      "newName": "conversationSnapshot",
+      "reason": "Contains `turns`, `cwd`, model/reasoning/collaboration fields, and `requests`, which looks like a conversation state snapshot.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "n@14556:18",
+      "oldName": "n",
+      "newName": "turnErrorPayload",
+      "reason": "Carries `turnId`, `turnStartedAtMs`, `error`, and `params`, suggesting an error-focused turn payload.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@14652:42",
+      "oldName": "e",
+      "newName": "turnStatusUpdate",
+      "reason": "Parameter includes `turnId`, `status`, `error`, and `items`, matching a status-update structure.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "r@14690:16",
+      "oldName": "r",
+      "newName": "filteredItems",
+      "reason": "Initialized via `filter`, then used with `length` and `map`, indicating filtered item collection.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@14790:18",
+      "oldName": "n",
+      "newName": "turnTimingMetrics",
+      "reason": "Fields include `turnStartedAtMs`, `finalAssistantStartedAtMs`, and `firstTurnWorkItemStartedAtMs`, clearly timing-oriented.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@14843:16",
+      "oldName": "n",
+      "newName": "turnWorkItemMetrics",
+      "reason": "Uses `items`, `turnId`, and work-item start timestamps; likely derived work-item timing metrics.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "i@14851:16",
+      "oldName": "i",
+      "newName": "itemTypeIdKey",
+      "reason": "Built from members `type` and `id`, likely used as a grouping/dedup key.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "r@15091:38",
+      "oldName": "r",
+      "newName": "threadActionPayload",
+      "reason": "Contains `threadId`, `reason`, `questions`, `turnId`, and `tool`, consistent with a thread-level action/report payload.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "n@15770:10",
+      "oldName": "n",
+      "newName": "pendingRequestEntry",
+      "reason": "Includes `method`, `conversationId`, `startedAtMs`, `resolve`, and is obtained via `get`, matching pending-request bookkeeping.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "n@15794:10",
+      "oldName": "n",
+      "newName": "pendingTimeoutEntry",
+      "reason": "Similar to pending request entry but includes `timeoutMs` and `reject`, indicating timeout-aware tracking.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@16116:6",
+      "oldName": "n",
+      "newName": "initialErrorMessage",
+      "reason": "Initialized from `.get` on `mostRecentErrorMessage$`/`state$` context, suggesting initial error text snapshot.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "o@16126:6",
+      "oldName": "o",
+      "newName": "initialState",
+      "reason": "Parallel `.get` initialization in same function suggests initial state snapshot value.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "r@16151:10",
+      "oldName": "r",
+      "newName": "pendingRequestsMap",
+      "reason": "Uses `get/set/delete/values`, strongly indicating a Map storing pending requests.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "c@16201:8",
+      "oldName": "c",
+      "newName": "unwatch",
+      "reason": "Initialized from `watch(...)` and later called as a function once, consistent with a watcher teardown function.",
+      "confidence": 0.9
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "jn@1004:2",
+      "oldName": "jn",
+      "newName": "boundRequestSender",
+      "reason": "Single-use variable initialized from a `.bind(...)` call in a request-oriented module; likely a pre-bound request-send helper. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "Nr@1616:2",
+      "oldName": "Nr",
+      "newName": "minValue",
+      "reason": "Initializer uses `.min` and the value is reused as a computed minimum-like scalar; this is one of the few bindings with a direct semantic hint. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "G@3475:4",
+      "oldName": "G",
+      "newName": "defaultImport",
+      "reason": "Binding is initialized from a call path that includes `default`, consistent with normalized default-import interop in bundles. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "Ho@4554:4",
+      "oldName": "Ho",
+      "newName": "getSetAccessor",
+      "reason": "Usage hints show `.get` and `.set` on the same object, indicating a getter/setter accessor-style container. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "r@653:6",
+      "oldName": "r",
+      "newName": "atomValueRef",
+      "reason": "Initialized from a call and then accessed via .get and .value, consistent with a small wrapper/reference around an atom/store value. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "t@1073:10",
+      "oldName": "t",
+      "newName": "firstArg",
+      "reason": "Assigned from call result index 0 and checked with .length, likely the first tuple/list element. (indexed_value_non_tuple_name)",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "r@1378:6",
+      "oldName": "r",
+      "newName": "computedValue",
+      "reason": "Initialized from helper u(...) and called; specific role unclear, so a conservative generic computed name. (low_confidence<0.7)",
+      "confidence": 0.43
+    },
+    {
+      "bindingId": "e@1518:12",
+      "oldName": "e",
+      "newName": "requestPayload",
+      "reason": "Parameter includes mode/_meta/message/serverName fields, fitting a server request payload object. (action_name_non_function)",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@1576:6",
+      "oldName": "t",
+      "newName": "parseResult",
+      "reason": "safeParse result with success/data access in a separate validator function. (action_name_non_function)",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@1587:6",
+      "oldName": "t",
+      "newName": "parseResult",
+      "reason": "Same safeParse success/data pattern as neighboring validator logic. (action_name_non_function)",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "r@2073:6",
+      "oldName": "r",
+      "newName": "firstMappedGroup",
+      "reason": "Derived from map(...)[0] and then .some(...), indicating first mapped subgroup/list. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "n@2251:6",
+      "oldName": "n",
+      "newName": "normalizedSuffix",
+      "reason": "replace + endsWith + slice suggests cleanup/removal of trailing suffix. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "n@2276:6",
+      "oldName": "n",
+      "newName": "mappedValues",
+      "reason": "Initialized from `from(...)`, then accessed with `length` and `map`, suggesting a converted iterable used for mapping. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "n@2337:6",
+      "oldName": "n",
+      "newName": "pathSegments",
+      "reason": "Created via `split`, then `slice`/`length` are used, consistent with segmented path-like strings. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "t@2508:6",
+      "oldName": "t",
+      "newName": "routeMatchParts",
+      "reason": "Comes from `match` and uses indexed captures `[1]` and `[2]`. (indexed_value_non_tuple_name)",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "n@2525:6",
+      "oldName": "n",
+      "newName": "trimmedPrefix",
+      "reason": "Derived through `slice` with `indexOf`, suggesting prefix extraction. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@2856:6",
+      "oldName": "t",
+      "newName": "parseResult",
+      "reason": "Result of `safeParse` with `success`/`data` fields. (action_name_non_function)",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@2998:12",
+      "oldName": "e",
+      "newName": "requestTarget",
+      "reason": "Contains route-like fields (`type`, `command`, `name`, `path`, `query`) likely used to construct dispatch targets. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "i@3254:4",
+      "oldName": "i",
+      "newName": "prefixSlice",
+      "reason": "Computed with `slice` and `indexOf`, likely extracting prefix portion. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "o@3256:4",
+      "oldName": "o",
+      "newName": "queryParts",
+      "reason": "Built by `split` and processed via `length`/`slice`, consistent with path/query components. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "r@3291:4",
+      "oldName": "r",
+      "newName": "leftSlice",
+      "reason": "Slice based on index position; exact semantics unclear, so generic directional name. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "r@3304:4",
+      "oldName": "r",
+      "newName": "rightSlice",
+      "reason": "Similar slice/index extraction paired with nearby logic; likely complementary segment. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "e@3311:12",
+      "oldName": "e",
+      "newName": "segments",
+      "reason": "Array-like param using `[0]`, `slice`, and `findIndex` suggests token/segment list. (indexed_value_non_tuple_name)",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "n@3314:6",
+      "oldName": "n",
+      "newName": "captureGroups",
+      "reason": "From `match` and consumed via numbered capture indexes. (indexed_value_non_tuple_name)",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "i@3382:6",
+      "oldName": "i",
+      "newName": "filteredLines",
+      "reason": "Produced by `filter`, then `slice` and `length`; likely line subset processing. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "a@3383:4",
+      "oldName": "a",
+      "newName": "joinedInstructions",
+      "reason": "Created by `join`, then `trim`/`includes` checks, consistent with instruction text assembly. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "c@3397:6",
+      "oldName": "c",
+      "newName": "trimmedSuffix",
+      "reason": "Uses `trim`, `indexOf`, and `slice`, indicating suffix-like extraction. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "i@3523:4",
+      "oldName": "i",
+      "newName": "items",
+      "reason": "Used with `push` and `length`, suggesting an accumulating array. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "t@4632:6",
+      "oldName": "t",
+      "newName": "parseResult",
+      "reason": "Comes from `safeParse` and checked via `success`/`data`. (action_name_non_function)",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@4676:6",
+      "oldName": "n",
+      "newName": "parseResult",
+      "reason": "Initialized via `safeParse` and accessed through `success`/`data`. (action_name_non_function)",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "r@4855:4",
+      "oldName": "r",
+      "newName": "requestMap",
+      "reason": "Uses `get/set/keys/has/delete`, consistent with a `Map` storing request records. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "a@4857:4",
+      "oldName": "a",
+      "newName": "routeController",
+      "reason": "Function/object exposes `remove`, `unstable_listen`, `getParams`, `setShouldRemove`, matching route lifecycle control. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "o@4872:4",
+      "oldName": "o",
+      "newName": "cleanupListener",
+      "reason": "Function-valued binding likely used as disposable/cleanup helper near listener logic. (low_confidence<0.7)",
+      "confidence": 0.44
+    },
+    {
+      "bindingId": "o@4922:12",
+      "oldName": "o",
+      "newName": "scheduleNotify",
+      "reason": "Function-valued local with insufficient context; neutral callback-oriented naming. (low_confidence<0.7)",
+      "confidence": 0.31
+    },
+    {
+      "bindingId": "e@5120:6",
+      "oldName": "e",
+      "newName": "routeMatch",
+      "reason": "Call result is read by tuple indices `[0..3]`, typical for route/path match extraction. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "t@5139:4",
+      "oldName": "t",
+      "newName": "routeParams",
+      "reason": "Initialized from helper call (`Ct`) and then invoked/used as computed params in routing context. (low_confidence<0.7)",
+      "confidence": 0.37
+    },
+    {
+      "bindingId": "o@5644:10",
+      "oldName": "o",
+      "newName": "onResolve",
+      "reason": "Function-local callable adjacent to deferred resolution flow; likely resolve-path callback. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "c@5646:8",
+      "oldName": "c",
+      "newName": "onReject",
+      "reason": "Function-local callable next to deferred object; likely reject/failure-path callback. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "d@5706:8",
+      "oldName": "d",
+      "newName": "dispatchResponse",
+      "reason": "Callable in class method context near request/deferred logic; likely dispatches completion. (low_confidence<0.7)",
+      "confidence": 0.53
+    },
+    {
+      "bindingId": "c@5785:10",
+      "oldName": "c",
+      "newName": "onTimeout",
+      "reason": "Callable near timeout/failure-oriented async flow. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "f@5803:8",
+      "oldName": "f",
+      "newName": "failRequest",
+      "reason": "Callable in same async control region where fail/timeout state is tracked. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "r@5837:8",
+      "oldName": "r",
+      "newName": "requestState",
+      "reason": "Object tracks `finished`, `timeoutId`, and `fail`, indicating mutable per-request lifecycle state. (action_name_non_function)",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "n@7456:6",
+      "oldName": "n",
+      "newName": "parseState",
+      "reason": "Mutable state object tracks `position`, `attribute`, `reference`, `text`, context variants, warnings, and unterminated flags. (action_name_non_function)",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "t@9394:10",
+      "oldName": "t",
+      "newName": "sortedIds",
+      "reason": "Variable is built via push/filter/sort and read by length, indicating a collected and sorted ID list. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "t@9750:8",
+      "oldName": "t",
+      "newName": "matchedItemContainer",
+      "reason": "Comes from find(...) and then uses .items, suggesting a matched container/object holding items. (low_confidence<0.7)",
+      "confidence": 0.6
+    },
+    {
+      "bindingId": "o@10061:8",
+      "oldName": "o",
+      "newName": "normalizedSnapshotFields",
+      "reason": "Object-like local with cwd/shell/title/rawShellTitle suggests normalized field bundle for snapshot updates. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "t@10600:6",
+      "oldName": "t",
+      "newName": "normalizedSuffix",
+      "reason": "Derived from replaceAll/toLowerCase and adjusted with endsWith/slice, indicating normalized string suffix processing. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@10619:12",
+      "oldName": "e",
+      "newName": "requestContext",
+      "reason": "Parameter carries session/thread/cwd/model/sandbox/approval metadata used to build request context. (action_name_non_function)",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "n@10742:6",
+      "oldName": "n",
+      "newName": "requestMap",
+      "reason": "Uses get/set/delete like a Map keyed by request identifiers. (action_name_non_function)",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@11137:18",
+      "oldName": "e",
+      "newName": "requestDeps",
+      "reason": "Parameter bundles helper functions for conversation access, request sending, and compaction registration. (action_name_non_function)",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@11287:18",
+      "oldName": "e",
+      "newName": "sendRequestDeps",
+      "reason": "Dependency object used while sending requests (conversation lookup, follower request, stream role, service tier, updates). (action_name_non_function)",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "s@11288:64",
+      "oldName": "s",
+      "newName": "requestParams",
+      "reason": "Aggregates cwd/collaborationMode/effort/serviceTier/model/approval/sandbox/input/outputSchema for outbound request. (action_name_non_function)",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@11480:18",
+      "oldName": "e",
+      "newName": "requestRuntime",
+      "reason": "Function parameter bundles runtime helpers: stream role, follower request sender, conversation lookup, request client, service tier. (action_name_non_function)",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@12294:6",
+      "oldName": "n",
+      "newName": "normalizedPath",
+      "reason": "Built via replace and then length/slice operations, consistent with path/string normalization. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "o@12304:6",
+      "oldName": "o",
+      "newName": "trimmedPath",
+      "reason": "Initialized with trim and then length/slice usage; likely cleaned string/path segment. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "t@13178:10",
+      "oldName": "t",
+      "newName": "threadId",
+      "reason": "Initialized via helper call and reused while mapping thread fields; likely canonical id generation/extraction. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@13253:10",
+      "oldName": "t",
+      "newName": "threadId",
+      "reason": "Same local pattern as earlier method with helper P; likely id derivation. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "C@13763:8",
+      "oldName": "C",
+      "newName": "requestContext",
+      "reason": "Holds thread/cwd/model/reasoningEffort fields used to assemble outbound server request context. (action_name_non_function)",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "w@13774:8",
+      "oldName": "w",
+      "newName": "requestId",
+      "reason": "Initialized via helper P in request-building method; plausibly canonical request/thread id token. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "re@13852:8",
+      "oldName": "re",
+      "newName": "buildRequestPayload",
+      "reason": "Function-valued local called as function inside class method; likely payload construction helper. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "e@14032:40",
+      "oldName": "e",
+      "newName": "sendRequest",
+      "reason": "Parameter carries `conversationId`, `input`, `restoreMessage`, and `attachments`, consistent with a request payload for sending input. (action_name_non_function)",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@14458:18",
+      "oldName": "n",
+      "newName": "turnEventPayload",
+      "reason": "Includes `items`, `turnId`, `turnStartedAtMs`, and `params`, indicating constructed payload for turn-related event/metrics handling. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "i@14610:18",
+      "oldName": "i",
+      "newName": "errorParams",
+      "reason": "References `params`, `turnId`, and `error`; likely a compact object for error propagation. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "o@15402:10",
+      "oldName": "o",
+      "newName": "requestContext",
+      "reason": "Holds `config`, `developerInstructions`, and `cwd`, which read like contextual request options. (action_name_non_function)",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@16093:17",
+      "oldName": "t",
+      "newName": "handleWatchEvent",
+      "reason": "Object-pattern callback parameter that is invoked as function, likely event handler for watched updates. (low_confidence<0.7)",
+      "confidence": 0.58
+    }
+  ],
+  "renameMode": "applied",
+  "outputPath": "readable/send-app-server-request-BTldVjKF.js"
+}

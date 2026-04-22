@@ -1,0 +1,132 @@
+{
+  "relativePath": "use-start-new-conversation-fcvTpDng.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/use-start-new-conversation-fcvTpDng.js",
+  "hash": "9cc660e0c56b3fd6544b46909ff963999ceaad24621af125459671dfc8189058",
+  "size": 850,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 1 low-signal rename candidates before batching",
+    "llm_note: Applied conservative renaming; used neutral names where callback semantics were unclear.",
+    "llm_note: Did not rename any string protocol markers (e.g., `open-vscode-command`, `shared-object-set`, `navigate-to-route`).",
+    "llm_note: One dossier-level candidate appears absent in provided list vs. hint of 14 total; only provided bindings were renamed.",
+    "llm_note: skipped rename apply due to quality gate (reject rate 0.54 above threshold 0.35)"
+  ],
+  "moduleSummary": "This module appears to define a `useStartNewConversation`-style hook that starts a new chat/codex conversation, branches behavior by permissions mode (including VS Code command paths like `open-vscode-command`), sends an app-server request via a request helper, and optionally carries composer prefill data (`prefillPrompt`, `prefillCwd`) through route/shared-object navigation.",
+  "interestingStrings": [
+    "./send-app-server-request-BTldVjKF.js",
+    "./use-permissions-mode-BNasdrZ4.js",
+    "./initial-route-atom-Dw-cEUnd.js",
+    "open-vscode-command",
+    "chatgpt.newChat",
+    "shared-object-set",
+    "composer_prefill",
+    "chatgpt.newCodexPanel",
+    "navigate-to-route"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "n@2:15",
+      "oldName": "n",
+      "newName": "sendAppServerRequest",
+      "reason": "Imported from `./send-app-server-request-BTldVjKF.js` and called as a function.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "r@3:14",
+      "oldName": "r",
+      "newName": "usePermissionsMode",
+      "reason": "Imported from `./use-permissions-mode-BNasdrZ4.js` and called like a hook.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "o@6:9",
+      "oldName": "o",
+      "newName": "useStartNewConversation",
+      "reason": "Top-level function in a file named `use-start-new-conversation-*`, likely the primary exported hook.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "s@21:9",
+      "oldName": "s",
+      "newName": "buildComposerPrefill",
+      "reason": "Helper function later accesses `prefillPrompt` and `prefillCwd`, suggesting prefill object construction/normalization.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "t@8:4",
+      "oldName": "t",
+      "newName": "appServerRequest",
+      "reason": "Initialized by calling `sendAppServerRequest` import; likely the request function instance used in this hook.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "r@22:6",
+      "oldName": "r",
+      "newName": "composerPrefill",
+      "reason": "Object-like binding with members `prefillPrompt` and `prefillCwd` clearly represents composer prefill payload.",
+      "confidence": 0.94
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "a@5:4",
+      "oldName": "a",
+      "newName": "initialRouteAtom",
+      "reason": "Program-level initialized via member call (`e.c`) and module hints include `./initial-route-atom-Dw-cEUnd.js`. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "e@7:6",
+      "oldName": "e",
+      "newName": "permissionsModeState",
+      "reason": "Initialized from a call result and accessed by indices (`[0]`, `[1]`-style usage), consistent with hook tuple/state. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "i@9:4",
+      "oldName": "i",
+      "newName": "startNewConversation",
+      "reason": "Function-local value in the main hook with limited refs, likely the callback/action returned for starting a conversation. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "e@13:15",
+      "oldName": "e",
+      "newName": "left",
+      "reason": "Arrow callback parameter with insufficient semantic hints; neutral positional rename. (low_confidence<0.7)",
+      "confidence": 0.24
+    },
+    {
+      "bindingId": "n@13:18",
+      "oldName": "n",
+      "newName": "right",
+      "reason": "Second arrow callback parameter with insufficient semantic hints; neutral positional rename. (low_confidence<0.7)",
+      "confidence": 0.24
+    },
+    {
+      "bindingId": "e@21:11",
+      "oldName": "e",
+      "newName": "prefillPrompt",
+      "reason": "First parameter to helper associated with composer prefill handling. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "n@21:14",
+      "oldName": "n",
+      "newName": "prefillCwd",
+      "reason": "Second helper parameter aligns with nearby `prefillCwd` field usage. (low_confidence<0.7)",
+      "confidence": 0.58
+    }
+  ],
+  "renameMode": "quality_skipped",
+  "outputPath": "readable/use-start-new-conversation-fcvTpDng.js"
+}

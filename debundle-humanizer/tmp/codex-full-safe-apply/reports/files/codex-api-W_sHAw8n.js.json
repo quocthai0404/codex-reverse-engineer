@@ -1,0 +1,1859 @@
+{
+  "relativePath": "codex-api-W_sHAw8n.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/codex-api-W_sHAw8n.js",
+  "hash": "8694a51962ce5c3fb9cd830d1e98eaa8e3d0ed9ab31146c1846ea4877f790b75",
+  "size": 31852,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 406 low-signal rename candidates before batching",
+    "llm_note: Renames are intentionally conservative and avoid changing any apparent string protocol markers.",
+    "llm_note: Many `vscode-api` imports cannot be safely specialized without callsite/member detail; generic `vscodeApiFn*` names reduce mislabel risk.",
+    "llm_note: Type-guard names (`isStringValue`, etc.) are plausible but not guaranteed; confidence kept moderate.",
+    "llm_note: Renames are intentionally conservative; many short bindings in this slice are ambiguous without full AST/body context.",
+    "llm_note: I avoided renaming likely protocol/export markers and any string-based API surfaces.",
+    "llm_note: If you provide function bodies for the 155-184 helper cluster, confidence can be raised significantly and remaining bindings can be renamed safely.",
+    "llm_note: Kept renaming conservative: many bindings have insufficient behavioral context from dossier metadata alone.",
+    "llm_note: Did not rename potential protocol/API markers or exports by string.",
+    "llm_note: If full AST/body is available, additional safe renames are likely for validator/helper functions around index/key checks.",
+    "llm_note: Most top-level short function bindings (e.g., `Qe`, `tt`, `_t`, `vt`, `Ct`, `wt`, `kt`, `It`, `zt`) were left unchanged due insufficient semantic evidence.",
+    "llm_note: Import-wrapper bindings with only `default` member hints (`$e`, `et`) were not aggressively renamed to avoid incorrect module identity assumptions.",
+    "llm_note: Renames are conservative and avoid changing any apparent exported protocol strings or stable API markers.",
+    "llm_note: Renames are conservative and avoid changing any exported/stable API markers.",
+    "llm_note: Several early generic params (e.g., e@146:15, e@155:12, e@169:12) were left unchanged due to insufficient local semantic evidence.",
+    "llm_note: No IPC/channel/thread/workspace-specific names were applied because the provided symbols in this scope are dominated by scoring/key-validation behavior.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol strings were changed.",
+    "llm_note: Several variables in the scoring loop (start/end/bin bounds) are inferred from common fuzzy-search patterns and therefore carry moderate confidence.",
+    "llm_note: Renames are conservative and avoid exported/string protocol markers.",
+    "llm_note: Several class-method `e` parameters were mapped to `text`/`input` due to consistent string-operator usage but ambiguous exact semantic role.",
+    "llm_note: Index-like locals near line ~687 are low confidence because helper `Ee` behavior is not visible in provided scope.",
+    "llm_note: Names were chosen conservatively from observed member usage and nearby scoring/matching strings.",
+    "llm_note: No exported API names or string protocol markers were renamed.",
+    "llm_note: One rename (`e@1192:9` -> `limit`) is lower confidence due to limited direct member hints.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol strings were changed.",
+    "llm_note: Bindings tied to `searchIn(...)` were kept generic (`Part1/2/3`) because semantic roles were not recoverable from the provided scope alone.",
+    "llm_note: Traversal-related names (`expressionNode`, `visitExpressionNode`) have higher confidence due to explicit `children`/`operator` member usage.",
+    "llm_note: Renames are conservative and prioritize neutral semantic clarity where direct AST context is missing.",
+    "llm_note: No exported API names or protocol string markers were renamed.",
+    "llm_note: Several locals with only 4 references were assigned low-confidence names due limited behavioral evidence.",
+    "llm_note: Renames are conservative and avoid changing any exported/stable API symbols or protocol string markers.",
+    "llm_note: For utility-region locals with weak semantic signals (around 1686-1717), neutral names were used with lower confidence.",
+    "llm_note: Conversation/request/query naming follows observed field hints (prompt, priorConversation, taskId/turnId, invalidateQueries).",
+    "llm_note: Renames are intentionally conservative and mostly role-based because only binding metadata/hints were provided, not full source statements.",
+    "llm_note: No exported API names or protocol-marker strings were renamed.",
+    "llm_note: Where tuple indexing dominated usage, names such as `*Tuple`/`tupleResult` were preferred to avoid overcommitting to specific semantics.",
+    "llm_note: skipped rename apply due to quality gate (reject rate 0.52 above threshold 0.35)"
+  ],
+  "moduleSummary": "This module segment appears to be part of a React/Codex client layer that wraps request/query helpers, tuple-returning utility calls, and cache invalidation flows. It includes multiple small function scopes that unpack array results (likely hook/helper return tuples), perform typed/key/path validation-related work, and trigger query invalidation/broadcast behavior. Based on nearby strings, it likely participates in conversation/thread/workspace-oriented data fetching and mutation handling, but most local bindings are generic temporaries, so renames are kept conservative and role-based.",
+  "interestingStrings": [
+    "./react-BE0_fAZJ.js",
+    "./logger-BJWlfVIC.js",
+    "./vscode-api-D-CkvzxH.js",
+    "./send-app-server-request-BTldVjKF.js",
+    "./invalidate-queries-and-broadcast-CvMdrWgO.js",
+    "./_baseOrderBy-CuxuWB1R.js",
+    "forward",
+    "backward",
+    "string",
+    "number",
+    "boolean",
+    "bigint",
+    "query",
+    "path",
+    "get",
+    "post",
+    "requestBody",
+    "[object Array]",
+    "[object Boolean]",
+    "object",
+    "[object Undefined]",
+    "[object Null]",
+    "Incorrect 'index' type",
+    "Invalid value for key",
+    "Pattern length exceeds max of",
+    "Missing",
+    "property in key",
+    "Property 'weight' in key '",
+    "' must be a positive integer",
+    "name",
+    "weight",
+    "NFD",
+    "exact",
+    "inverse-exact",
+    "prefix-exact",
+    "inverse-prefix-exact",
+    "suffix-exact",
+    "inverse-suffix-exact",
+    "fuzzy",
+    "include",
+    "$and",
+    "$or",
+    "$path",
+    "$val",
+    "7.1.0",
+    "/wham/tasks/{task_id}",
+    "task",
+    "/wham/tasks/{task_id}/turns",
+    "turns",
+    "tasks",
+    "/wham/tasks/list",
+    "chatgpt",
+    "pending",
+    "in_progress",
+    "turn",
+    "/wham/tasks/{task_id}/turns/{task_turn_id}",
+    "react.memo_cache_sentinel",
+    "environments",
+    "/wham/environments",
+    "workspace",
+    "environments-search",
+    "label",
+    "repos",
+    "environments-by-repo",
+    "owner",
+    "repoName",
+    "is_pinned",
+    "task_count",
+    "/wham/environments/by-repo/{provider}/{repo_owner}/{repo_name}",
+    "github",
+    "git-origins",
+    "ide_context",
+    "message",
+    "user",
+    "text",
+    "pre_apply_patch",
+    "prior_conversation",
+    "/wham/tasks",
+    "/wham/worktree_snapshots/upload_url",
+    "/wham/worktree_snapshots/finish_upload",
+    "ask",
+    "code",
+    "/wham/tasks/{task_id}/turns/{task_turn_id}/pr",
+    "/wham/github/branches/{repo_id}/search",
+    "github-",
+    "search-branches",
+    "/wham/tasks/{task_id}/mark_read",
+    "accounts",
+    "check",
+    "/wham/accounts/check",
+    "/wham/usage",
+    "v4-2023-04-27",
+    "/accounts/check/{version}"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "r@3:14",
+      "oldName": "r",
+      "newName": "loggerImport",
+      "reason": "Imported from `./logger-BJWlfVIC.js` and called; likely logger factory/helper.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "c@9:2",
+      "oldName": "c",
+      "newName": "timeConstants",
+      "reason": "Member hints `FIVE_SECONDS`, `ONE_MINUTE`, `FIVE_MINUTES` strongly indicate duration constants.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "v@20:15",
+      "oldName": "v",
+      "newName": "sendAppServerRequest",
+      "reason": "Imported from `./send-app-server-request-BTldVjKF.js`; name aligns with file purpose.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "b@22:7",
+      "oldName": "b",
+      "newName": "invalidateQueriesAndBroadcast",
+      "reason": "Imported from `./invalidate-queries-and-broadcast-CvMdrWgO.js`; direct semantic match.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "ee@23:7",
+      "oldName": "ee",
+      "newName": "broadcastInvalidation",
+      "reason": "Second callable from invalidate/broadcast module; likely secondary broadcaster/helper.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "x@25:14",
+      "oldName": "x",
+      "newName": "baseOrderBy",
+      "reason": "Imported from `./_baseOrderBy-CuxuWB1R.js`; direct utility identity.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "S@103:9",
+      "oldName": "S",
+      "newName": "getObjectTag",
+      "reason": "Error/type literals include `[object Array]`, `[object Boolean]`, `[object Undefined]`, `[object Null]`, suggesting `Object.prototype.toString` tag helper.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "T@151:9",
+      "oldName": "T",
+      "newName": "validateQueryKey",
+      "reason": "High-reference function near many validation error strings (`Incorrect 'index' type`, `Invalid value for key`, missing/weight/property checks).",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "F@298:2",
+      "oldName": "F",
+      "newName": "defaultSearchOptions",
+      "reason": "Referenced with many option fields (`getFn`, `threshold`, `distance`, `includeMatches`, `isCaseSensitive`, etc.), which strongly matches a default fuzzy-search options object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "Y@1051:4",
+      "oldName": "Y",
+      "newName": "LogicalOperator",
+      "reason": "Binding has members `AND` and `OR`, which strongly indicates a logical-operator enum/object.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "X@1055:2",
+      "oldName": "X",
+      "newName": "KeyNodeType",
+      "reason": "Binding has members `PATH` and `PATTERN`, suggesting node/token type classification for parsed keys.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "Q@1156:4",
+      "oldName": "Q",
+      "newName": "queryKeyParser",
+      "reason": "Object includes `version`, `config`, `createIndex`, `parseIndex`, and `parseQuery`, matching a central parser/index API.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "Ze@1405:2",
+      "oldName": "Ze",
+      "newName": "reactHooks",
+      "reason": "Initialized from import-like call and used via `useState`/`useEffect`, indicating a React namespace/object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@65:17",
+      "oldName": "n",
+      "newName": "fetchedData",
+      "reason": "Referenced with `fetchMeta` and `data`, suggesting a fetched result payload object.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "r@66:6",
+      "oldName": "r",
+      "newName": "result",
+      "reason": "Initialized via `createResult`, so a generic `result` name is safe and consistent.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "t@96:6",
+      "oldName": "t",
+      "newName": "searchParams",
+      "reason": "Uses `.append` and `.toString`, strongly matching `URLSearchParams` usage.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "n@100:6",
+      "oldName": "n",
+      "newName": "queryString",
+      "reason": "Initialized from `.toString` and checked by `.length`, matching a serialized query string.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@181:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Parameter is used with .trim(), indicating a string-like text input.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@198:16",
+      "oldName": "e",
+      "newName": "items",
+      "reason": "Parameter is iterated via .forEach(), suggesting a collection.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "n@202:12",
+      "oldName": "n",
+      "newName": "normalizedKey",
+      "reason": "Value has id/weight fields and is produced by a normalizing helper call.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@205:28",
+      "oldName": "e",
+      "newName": "keyPart",
+      "reason": "Arrow parameter is accessed via .weight inside key-normalization flow.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@219:11",
+      "oldName": "e",
+      "newName": "keySpec",
+      "reason": "Parameter exposes name/weight/getFn, matching a key specification object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@241:11",
+      "oldName": "e",
+      "newName": "path",
+      "reason": "Parameter is used with .split(), consistent with path/token parsing.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@244:11",
+      "oldName": "e",
+      "newName": "segments",
+      "reason": "Parameter is used with .join(), suggesting an array of path/query segments.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "t@247:15",
+      "oldName": "t",
+      "newName": "path",
+      "reason": "Function parameter is split and processed into parts.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@250:18",
+      "oldName": "t",
+      "newName": "part",
+      "reason": "Arrow parameter has .length checks during part processing.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "a@250:21",
+      "oldName": "a",
+      "newName": "index",
+      "reason": "Second callback parameter position strongly suggests array index.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@277:13",
+      "oldName": "e",
+      "newName": "leftScoreEntry",
+      "reason": "Comparator-style param with score/idx fields; likely left operand.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@277:16",
+      "oldName": "t",
+      "newName": "rightScoreEntry",
+      "reason": "Comparator-style param with score/idx fields; likely right operand.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@306:6",
+      "oldName": "n",
+      "newName": "cache",
+      "reason": "Object is used through has/get/set/clear, indicating cache/map semantics.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@309:8",
+      "oldName": "t",
+      "newName": "token",
+      "reason": "Parameter is matched via .match(), indicating token/string parsing.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "i@310:10",
+      "oldName": "i",
+      "newName": "matchResult",
+      "reason": "Local appears adjacent to .match() usage and likely stores regex result.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "o@313:8",
+      "oldName": "o",
+      "newName": "parsedWeight",
+      "reason": "Initialized via parseFloat in weight-validation context.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@337:10",
+      "oldName": "e",
+      "newName": "keySpecs",
+      "reason": "Method parameter is iterated with .forEach() in key-management logic.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@340:17",
+      "oldName": "e",
+      "newName": "keyEntry",
+      "reason": "Callback parameter exposes .id while processing key collections.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@385:24",
+      "oldName": "t",
+      "newName": "pathConfig",
+      "reason": "Parameter is used with members 'getFn' and 'path', indicating a path accessor configuration object.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "i@439:6",
+      "oldName": "i",
+      "newName": "indexBuilder",
+      "reason": "Uses 'create', 'setKeys', and 'setSources', consistent with an index construction object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "a@450:4",
+      "oldName": "a",
+      "newName": "indexInstance",
+      "reason": "Uses 'setKeys' and 'setIndexRecords', consistent with a mutable index object instance.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "s@468:6",
+      "oldName": "s",
+      "newName": "distance",
+      "reason": "Initialized from abs(...) call, likely representing absolute distance/offset.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@471:12",
+      "oldName": "e",
+      "newName": "pattern",
+      "reason": "Defaulted parameter with '.length' in pattern-related routine.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "n@472:6",
+      "oldName": "n",
+      "newName": "matchedIndices",
+      "reason": "Local array with '.push' in matching routine, likely collecting index ranges.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@488:2",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Uses string methods 'length', 'indexOf', 'charAt', indicating searched text.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@489:2",
+      "oldName": "t",
+      "newName": "pattern",
+      "reason": "Compared against text with length checks in match function.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "f@504:4",
+      "oldName": "f",
+      "newName": "bestScore",
+      "reason": "Initialized with max(...), then repeatedly compared/updated in scoring logic.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "x@579:6",
+      "oldName": "x",
+      "newName": "matchResult",
+      "reason": "Object exposes 'indices' and 'isMatch', clearly representing match outcome.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@589:12",
+      "oldName": "e",
+      "newName": "charSequence",
+      "reason": "Parameter used with 'length' and 'charAt' in character-check helper.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@598:7",
+      "oldName": "e",
+      "newName": "inputText",
+      "reason": "Single parameter passed to '.normalize()', indicating normalizable string input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@608:6",
+      "oldName": "e",
+      "newName": "input",
+      "reason": "Parameter is lowercased (`toLowerCase`), indicating a string input being normalized.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@659:13",
+      "oldName": "e",
+      "newName": "pattern",
+      "reason": "Parameter is lowercased and length-checked, consistent with a search pattern/query token.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "p@701:10",
+      "oldName": "p",
+      "newName": "matchResult",
+      "reason": "Local has `indices`, which strongly suggests a match object/result payload.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@720:11",
+      "oldName": "e",
+      "newName": "token",
+      "reason": "Function parameter is used with `match`, indicating regex/token parsing input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@759:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Uses `indexOf` and `length`; typical text operand in matcher methods.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@781:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Checked with `startsWith`, consistent with text to test.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "t@782:10",
+      "oldName": "t",
+      "newName": "hasPrefixMatch",
+      "reason": "Stores boolean result of `startsWith` call.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@803:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Uses `startsWith` and `length`; appears to be text under prefix-related matching.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "e@825:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Uses `endsWith` and `length`; likely text under suffix-related matching.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@826:10",
+      "oldName": "t",
+      "newName": "hasSuffixMatch",
+      "reason": "Stores boolean from `endsWith`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@847:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Suffix-check method using `endsWith`/`length` suggests text operand.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "e@910:11",
+      "oldName": "e",
+      "newName": "text",
+      "reason": "Used with `indexOf` in class method likely performing inclusion/exclusion check.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "r@913:8",
+      "oldName": "r",
+      "newName": "matches",
+      "reason": "Array-like local (`push`, `length`) in matching routine; likely collects matches.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@929:12",
+      "oldName": "e",
+      "newName": "rawInput",
+      "reason": "Function parameter is split, indicating unparsed input string.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@930:26",
+      "oldName": "e",
+      "newName": "segment",
+      "reason": "Arrow parameter trimmed during split/map pipeline; represents one segment/token.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@931:8",
+      "oldName": "n",
+      "newName": "nonEmptySegments",
+      "reason": "Result of `filter` with `length` checks after trimming.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "r@935:6",
+      "oldName": "r",
+      "newName": "parsedTerms",
+      "reason": "Accumulator array (`push`) in term parsing routine.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@934:17",
+      "oldName": "e",
+      "newName": "termText",
+      "reason": "Trimmed per-item value in parse loop.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@961:6",
+      "oldName": "e",
+      "newName": "input",
+      "reason": "Parameter is lowercased repeatedly; likely normalized input text.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@991:24",
+      "oldName": "t",
+      "newName": "searchOptions",
+      "reason": "Parameter is accessed via `useExtendedSearch`, indicating options/config object.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@995:10",
+      "oldName": "t",
+      "newName": "inputLength",
+      "reason": "Local variable reads `.length` from normalized input context.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "o@1082:8",
+      "oldName": "o",
+      "newName": "currentNode",
+      "reason": "Variable accesses `.children`, indicating tree/node traversal.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@1100:13",
+      "oldName": "e",
+      "newName": "resultItem",
+      "reason": "Parameter has `matches` and `score` fields, consistent with a search result object.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@1102:31",
+      "oldName": "e",
+      "newName": "keySpec",
+      "reason": "Object-pattern parameter associated with `weight` validation logic.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@1109:12",
+      "oldName": "e",
+      "newName": "leftResult",
+      "reason": "Comparator-like function uses `matches` from first argument.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@1109:15",
+      "oldName": "t",
+      "newName": "rightResult",
+      "reason": "Comparator-like counterpart to first argument, also using `matches`.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@1113:17",
+      "oldName": "e",
+      "newName": "matchEntry",
+      "reason": "Parameter carries `indices`, `key`, and `idx`, typical of a match metadata entry.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@1116:10",
+      "oldName": "i",
+      "newName": "keyRef",
+      "reason": "Local object with `key` and `refIndex` fields.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@1125:12",
+      "oldName": "e",
+      "newName": "leftScoreItem",
+      "reason": "Function argument participates in `score`-based comparison.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@1125:15",
+      "oldName": "t",
+      "newName": "rightScoreItem",
+      "reason": "Second argument in `score`-based comparison.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@1148:21",
+      "oldName": "t",
+      "newName": "callback",
+      "reason": "Parameter is called as a function.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "s@1200:6",
+      "oldName": "s",
+      "newName": "sortedResults",
+      "reason": "Variable is processed with `sort` and `slice`, consistent with ranked result output.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@1218:8",
+      "oldName": "t",
+      "newName": "searcher",
+      "reason": "Initialized from helper call and then used via `.searchIn`.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "r@1220:6",
+      "oldName": "r",
+      "newName": "collectedItems",
+      "reason": "Local `let` used with `push`, indicating an array accumulator.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@1244:6",
+      "oldName": "n",
+      "newName": "visitExpressionNode",
+      "reason": "Function local that is called recursively/iteratively and receives nodes with `children`/`operator`.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "a@1273:6",
+      "oldName": "a",
+      "newName": "outputNodes",
+      "reason": "Array-like local with `push` in traversal context.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@1244:11",
+      "oldName": "e",
+      "newName": "expressionNode",
+      "reason": "Parameter accesses `children` and `operator`, matching an expression-tree node shape.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "i@1262:12",
+      "oldName": "i",
+      "newName": "childResults",
+      "reason": "Array-like local (`push`) inside node-processing arrow function.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "i@1297:6",
+      "oldName": "i",
+      "newName": "normalizedItems",
+      "reason": "Array accumulator (`push`) in normalization/processing section.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@1321:32",
+      "oldName": "t",
+      "newName": "entries",
+      "reason": "Method parameter with `forEach`, clearly iterable collection input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "n@1321:45",
+      "oldName": "n",
+      "newName": "searchOptions",
+      "reason": "Method parameter with `searchIn` member access, indicating options/config object.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "r@1323:8",
+      "oldName": "r",
+      "newName": "filteredResults",
+      "reason": "Array accumulator (`push`) in method processing entries/options.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "n@1414:14",
+      "oldName": "n",
+      "newName": "timeoutId",
+      "reason": "Initialized from `setTimeout`, so this is likely the timeout handle/id.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@1459:12",
+      "oldName": "e",
+      "newName": "environment",
+      "reason": "Referenced with `environmentLabel`, indicating environment-like object/context.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "a@1614:4",
+      "oldName": "a",
+      "newName": "trimmedName",
+      "reason": "Initialized via `Qe(...)` and used with `.trim`, indicating normalized/trimmed text (likely a name field).",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@1628:10",
+      "oldName": "t",
+      "newName": "lowerValue",
+      "reason": "Initialized from a toLowerCase() call, so this is a lowercase-normalized string value.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@1635:16",
+      "oldName": "n",
+      "newName": "lowerCandidate",
+      "reason": "Initialized via toLowerCase() and checked with startsWith(), indicating a normalized candidate string.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@1640:18",
+      "oldName": "e",
+      "newName": "leftItem",
+      "reason": "Comparator-style usage with peer param and fields like is_pinned/label suggests left operand naming.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@1640:21",
+      "oldName": "t",
+      "newName": "rightItem",
+      "reason": "Comparator-style usage with peer param and fields like is_pinned/label suggests right operand naming.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "r@1655:12",
+      "oldName": "r",
+      "newName": "lowerText",
+      "reason": "Initialized via toLocaleLowerCase(), so it stores locale-lowercased text.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@1721:12",
+      "oldName": "e",
+      "newName": "flattenedItems",
+      "reason": "Initialized from .flat() call, indicating a flattened array of items.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@1767:4",
+      "oldName": "t",
+      "newName": "payloadParts",
+      "reason": "Array-like local with push() in request-building area; likely accumulating payload fragments.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "n@1813:6",
+      "oldName": "n",
+      "newName": "environmentPayload",
+      "reason": "Uses environment/environment_id fields, indicating derived environment payload object.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@1869:6",
+      "oldName": "e",
+      "newName": "queryTuple",
+      "reason": "Destructured via indexed access [0],[1] from call return; tuple-like query helper output.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@1870:4",
+      "oldName": "t",
+      "newName": "queryClient",
+      "reason": "Initialized from helper and used with invalidateQueries, matching query client semantics.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@1891:18",
+      "oldName": "e",
+      "newName": "turnRequestInput",
+      "reason": "Param includes prompt/images/taskId/turnId/modelSlug; appears to be input for a conversation turn request.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@1892:6",
+      "oldName": "t",
+      "newName": "turnRequestBodyParts",
+      "reason": "Array local with push() in turn request builder flow.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@1941:18",
+      "oldName": "e",
+      "newName": "prRequestInput",
+      "reason": "Param includes mode/addCodexTag/hidePrTitleAndBody/additionalLabels with taskId/turnId, consistent with PR-related request input.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@1958:6",
+      "oldName": "e",
+      "newName": "queryTuple",
+      "reason": "Same tuple-like pattern as earlier call result accessed by [0],[1].",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@1959:4",
+      "oldName": "t",
+      "newName": "queryClient",
+      "reason": "Used with invalidateQueries after helper call, strongly indicating query client handle.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@1966:25",
+      "oldName": "n",
+      "newName": "taskTurnRef",
+      "reason": "Function param object exposes taskId and turnId, indicating a task/turn reference.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@1990:6",
+      "oldName": "e",
+      "newName": "tupleResult",
+      "reason": "Initialized from a call and then accessed by numeric indices; indicates an unpacked tuple/array-like return value.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "t@1991:4",
+      "oldName": "t",
+      "newName": "queryClient",
+      "reason": "Has member hint `invalidateQueries`, which strongly suggests a query client/cache controller object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@2082:6",
+      "oldName": "t",
+      "newName": "hookTuple",
+      "reason": "Initialized from call and accessed by indices 0..7; likely hook/helper tuple payload.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@2150:6",
+      "oldName": "e",
+      "newName": "accountsTuple",
+      "reason": "Indexed call result in scope where downstream members include `accounts` and `account_ordering`.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@2151:12",
+      "oldName": "t",
+      "newName": "accountOrdering",
+      "reason": "Direct member hint includes `account_ordering`; strong match.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@2151:26",
+      "oldName": "n",
+      "newName": "accountsList",
+      "reason": "Sibling binding in same destructuring/call context with `accounts` hint nearby.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@2182:6",
+      "oldName": "e",
+      "newName": "conversationTuple",
+      "reason": "Large indexed tuple in Codex conversation-oriented module region; conservative conversation naming.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@2183:12",
+      "oldName": "t",
+      "newName": "conversationId",
+      "reason": "Member hint `id` in conversation-related area strongly suggests identifier extraction.",
+      "confidence": 0.88
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "n@2:14",
+      "oldName": "n",
+      "newName": "reactImport",
+      "reason": "Imported from `./react-BE0_fAZJ.js` and used as a callable; exact React symbol is unclear, so keep generic. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "i@5:8",
+      "oldName": "i",
+      "newName": "vscodeApiFn1",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "a@6:8",
+      "oldName": "a",
+      "newName": "vscodeApiFn2",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "o@7:8",
+      "oldName": "o",
+      "newName": "vscodeApiFn3",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "s@8:7",
+      "oldName": "s",
+      "newName": "vscodeApiFn4",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js` with multiple uses; exact role unclear. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "l@10:7",
+      "oldName": "l",
+      "newName": "vscodeApiFn5",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "u@11:8",
+      "oldName": "u",
+      "newName": "vscodeApiFn6",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "d@12:8",
+      "oldName": "d",
+      "newName": "vscodeApiFn7",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "p@14:7",
+      "oldName": "p",
+      "newName": "vscodeApiFn8",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "m@15:7",
+      "oldName": "m",
+      "newName": "vscodeApiFn9",
+      "reason": "Callable import from `./vscode-api-D-CkvzxH.js`; specific API unknown. (low_confidence<0.7)",
+      "confidence": 0.44
+    },
+    {
+      "bindingId": "g@17:7",
+      "oldName": "g",
+      "newName": "vscodeApiFn10",
+      "reason": "Frequently used callable import from `./vscode-api-D-CkvzxH.js`; likely central IPC/helper but not identifiable from provided data. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "y@20:24",
+      "oldName": "y",
+      "newName": "buildAppServerRequest",
+      "reason": "Second callable from request module; likely companion helper to send function. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "ne@88:9",
+      "oldName": "ne",
+      "newName": "isStringValue",
+      "reason": "Nearby literals include primitive type checks (`string`, `number`, `boolean`, `bigint`), suggesting small type guards. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "re@91:9",
+      "oldName": "re",
+      "newName": "isNumberValue",
+      "reason": "Likely companion type guard in same cluster of validation helpers. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "ie@94:9",
+      "oldName": "ie",
+      "newName": "isBooleanValue",
+      "reason": "Likely companion type guard in same validation section. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "C@111:4",
+      "oldName": "C",
+      "newName": "requestHelpers",
+      "reason": "Member hints `safeGet` and `safePost` indicate grouped HTTP helper object. (action_name_non_function)",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "w@143:2",
+      "oldName": "w",
+      "newName": "memoizedRequestHelper",
+      "reason": "Initializer is a call (`callee:t`) and value is called later; likely wrapped/memoized helper. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "oe@155:9",
+      "oldName": "oe",
+      "newName": "isArrayValue",
+      "reason": "Part of a cluster of short type helper functions; nearby literals include array/object type tags. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "ce@166:9",
+      "oldName": "ce",
+      "newName": "isStringValue",
+      "reason": "Type-check helper cluster includes literal `string`; this function is likely one primitive predicate. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "D@172:9",
+      "oldName": "D",
+      "newName": "isNumberValue",
+      "reason": "Type-check helper cluster includes literal `number`; naming aligns with common utility layout. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "le@169:9",
+      "oldName": "le",
+      "newName": "isBooleanValue",
+      "reason": "Type-check helper cluster includes literal `boolean`; likely one of primitive guard helpers. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "O@178:9",
+      "oldName": "O",
+      "newName": "isObjectValue",
+      "reason": "Higher reference count and nearby object-tag literals suggest a general object/type guard used broadly. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "k@181:9",
+      "oldName": "k",
+      "newName": "isDefinedValue",
+      "reason": "In the same utility cluster; likely checks non-`null`/non-`undefined` status used by validators. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "P@244:9",
+      "oldName": "P",
+      "newName": "validateKeyDefinition",
+      "reason": "Placed near key-related error strings (`Invalid value for key`, `Missing property in key`, `weight` constraints), suggesting key schema validation. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "N@241:9",
+      "oldName": "N",
+      "newName": "normalizeKeyDefinition",
+      "reason": "Likely companion to key validation in adjacent code region handling key config preprocessing. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "M@219:9",
+      "oldName": "M",
+      "newName": "parseKeyPath",
+      "reason": "Nearby literals include `path` and key/property errors; this function likely parses or prepares key paths. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "e@91:12",
+      "oldName": "e",
+      "newName": "input",
+      "reason": "Single-parameter function using `.replace`, consistent with string input normalization. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "n@112:28",
+      "oldName": "n",
+      "newName": "requestOptions",
+      "reason": "Method parameter accessed via `parameters` and `requestBody`, indicating request construction options. (action_name_non_function)",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "t@136:24",
+      "oldName": "t",
+      "newName": "args",
+      "reason": "Rest parameter with indexed access `[0]`; `args` is the safest conventional rename. (indexed_value_non_tuple_name)",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "t@139:25",
+      "oldName": "t",
+      "newName": "args",
+      "reason": "Rest parameter with indexed access `[0]`; `args` is the safest conventional rename. (indexed_value_non_tuple_name)",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "n@248:6",
+      "oldName": "n",
+      "newName": "parts",
+      "reason": "Local is indexed and receives .push() calls, indicating collected parts. (indexed_value_non_tuple_name)",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@358:8",
+      "oldName": "t",
+      "newName": "resultBuffer",
+      "reason": "Local is initialized with known size and reused as an internal buffer. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@371:13",
+      "oldName": "e",
+      "newName": "query",
+      "reason": "Class-method parameter in matching/scoring module is most likely the query input. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "n@381:8",
+      "oldName": "n",
+      "newName": "cachedValue",
+      "reason": "Class-method local accessed via member '$', likely a temporary cached field-derived value. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "i@386:10",
+      "oldName": "i",
+      "newName": "resolvedValue",
+      "reason": "Frequent local in accessor flow after path/getFn setup; likely stores resolved field value. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "e@435:2",
+      "oldName": "e",
+      "newName": "iterable",
+      "reason": "Single-use parameter with '.map', indicating an array-like input collection. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@457:2",
+      "oldName": "e",
+      "newName": "items",
+      "reason": "Parameter only checked via '.length', likely an input item list. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "r@473:4",
+      "oldName": "r",
+      "newName": "startIndex",
+      "reason": "Counter-like local in contiguous matching loop. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "a@475:4",
+      "oldName": "a",
+      "newName": "endIndex",
+      "reason": "Companion index variable alongside start/loop tracking. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "i@493:14",
+      "oldName": "i",
+      "newName": "currentLocation",
+      "reason": "Option-like parameter in scoring/search routine, likely current location index. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "l@498:20",
+      "oldName": "l",
+      "newName": "distanceLimit",
+      "reason": "Option parameter used with other scoring/search constraints. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "u@502:6",
+      "oldName": "u",
+      "newName": "locationDelta",
+      "reason": "Intermediate numeric local in proximity scoring flow. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "d@503:4",
+      "oldName": "d",
+      "newName": "accuracyPenalty",
+      "reason": "Numeric local likely part of score calculation. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "p@505:4",
+      "oldName": "p",
+      "newName": "binMin",
+      "reason": "Binary-search-like loop helper variable. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "m@506:4",
+      "oldName": "m",
+      "newName": "binMid",
+      "reason": "Midpoint variable in threshold/position search loop. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "h@507:4",
+      "oldName": "h",
+      "newName": "binMax",
+      "reason": "Upper bound companion to binMin/binMid in binary search style logic. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "d@647:8",
+      "oldName": "d",
+      "newName": "normalizedInput",
+      "reason": "Local in class method near normalization logic; likely stores processed form of input. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "m@687:19",
+      "oldName": "m",
+      "newName": "startIndex",
+      "reason": "Initialized via helper call and used with neighboring position-like locals; likely one boundary/index. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "h@688:17",
+      "oldName": "h",
+      "newName": "middleIndex",
+      "reason": "Single-use helper-derived local grouped with other index-like temporaries. (low_confidence<0.7)",
+      "confidence": 0.3
+    },
+    {
+      "bindingId": "g@689:19",
+      "oldName": "g",
+      "newName": "endIndex",
+      "reason": "Companion helper-derived local in a cluster likely representing positional bounds. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "n@721:6",
+      "oldName": "n",
+      "newName": "captureGroup",
+      "reason": "Derived from `match(...)[1]`, indicating first captured regex group. (indexed_value_non_tuple_name)",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@994:13",
+      "oldName": "e",
+      "newName": "inputText",
+      "reason": "Parameter is lowercased (`toLowerCase`), suggesting a user-provided string input for normalization. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "o@1008:8",
+      "oldName": "o",
+      "newName": "collectedItems",
+      "reason": "Array-like accumulator with `.push` and `.length` usage. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "e@1068:17",
+      "oldName": "e",
+      "newName": "sourceObject",
+      "reason": "Arrow parameter appears to be introspected/iterated via object keys workflow. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "i@1069:8",
+      "oldName": "i",
+      "newName": "objectKeys",
+      "reason": "Initialized from `keys(...)`, then used with `forEach` and `length`. (indexed_value_non_tuple_name)",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "a@1070:6",
+      "oldName": "a",
+      "newName": "normalizedKey",
+      "reason": "Initialized via helper call (`Ve`) in a key-processing path. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "n@1088:12",
+      "oldName": "n",
+      "newName": "childList",
+      "reason": "Iterated with `forEach` in proximity to `.children` handling. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "e@1099:12",
+      "oldName": "e",
+      "newName": "items",
+      "reason": "Function parameter directly iterated with `forEach`. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "n@1110:6",
+      "oldName": "n",
+      "newName": "matchGroups",
+      "reason": "Local collection iterated with `forEach` inside match-merging/comparison flow. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "i@1136:6",
+      "oldName": "i",
+      "newName": "flattenedResults",
+      "reason": "Accumulator with `push`, `length`, and `forEach` in result-assembly flow. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@1178:9",
+      "oldName": "e",
+      "newName": "transform",
+      "reason": "Method parameter (assignment pattern) invoked as a function, likely optional transformer. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "t@1179:8",
+      "oldName": "t",
+      "newName": "transformedItems",
+      "reason": "Local array receives values via `push` after function-application flow. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "e@1192:9",
+      "oldName": "e",
+      "newName": "limit",
+      "reason": "Class-method parameter likely controls downstream `sort`/`slice` behavior in nearby logic. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "e@1222:22",
+      "oldName": "e",
+      "newName": "entry",
+      "reason": "Object-pattern arrow-function parameter iterated/processed as one unit. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "a@1224:23",
+      "oldName": "a",
+      "newName": "searchInPart1",
+      "reason": "Initialized from `searchIn(...)` result; first of multiple related locals. (low_confidence<0.7)",
+      "confidence": 0.48
+    },
+    {
+      "bindingId": "o@1224:33",
+      "oldName": "o",
+      "newName": "searchInPart2",
+      "reason": "Initialized from `searchIn(...)` result; second related local. (low_confidence<0.7)",
+      "confidence": 0.48
+    },
+    {
+      "bindingId": "s@1224:45",
+      "oldName": "s",
+      "newName": "searchInPart3",
+      "reason": "Initialized from `searchIn(...)` result; third related local. (low_confidence<0.7)",
+      "confidence": 0.48
+    },
+    {
+      "bindingId": "t@1243:8",
+      "oldName": "t",
+      "newName": "traversalState",
+      "reason": "Single local initialized from helper call and used to support following traversal logic. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "i@1272:6",
+      "oldName": "i",
+      "newName": "flattenedNodes",
+      "reason": "Intermediate local in traversal section used multiple times as collection-like value. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "r@1275:28",
+      "oldName": "r",
+      "newName": "item",
+      "reason": "Object-pattern parameter used as current element in iteration/filter mapping. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "t@1295:8",
+      "oldName": "t",
+      "newName": "normalizationState",
+      "reason": "Initialized by helper call before accumulation logic; likely setup state. (low_confidence<0.7)",
+      "confidence": 0.44
+    },
+    {
+      "bindingId": "a@1301:12",
+      "oldName": "a",
+      "newName": "groupBuffer",
+      "reason": "Array-like local using `push` and `length`, suggesting temporary grouping buffer. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "o@1327:23",
+      "oldName": "o",
+      "newName": "searchInValue1",
+      "reason": "Local initialized via `searchIn(...)`; first of three related values. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "s@1327:33",
+      "oldName": "s",
+      "newName": "searchInValue2",
+      "reason": "Local initialized via `searchIn(...)`; second related value. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "c@1327:45",
+      "oldName": "c",
+      "newName": "searchInValue3",
+      "reason": "Local initialized via `searchIn(...)`; third related value. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "r@1361:4",
+      "oldName": "r",
+      "newName": "wrappedHelper",
+      "reason": "Variable assigned from helper-call result and then invoked as function. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@1362:16",
+      "oldName": "t",
+      "newName": "leftValue",
+      "reason": "Binary helper function parameter pair; conventional comparator naming. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "i@1362:19",
+      "oldName": "i",
+      "newName": "rightValue",
+      "reason": "Binary helper function second parameter paired with `leftValue`. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "e@1406:12",
+      "oldName": "e",
+      "newName": "inputValue",
+      "reason": "Generic parameter in utility function likely used for normalization/type checks. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "t@1406:15",
+      "oldName": "t",
+      "newName": "input",
+      "reason": "Function parameter feeding downstream parsing/indexed extraction; generic input name is safest. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "n@1407:6",
+      "oldName": "n",
+      "newName": "parsedParts",
+      "reason": "Assigned from a call and then accessed by multiple numeric indices, suggesting tuple/parts extraction. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "r@1408:5",
+      "oldName": "r",
+      "newName": "parsedValue",
+      "reason": "Single-use value from a call result; neutral naming avoids overcommitting semantics. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "t@1460:6",
+      "oldName": "t",
+      "newName": "keyParts",
+      "reason": "High-volume indexed access from call output suggests decomposed key/pattern structure. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "n@1461:18",
+      "oldName": "n",
+      "newName": "normalizedInput",
+      "reason": "Single local from helper call (`b`) likely normalizing/parsing input before checks. (low_confidence<0.7)",
+      "confidence": 0.48
+    },
+    {
+      "bindingId": "a@1464:4",
+      "oldName": "a",
+      "newName": "isValid",
+      "reason": "Short-lived local in validation-heavy function; boolean-style name is plausible and conservative. (low_confidence<0.7)",
+      "confidence": 0.36
+    },
+    {
+      "bindingId": "o@1468:6",
+      "oldName": "o",
+      "newName": "validationError",
+      "reason": "Likely participates in error path construction in key-validation logic. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "l@1486:4",
+      "oldName": "l",
+      "newName": "currentPart",
+      "reason": "Neutral local name for iterative/stepwise key-part processing. (low_confidence<0.7)",
+      "confidence": 0.33
+    },
+    {
+      "bindingId": "t@1528:6",
+      "oldName": "t",
+      "newName": "rangeParts",
+      "reason": "Two-index tuple-like access suggests a pair (start/end or similar). (low_confidence<0.7)",
+      "confidence": 0.47
+    },
+    {
+      "bindingId": "e@1535:12",
+      "oldName": "e",
+      "newName": "leftValue",
+      "reason": "Binary-parameter helper pattern; neutral comparator-style naming. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "t@1535:15",
+      "oldName": "t",
+      "newName": "rightValue",
+      "reason": "Companion to `leftValue` in two-argument helper. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "r@1536:6",
+      "oldName": "r",
+      "newName": "parsedKeyParts",
+      "reason": "Extensive numeric index access from call output indicates parsed tuple/parts for key handling. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "i@1537:4",
+      "oldName": "i",
+      "newName": "keyIndex",
+      "reason": "Likely small numeric/control local within key validation branch. (low_confidence<0.7)",
+      "confidence": 0.39
+    },
+    {
+      "bindingId": "s@1543:4",
+      "oldName": "s",
+      "newName": "segment",
+      "reason": "Common neutral name for part-by-part key/pattern processing. (low_confidence<0.7)",
+      "confidence": 0.37
+    },
+    {
+      "bindingId": "e@1577:12",
+      "oldName": "e",
+      "newName": "key",
+      "reason": "Single-parameter function in key-validation region; `key` is a safe semantic fit. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@1578:6",
+      "oldName": "t",
+      "newName": "parsedKey",
+      "reason": "Multi-index extraction from helper call suggests parsed key structure. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "a@1585:18",
+      "oldName": "a",
+      "newName": "normalizedKey",
+      "reason": "Single call-derived local in key-centric function likely represents normalized form. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "n@1611:6",
+      "oldName": "n",
+      "newName": "requestParts",
+      "reason": "Large indexed tuple in area with request-related strings (`path`, `query`, `get`, `post`, `requestBody`). (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "o@1615:4",
+      "oldName": "o",
+      "newName": "nameIsValid",
+      "reason": "Adjacent to trimmed-name processing; likely boolean validation state. (low_confidence<0.7)",
+      "confidence": 0.44
+    },
+    {
+      "bindingId": "s@1619:6",
+      "oldName": "s",
+      "newName": "pathValue",
+      "reason": "Request-shape context suggests local representing path-like component. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "l@1623:6",
+      "oldName": "l",
+      "newName": "queryValue",
+      "reason": "Companion local in request-shape handling likely tied to query component. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "u@1649:6",
+      "oldName": "u",
+      "newName": "requestBodyValue",
+      "reason": "In request construction/validation region; `requestBody` appears in module strings. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "i@1634:10",
+      "oldName": "i",
+      "newName": "normalizeString",
+      "reason": "This binding is a locally-defined function that is invoked; nearby logic is string normalization/comparison. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@1686:6",
+      "oldName": "t",
+      "newName": "parts",
+      "reason": "Heavily indexed array-like value ([0]..[9]) from a call result; generic 'parts' is conservative. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "n@1687:18",
+      "oldName": "n",
+      "newName": "parsedValue",
+      "reason": "Initialized from helper call output; exact semantic is unclear, so a neutral parsed-value name is safest. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "s@1705:14",
+      "oldName": "s",
+      "newName": "computedValue",
+      "reason": "Initialized from helper call (callee g) and reused; semantics unclear, so conservative neutral naming. (low_confidence<0.7)",
+      "confidence": 0.35
+    },
+    {
+      "bindingId": "l@1706:4",
+      "oldName": "l",
+      "newName": "accumulator",
+      "reason": "Local intermediate used alongside computed values; likely collection/aggregation state. (low_confidence<0.7)",
+      "confidence": 0.32
+    },
+    {
+      "bindingId": "u@1707:4",
+      "oldName": "u",
+      "newName": "transformFn",
+      "reason": "Binding is called as a function; neutral callable role name avoids over-specification. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "f@1717:4",
+      "oldName": "f",
+      "newName": "resultValue",
+      "reason": "Intermediate local value in utility flow; exact type unknown, so conservative result naming. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "e@1775:18",
+      "oldName": "e",
+      "newName": "requestInput",
+      "reason": "Function parameter carries prompt/images/priorConversation/ideContext/environment fields, i.e., request input object. (action_name_non_function)",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@1776:6",
+      "oldName": "t",
+      "newName": "requestBodyParts",
+      "reason": "Local array receiving push() while processing requestInput, consistent with building request body entries. (action_name_non_function)",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@2026:12",
+      "oldName": "e",
+      "newName": "inputValue",
+      "reason": "Function parameter with insufficient semantic hints; renamed to neutral input-oriented name. (low_confidence<0.7)",
+      "confidence": 0.35
+    },
+    {
+      "bindingId": "t@2026:15",
+      "oldName": "t",
+      "newName": "inputKey",
+      "reason": "Function parameter in same validator/helper-like scope; neutral key-like naming is conservative. (low_confidence<0.7)",
+      "confidence": 0.33
+    },
+    {
+      "bindingId": "n@2026:18",
+      "oldName": "n",
+      "newName": "inputOptions",
+      "reason": "Third parameter in utility-like function, likely optional settings/context. (low_confidence<0.7)",
+      "confidence": 0.31
+    },
+    {
+      "bindingId": "r@2027:6",
+      "oldName": "r",
+      "newName": "parsedSegments",
+      "reason": "Call result indexed many times (0..9), suggesting parsed tokens/segments array. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "s@2034:4",
+      "oldName": "s",
+      "newName": "segmentValue",
+      "reason": "Local temporary in parsing-like flow; generic but slightly descriptive of per-segment handling. (low_confidence<0.7)",
+      "confidence": 0.38
+    },
+    {
+      "bindingId": "u@2039:4",
+      "oldName": "u",
+      "newName": "normalizedValue",
+      "reason": "Temporary in same transformation/validation region; likely normalized intermediate. (low_confidence<0.7)",
+      "confidence": 0.36
+    },
+    {
+      "bindingId": "e@2081:12",
+      "oldName": "e",
+      "newName": "queryInput",
+      "reason": "Single function parameter in request/query-adjacent section; neutral query input naming. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "n@2083:4",
+      "oldName": "n",
+      "newName": "requestHelper",
+      "reason": "Initialized by calling `ee` and then called as function; appears to be a helper closure/wrapper. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "r@2084:4",
+      "oldName": "r",
+      "newName": "requestResult",
+      "reason": "Temporary after helper construction; likely stores intermediate result/state. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "i@2097:6",
+      "oldName": "i",
+      "newName": "nextCursor",
+      "reason": "Low-signal local in likely list/query flow; cursor-style name is conservative but plausible. (low_confidence<0.7)",
+      "confidence": 0.28
+    },
+    {
+      "bindingId": "e@2121:6",
+      "oldName": "e",
+      "newName": "routeTuple",
+      "reason": "Indexed call result (0..2) in path/key validation area; likely small tuple of route parts. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "t@2122:18",
+      "oldName": "t",
+      "newName": "builtKey",
+      "reason": "Initialized via `b(...)` with single use; likely constructed key/token. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "r@2151:38",
+      "oldName": "r",
+      "newName": "accountsMeta",
+      "reason": "Third extracted value from same account-focused call; likely metadata/auxiliary payload. (low_confidence<0.7)",
+      "confidence": 0.54
+    },
+    {
+      "bindingId": "i@2152:4",
+      "oldName": "i",
+      "newName": "sortedAccounts",
+      "reason": "Follows account ordering extraction; likely transformed/sorted array. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "n@2183:26",
+      "oldName": "n",
+      "newName": "threadId",
+      "reason": "Secondary identifier-like value adjacent to `id`; thread identifier is plausible in conversation domain. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "i@2185:4",
+      "oldName": "i",
+      "newName": "conversationRequest",
+      "reason": "Local temporary after extracting conversation identifiers; likely request payload/options. (low_confidence<0.7)",
+      "confidence": 0.47
+    },
+    {
+      "bindingId": "o@2190:4",
+      "oldName": "o",
+      "newName": "requestOptions",
+      "reason": "Generic local near end of scope with limited hints; options-like temporary is safest conservative rename. (low_confidence<0.7)",
+      "confidence": 0.34
+    }
+  ],
+  "renameMode": "quality_skipped",
+  "outputPath": "readable/codex-api-W_sHAw8n.js"
+}

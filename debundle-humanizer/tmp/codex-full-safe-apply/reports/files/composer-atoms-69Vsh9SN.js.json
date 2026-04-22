@@ -1,0 +1,427 @@
+{
+  "relativePath": "composer-atoms-69Vsh9SN.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/composer-atoms-69Vsh9SN.js",
+  "hash": "5e7f01afb4b3f293dc5c4c6ce9408b5e75f2cd880e094ff6e222b1c3b7bddd96",
+  "size": 3315,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 2 low-signal rename candidates before batching",
+    "llm_note: Renames were limited to bindings with moderate-to-strong semantic evidence from import paths, role hints, and embedded strings.",
+    "llm_note: Highly ambiguous local/import bindings (e.g., n, r, a, o, c, l, h, g, _, v, y, b, x) were intentionally left unchanged to stay conservative.",
+    "llm_note: No string protocol markers or stable exported API names were renamed.",
+    "llm_note: Renames are intentionally conservative due to partial context and minified symbols.",
+    "llm_note: Did not rename likely exported/stable protocol markers or string-based API identifiers.",
+    "llm_note: Several bindings (e.g., tuple/indexed temporaries) were left unchanged because their semantics were ambiguous without full AST/body context.",
+    "llm_note: Names are intentionally conservative and avoid changing known protocol strings or exported API surfaces.",
+    "llm_note: Several short-lived callback params were renamed generically due to limited structural context.",
+    "llm_note: For uncertain locals (e.g., workspace/thread context), confidence is lowered to reflect ambiguity.",
+    "llm_note: Renames are conservative and avoid changing any exported API or protocol/string markers.",
+    "llm_note: Some bindings have very limited references, so names favor neutral intent (query/mutation/cache) over specific behavior.",
+    "llm_note: If full AST context is available, callback parameter names at 215:* could be tightened further (for example exact updater signature).",
+    "llm_note: skipped rename apply due to quality gate (reject rate 0.63 above threshold 0.35)"
+  ],
+  "moduleSummary": "This module appears to manage composer-related configuration and query-cache flows, especially experimental feature flags and plugin-related toggles. It likely reads feature lists from an app-server request helper, updates config values via batch/upsert-style mutations, and invalidates/broadcasts related queries. Strings indicate support for thread/composer behavior settings (for example enter behavior, prompt history, auto-context, and confirmation-skip flags), with error handling around loading and updating experimental features.",
+  "interestingStrings": [
+    "./vscode-api-D-CkvzxH.js",
+    "./send-app-server-request-BTldVjKF.js",
+    "./config-queries-jUrDLWnn.js",
+    "./invalidate-queries-and-broadcast-CvMdrWgO.js",
+    "memories",
+    "chronicle",
+    "experimental-features",
+    "list",
+    "list-experimental-features",
+    "Failed to load experimental features",
+    "batch-write-config-value",
+    "upsert",
+    "Failed to update experimental feature",
+    "plugins",
+    "Failed to update plugins experimental feature",
+    "skip-full-access-confirm",
+    "skip-thread-branch-mismatch-confirm",
+    "composer-best-of-n",
+    "prompt-history",
+    "composer-auto-context-enabled",
+    "enter-behavior",
+    "enter"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "i@5:7",
+      "oldName": "i",
+      "newName": "timeConstants",
+      "reason": "Imported from vscode-api module and referenced with member hint \"ONE_MINUTE\", indicating a time/constants object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "d@12:22",
+      "oldName": "d",
+      "newName": "sendAppServerRequest",
+      "reason": "Imported from send-app-server-request module and called as a function.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "m@14:14",
+      "oldName": "m",
+      "newName": "invalidateQueriesAndBroadcast",
+      "reason": "Directly imported from invalidate-queries-and-broadcast module and called as function.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@17:22",
+      "oldName": "e",
+      "newName": "featureFlag",
+      "reason": "The parameter is accessed via `.name` and `.enabled`, which strongly matches an experimental feature flag item.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@35:18",
+      "oldName": "n",
+      "newName": "pageResult",
+      "reason": "This binding is used with `.data` and `.nextCursor`, a common paginated response shape.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "o@68:4",
+      "oldName": "o",
+      "newName": "queryClient",
+      "reason": "The binding exposes `getQueryData`, `setQueryData`, and `invalidateQueries`, which is a canonical query client interface.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "g@74:4",
+      "oldName": "g",
+      "newName": "broadcastInvalidation",
+      "reason": "Initialized from a helper call and used as a function; module imports include an invalidate-and-broadcast helper, matching this role.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "r@99:10",
+      "oldName": "r",
+      "newName": "cachedFeaturesByName",
+      "reason": "Initialized from getQueryData and then mapped; naming reflects cached, keyed feature data.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@104:21",
+      "oldName": "e",
+      "newName": "feature",
+      "reason": "Parameter has member access `.name`, indicating a feature object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@118:15",
+      "oldName": "n",
+      "newName": "unusedCurrent",
+      "reason": "Parameter is not referenced.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "r@118:18",
+      "oldName": "r",
+      "newName": "previousFeatures",
+      "reason": "Member hint directly indicates `previousFeatures` semantics.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@134:19",
+      "oldName": "e",
+      "newName": "unusedArg1",
+      "reason": "Unused parameter in callback.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@134:22",
+      "oldName": "t",
+      "newName": "unusedArg2",
+      "reason": "Unused parameter in callback.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@134:25",
+      "oldName": "n",
+      "newName": "featureName",
+      "reason": "Member hint indicates `featureName` usage.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "i@167:4",
+      "oldName": "i",
+      "newName": "queryClient",
+      "reason": "Uses getQueryData/setQueryData/invalidateQueries methods, matching a query client object.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "o@168:4",
+      "oldName": "o",
+      "newName": "vscodeApi",
+      "reason": "Likely initialized from VS Code API helper import and used as IPC bridge.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "n@196:10",
+      "oldName": "n",
+      "newName": "cachedFeatures",
+      "reason": "Initializer call includes getQueryData and then map; likely represents currently cached feature entries.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@201:21",
+      "oldName": "e",
+      "newName": "feature",
+      "reason": "Parameter has member access .name, matching iteration over feature objects.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "r@215:18",
+      "oldName": "r",
+      "newName": "previousFeatures",
+      "reason": "Member hint explicitly indicates previousFeatures semantics.",
+      "confidence": 0.95
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "u@12:14",
+      "oldName": "u",
+      "newName": "appServerRequestHelpers",
+      "reason": "Imported alongside request sender from send-app-server-request module but not clearly called directly; likely companion helpers/types. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "f@12:31",
+      "oldName": "f",
+      "newName": "createConfigMutation",
+      "reason": "Frequently called and module strings indicate many config write/update operations (batch-write-config-value, upsert, experimental features). (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "S@66:9",
+      "oldName": "S",
+      "newName": "listExperimentalFeatures",
+      "reason": "Function likely tied to \"list-experimental-features\" and load-failure string. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "C@165:9",
+      "oldName": "C",
+      "newName": "updateExperimentalFeature",
+      "reason": "Function location aligns with update-related strings (\"Failed to update experimental feature\", plugin variant). (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "w@253:4",
+      "oldName": "w",
+      "newName": "skipFullAccessConfirmMutation",
+      "reason": "Late-section call-generated binding likely corresponds to one of the config toggles; \"skip-full-access-confirm\" is a strong candidate. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "T@254:2",
+      "oldName": "T",
+      "newName": "skipThreadBranchMismatchConfirmMutation",
+      "reason": "Adjacent generated binding likely mapped to another nearby toggle key: \"skip-thread-branch-mismatch-confirm\". (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "E@255:2",
+      "oldName": "E",
+      "newName": "composerBestOfNMutation",
+      "reason": "Adjacent generated mutation-style binding likely tied to config key \"composer-best-of-n\". (low_confidence<0.7)",
+      "confidence": 0.54
+    },
+    {
+      "bindingId": "D@256:2",
+      "oldName": "D",
+      "newName": "promptHistoryMutation",
+      "reason": "Adjacent generated mutation-style binding likely tied to config key \"prompt-history\". (low_confidence<0.7)",
+      "confidence": 0.54
+    },
+    {
+      "bindingId": "O@257:2",
+      "oldName": "O",
+      "newName": "composerAutoContextEnabledMutation",
+      "reason": "Adjacent generated mutation-style binding likely tied to config key \"composer-auto-context-enabled\". (low_confidence<0.7)",
+      "confidence": 0.54
+    },
+    {
+      "bindingId": "x@95:9",
+      "oldName": "x",
+      "newName": "loadExperimentalFeatures",
+      "reason": "Function-scoped local near feature-list handling and query-cache mapping logic; likely responsible for loading feature data. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "S@132:6",
+      "oldName": "S",
+      "newName": "updateExperimentalFeature",
+      "reason": "Located near strings like \"Failed to update experimental feature\" and upsert/batch-write config behavior. (action_name_non_function)",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "C@147:6",
+      "oldName": "C",
+      "newName": "updatePluginsExperimentalFeature",
+      "reason": "Close to plugin-specific failure string; appears to be a specialized updater path. (action_name_non_function)",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@78:13",
+      "oldName": "e",
+      "newName": "featureEntry",
+      "reason": "Single-use callback parameter in feature transformation path. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "t@79:27",
+      "oldName": "t",
+      "newName": "featureName",
+      "reason": "Likely first element from entry destructuring during map/reduce of features. (low_confidence<0.7)",
+      "confidence": 0.6
+    },
+    {
+      "bindingId": "n@79:39",
+      "oldName": "n",
+      "newName": "featureValue",
+      "reason": "Likely second element from entry destructuring paired with feature name. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@97:13",
+      "oldName": "e",
+      "newName": "featureEntry",
+      "reason": "Mirrors earlier callback pattern in another feature processing block. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "t@98:27",
+      "oldName": "t",
+      "newName": "featureName",
+      "reason": "Likely entry key during transformation. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "n@98:39",
+      "oldName": "n",
+      "newName": "featureValue",
+      "reason": "Likely entry value during transformation. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "e@118:12",
+      "oldName": "e",
+      "newName": "accumulator",
+      "reason": "Reducer-like callback position with multiple params; generic accumulator naming is conservative. (low_confidence<0.7)",
+      "confidence": 0.43
+    },
+    {
+      "bindingId": "e@166:6",
+      "oldName": "e",
+      "newName": "settingsTuple",
+      "reason": "Heavy indexed access (0..9) strongly suggests tuple/array-style return value. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "s@169:4",
+      "oldName": "s",
+      "newName": "workspaceRoot",
+      "reason": "Profile hints emphasize workspace/thread context; this local is likely context input near request logic. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "c@171:6",
+      "oldName": "c",
+      "newName": "sendConfigUpdateRequest",
+      "reason": "Positioned near request/upsert flow; likely helper wrapping server request call. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "f@172:4",
+      "oldName": "f",
+      "newName": "invalidateConfigQueries",
+      "reason": "Likely paired with invalidate/broadcast helper import after writes. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "p@192:6",
+      "oldName": "p",
+      "newName": "settingValue",
+      "reason": "Appears in paired declarator likely from state tuple `[value, setter]` pattern. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "m@192:9",
+      "oldName": "m",
+      "newName": "setSettingValue",
+      "reason": "Likely second item of state tuple paired with `settingValue`. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "h@192:12",
+      "oldName": "h",
+      "newName": "updateExperimentalFeatureMutation",
+      "reason": "Function-scope local near experimental-feature update/error strings; likely holds a mutation helper or mutation result object. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "g@235:6",
+      "oldName": "g",
+      "newName": "updatePluginsExperimentalFeatureMutation",
+      "reason": "Nearby string hint explicitly mentions plugin experimental feature update failure, suggesting a dedicated mutation/reference. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@175:13",
+      "oldName": "e",
+      "newName": "queryClient",
+      "reason": "Parameter in cache/query-oriented arrow context; consistent with getQueryData/map usage patterns. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "t@176:23",
+      "oldName": "t",
+      "newName": "experimentalFeaturesQueryKey",
+      "reason": "Single-use local in query-related code likely stores a query key for feature list retrieval. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "e@194:13",
+      "oldName": "e",
+      "newName": "queryClient",
+      "reason": "Same structural pattern as other query-cache helpers in nearby lines. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@195:23",
+      "oldName": "t",
+      "newName": "featureDefinitionsByName",
+      "reason": "Immediately followed by mapped data usage; likely an intermediate keyed collection for features. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "e@215:12",
+      "oldName": "e",
+      "newName": "featureName",
+      "reason": "First parameter in update callback likely identifies target feature; naming kept generic due limited references. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "n@215:15",
+      "oldName": "n",
+      "newName": "nextValue",
+      "reason": "Unused second callback param often represents incoming value/toggle; conservative generic rename. (low_confidence<0.7)",
+      "confidence": 0.33
+    }
+  ],
+  "renameMode": "quality_skipped",
+  "outputPath": "readable/composer-atoms-69Vsh9SN.js"
+}

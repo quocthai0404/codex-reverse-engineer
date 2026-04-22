@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-04-22T02:12:33.093Z",
+  "inputDir": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected",
+  "totalFiles": 10,
+  "javaScriptFiles": 10,
+  "processedFiles": 10,
+  "files": [
+    {
+      "relativePath": "app-server-manager-hooks-otoIIVsF.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "quality_skipped",
+      "outputPath": "readable/app-server-manager-hooks-otoIIVsF.js"
+    },
+    {
+      "relativePath": "composer-atoms-69Vsh9SN.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "quality_skipped",
+      "outputPath": "readable/composer-atoms-69Vsh9SN.js"
+    },
+    {
+      "relativePath": "index-YyHBcz72.js",
+      "finalStatus": "completed",
+      "parserUsed": "meriyah",
+      "bundleType": "esm",
+      "renameMode": "skipped",
+      "outputPath": "readable/index-YyHBcz72.js"
+    },
+    {
+      "relativePath": "send-app-server-request-BTldVjKF.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "applied",
+      "outputPath": "readable/send-app-server-request-BTldVjKF.js"
+    },
+    {
+      "relativePath": "use-navigate-to-local-conversation-C47OClhF.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "quality_skipped",
+      "outputPath": "readable/use-navigate-to-local-conversation-C47OClhF.js"
+    },
+    {
+      "relativePath": "use-start-new-conversation-fcvTpDng.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "quality_skipped",
+      "outputPath": "readable/use-start-new-conversation-fcvTpDng.js"
+    },
+    {
+      "relativePath": "codex-api-W_sHAw8n.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "quality_skipped",
+      "outputPath": "readable/codex-api-W_sHAw8n.js"
+    },
+    {
+      "relativePath": "comments-collab-store-CaMLpxiK.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "applied",
+      "outputPath": "readable/comments-collab-store-CaMLpxiK.js"
+    },
+    {
+      "relativePath": "comments-BL219IPZ.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "esm",
+      "renameMode": "applied",
+      "outputPath": "readable/comments-BL219IPZ.js"
+    },
+    {
+      "relativePath": "vscode-api-D-CkvzxH.js",
+      "finalStatus": "completed",
+      "parserUsed": "babel",
+      "bundleType": "hybrid",
+      "renameMode": "applied",
+      "outputPath": "readable/vscode-api-D-CkvzxH.js"
+    }
+  ]
+}

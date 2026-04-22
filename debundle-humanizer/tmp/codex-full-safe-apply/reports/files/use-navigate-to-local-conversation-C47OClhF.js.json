@@ -1,0 +1,551 @@
+{
+  "relativePath": "use-navigate-to-local-conversation-C47OClhF.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/use-navigate-to-local-conversation-C47OClhF.js",
+  "hash": "51b7745e8cdf32dfce5cb67ec9eaaab9a46a5f8d1fde0d43a55ff193b76ead9a",
+  "size": 5498,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 7 low-signal rename candidates before batching",
+    "llm_note: Renames are intentionally conservative and source-string-driven; several vscode-api imports (`a`, `c`, `l`) were not renamed due to insufficient evidence in the provided scope.",
+    "llm_note: String protocol markers such as `start-conversation`, `navigate-to-route`, and `navigate-in-new-editor-tab` were treated as stable semantics and not altered directly.",
+    "llm_note: If full AST bodies/usages are available, confidence for helper/state names can be raised substantially.",
+    "llm_note: Renames are intentionally conservative due to limited AST/body detail in the provided dossier.",
+    "llm_note: Did not rename ambiguous helper/import bindings (e.g., `P`, `F`, `I`, `L`, `R`, `z`, and short hoisted helpers) because their semantic roles cannot be confirmed safely.",
+    "llm_note: String protocol markers such as `start-conversation`, `navigate-to-route`, and `navigate-in-new-editor-tab` were treated as stable and not altered.",
+    "llm_note: Renames were limited to bindings with clear structural or string-based evidence.",
+    "llm_note: Did not rename many short-lived callback params (e/t/n in tiny scopes) due to ambiguity and low confidence.",
+    "llm_note: Protocol/channel strings such as \"start-conversation\", \"navigate-to-route\", and \"navigate-in-new-editor-tab\" were intentionally not altered.",
+    "llm_note: Renames are conservative and avoid changing exported API names or protocol strings.",
+    "llm_note: Several bindings are generic callback params; names like `item`, `entry`, and `value` are intentionally minimal-risk.",
+    "llm_note: State-access patterns (`get`/`set`) appear atom/store-like, but names avoid assuming a specific state library API.",
+    "llm_note: Renames are intentionally conservative and limited to bindings with stronger semantic hints from member/literal usage.",
+    "llm_note: Ambiguous short-lived locals and generic parameters were left unchanged to avoid overfitting without full source context.",
+    "llm_note: No string protocol markers or exported API names were renamed.",
+    "llm_note: Renames are intentionally generic due to limited per-binding behavioral evidence in the provided scope-only dossier.",
+    "llm_note: No exported API names or protocol/string markers were renamed.",
+    "llm_note: skipped rename apply due to quality gate (reject rate 0.47 above threshold 0.35)"
+  ],
+  "moduleSummary": "This module appears to implement scratchpad/local-conversation navigation and creation flow: starting a new conversation (`start-conversation`), creating or reusing a projectless thread (including cwd/workspace-root handling), sending draft/follow-up messages, and routing to `/local/...` (including `navigate-to-route` / `navigate-in-new-editor-tab`). It also appears to emit error toasts and telemetry/logging when thread/chat creation or follow-up sending fails.",
+  "interestingStrings": [
+    "./vscode-api-D-CkvzxH.js",
+    "./send-app-server-request-BTldVjKF.js",
+    "./statsig-BxGAmDt2.js",
+    "./projectless-thread-DCqNhtch.js",
+    "./toast-signal-tQOyx0IA.js",
+    "./initial-route-atom-Dw-cEUnd.js",
+    "2302560359",
+    "scratchpad-0",
+    "/scratchpad",
+    "draft",
+    "queued_follow_up",
+    "started",
+    "starting",
+    "No projectless thread cwd found",
+    "start-conversation",
+    "text",
+    "projectless",
+    "Could not create thread",
+    "error",
+    "scratchpadPage.createError",
+    "Could not create chat",
+    "Toast shown when creating a thread from the scratchpad page fails",
+    "sending_follow_up",
+    "scratchpad-",
+    "Could not send follow up",
+    "/local/",
+    "navigate-in-new-editor-tab",
+    "navigate-to-route"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "n@3:7",
+      "oldName": "n",
+      "newName": "vscodeApi",
+      "reason": "Imported from `./vscode-api-...` and heavily referenced; likely the main VS Code bridge/helper binding.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "r@4:8",
+      "oldName": "r",
+      "newName": "navigateToRoute",
+      "reason": "Imported from vscode-api module and aligns with interesting string `navigate-to-route`.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "i@5:8",
+      "oldName": "i",
+      "newName": "navigateInNewEditorTab",
+      "reason": "Imported from vscode-api module; matches string `navigate-in-new-editor-tab`.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "p@16:8",
+      "oldName": "p",
+      "newName": "sendAppServerRequest",
+      "reason": "Imported from `./send-app-server-request-...`; name mirrors source module purpose.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "_@21:14",
+      "oldName": "_",
+      "newName": "trackEvent",
+      "reason": "Imported from statsig module and called as a function; likely analytics/event tracking.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "y@22:22",
+      "oldName": "y",
+      "newName": "getProjectlessThreadCwd",
+      "reason": "Imported from `projectless-thread` module; error string references missing projectless thread cwd.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "b@22:30",
+      "oldName": "b",
+      "newName": "createProjectlessThread",
+      "reason": "Imported from `projectless-thread` module; strings include `Could not create thread`.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "w@28:4",
+      "oldName": "w",
+      "newName": "inFlightThreadIds",
+      "reason": "Set-like variable (`has/add/delete`) used for deduplicating concurrent work.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "ie@333:9",
+      "oldName": "ie",
+      "newName": "useNavigateToLocalConversation",
+      "reason": "Function name strongly matches the file name (`use-navigate-to-local-conversation`), and this is the terminal top-level function declaration likely representing the module’s primary hook/export.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@81:17",
+      "oldName": "e",
+      "newName": "storeApi",
+      "reason": "High-reference function parameter exposing both get/set strongly suggests a state-store API object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@82:6",
+      "oldName": "n",
+      "newName": "draftState",
+      "reason": "Initialized from a selector/helper and used with members state/text/isIndented, matching scratchpad draft payload.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "r@84:6",
+      "oldName": "r",
+      "newName": "trimmedText",
+      "reason": "Used with trim() and length checks, indicating normalized user text prior to request branching.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@60:11",
+      "oldName": "e",
+      "newName": "atomApi",
+      "reason": "Function parameter with member hint get indicates atom/store accessor argument.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@62:13",
+      "oldName": "e",
+      "newName": "draft",
+      "reason": "Callback parameter carries state and isIndented fields, matching draft/scratchpad content object.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@71:11",
+      "oldName": "e",
+      "newName": "atomApi",
+      "reason": "Same structural role as other accessor-style helpers in nearby utility function.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@72:11",
+      "oldName": "e",
+      "newName": "draft",
+      "reason": "Same state/isIndented shape as the other draft-transform callback.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@51:11",
+      "oldName": "e",
+      "newName": "draftState",
+      "reason": "Single-argument callback using member state indicates draft state transformer/reader.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "a@87:4",
+      "oldName": "a",
+      "newName": "conversationRowRef",
+      "reason": "Referenced with `conversationId` and `rowId`, suggesting a small object carrying conversation row identity.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@142:14",
+      "oldName": "e",
+      "newName": "messagePart",
+      "reason": "Has members `state`, `isIndented`, and `text`, consistent with a rendered/structured message segment.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@163:11",
+      "oldName": "e",
+      "newName": "set",
+      "reason": "Function parameter exposes member hint `set`, typical write accessor naming.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@163:14",
+      "oldName": "t",
+      "newName": "value",
+      "reason": "Second parameter paired with `set` commonly represents value/update payload.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@164:12",
+      "oldName": "e",
+      "newName": "list",
+      "reason": "Parameter used with `.filter`, indicating array/list input.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@164:28",
+      "oldName": "e",
+      "newName": "entry",
+      "reason": "Inner callback parameter for a filter iteration element.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@166:11",
+      "oldName": "e",
+      "newName": "get",
+      "reason": "Function parameter exposes member hint `get`, typical read accessor naming.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@169:11",
+      "oldName": "e",
+      "newName": "set",
+      "reason": "Member hint `set` strongly indicates write accessor.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@173:17",
+      "oldName": "e",
+      "newName": "get",
+      "reason": "Member hint `get` indicates read accessor parameter.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "n@174:6",
+      "oldName": "n",
+      "newName": "seenIds",
+      "reason": "Uses `.has` and `.add`, indicating a Set used for deduplication by id-like key.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "r@175:4",
+      "oldName": "r",
+      "newName": "currentItems",
+      "reason": "Initialized via `get(...)` and used with merge/dedupe pattern; likely current list from state.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "a@181:4",
+      "oldName": "a",
+      "newName": "mergedItems",
+      "reason": "Uses `.push` while near dedupe structures, consistent with building output array.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "e@191:11",
+      "oldName": "e",
+      "newName": "set",
+      "reason": "Member hint `set` indicates setter accessor.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "t@191:14",
+      "oldName": "t",
+      "newName": "value",
+      "reason": "Companion parameter to `set` likely carries the value/update.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@194:11",
+      "oldName": "e",
+      "newName": "store",
+      "reason": "Exposes both `get` and `set`, indicating a state store/access object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@248:24",
+      "oldName": "n",
+      "newName": "followUpRequest",
+      "reason": "Parameter is referenced with fields like `conversationId` and `text`, which matches a follow-up/chat request payload shape.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "r@248:27",
+      "oldName": "r",
+      "newName": "conversationService",
+      "reason": "Parameter is used via `getConversation` and `needsResume`, suggesting a conversation access/resume helper/service.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@285:15",
+      "oldName": "e",
+      "newName": "queuedFollowUpItem",
+      "reason": "Param contains `state`, `conversationId`, `isIndented`, and `text`, consistent with a queued follow-up item.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@298:15",
+      "oldName": "e",
+      "newName": "sendingFollowUpItem",
+      "reason": "Same payload shape as queued follow-up plus `parentRowId`, matching an in-flight/sending follow-up representation.",
+      "confidence": 0.9
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "o@7:8",
+      "oldName": "o",
+      "newName": "startConversationIpc",
+      "reason": "Function import from vscode-api and module behavior references `start-conversation`. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "s@8:8",
+      "oldName": "s",
+      "newName": "createStateAtom",
+      "reason": "Called repeatedly to initialize several top-level state values (`A/j/M/N`); likely atom/signal factory. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "m@17:8",
+      "oldName": "m",
+      "newName": "sendStartConversationRequest",
+      "reason": "Companion request helper import; module contains `start-conversation` flow. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "g@19:7",
+      "oldName": "g",
+      "newName": "sendFollowUpRequest",
+      "reason": "Third request helper import and strings include follow-up lifecycle (`queued_follow_up`, `sending_follow_up`). (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "C@25:9",
+      "oldName": "C",
+      "newName": "buildScratchpadThreadId",
+      "reason": "Early helper function likely tied to `scratchpad-`/`scratchpad-0` identifier construction. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "T@29:9",
+      "oldName": "T",
+      "newName": "markThreadInFlight",
+      "reason": "Function adjacent to Set-like tracking variable; likely add/guard helper. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "E@32:9",
+      "oldName": "E",
+      "newName": "clearThreadInFlight",
+      "reason": "Paired helper with in-flight Set usage; likely cleanup/remove path. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "D@35:4",
+      "oldName": "D",
+      "newName": "SCRATCHPAD_BASE_ROUTE",
+      "reason": "Top-level constant near route-related logic and strings include `/scratchpad`. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "O@36:2",
+      "oldName": "O",
+      "newName": "LOCAL_ROUTE_PREFIX",
+      "reason": "Top-level constant likely tied to `/local/` string. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "k@37:2",
+      "oldName": "k",
+      "newName": "START_CONVERSATION_CHANNEL",
+      "reason": "Top-level constant likely representing IPC/protocol marker `start-conversation`. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "A@38:2",
+      "oldName": "A",
+      "newName": "draftStateAtom",
+      "reason": "State initialized via atom factory; `draft` appears in module strings. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "j@39:2",
+      "oldName": "j",
+      "newName": "queuedFollowUpStateAtom",
+      "reason": "State atom likely tied to `queued_follow_up` lifecycle string. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "M@40:2",
+      "oldName": "M",
+      "newName": "startingStateAtom",
+      "reason": "State atom likely tied to `starting`/`started` status strings. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "N@41:2",
+      "oldName": "N",
+      "newName": "sendingFollowUpStateAtom",
+      "reason": "State atom likely tied to `sending_follow_up` lifecycle string. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "t@81:20",
+      "oldName": "t",
+      "newName": "navigateOptions",
+      "reason": "Secondary parameter in the main navigation/action function is likely options influencing navigation behavior. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "i@86:6",
+      "oldName": "i",
+      "newName": "projectlessThreadCwd",
+      "reason": "Projectless/thread-related strings and cwd error text suggest this value is the cwd used when creating a projectless thread. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "e@105:14",
+      "oldName": "e",
+      "newName": "item",
+      "reason": "Single-use arrow parameter with no stronger hints; generic collection element name is safest. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@160:14",
+      "oldName": "e",
+      "newName": "item",
+      "reason": "Single-use arrow parameter without stable semantic hints. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@166:14",
+      "oldName": "t",
+      "newName": "key",
+      "reason": "Second arg in getter-like function likely identifies target key/field. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "n@166:17",
+      "oldName": "n",
+      "newName": "fallback",
+      "reason": "Third parameter in getter utility is often a default/fallback value. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@170:6",
+      "oldName": "t",
+      "newName": "nextState",
+      "reason": "Initialized from a call and then used with setter-oriented flow; likely computed next value. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "t@173:20",
+      "oldName": "t",
+      "newName": "items",
+      "reason": "Used once with surrounding set/dedupe logic; plural is a conservative collection guess. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "i@180:6",
+      "oldName": "i",
+      "newName": "seenRows",
+      "reason": "Also uses `.has`/`.add`, suggesting another dedupe Set for row-like values. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "e@192:12",
+      "oldName": "e",
+      "newName": "path",
+      "reason": "Used with `.includes`; in this module context routes/paths are common. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "t@194:14",
+      "oldName": "t",
+      "newName": "conversationId",
+      "reason": "Single auxiliary parameter in conversation-local module; likely identifier input. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "n@195:6",
+      "oldName": "n",
+      "newName": "existingRoutes",
+      "reason": "Initialized from `get(...)` and checked with `.includes`, consistent with existing path/route list. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "e@264:15",
+      "oldName": "e",
+      "newName": "threadCreationStatus",
+      "reason": "Arrow param exposes `state`; nearby literals include `started/starting` and thread creation errors, indicating status modeling. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "n@219:6",
+      "oldName": "n",
+      "newName": "routePath",
+      "reason": "Initialized from a `.get(...)` call and then used with `indexOf`, indicating string route/path parsing. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "r@220:4",
+      "oldName": "r",
+      "newName": "localRouteIndex",
+      "reason": "Value is result of `indexOf`, likely locating `/local/` or similar route marker. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "n@323:14",
+      "oldName": "n",
+      "newName": "showToast",
+      "reason": "Initialized via function call in scope near explicit toast-related strings and error-handling flows. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@333:12",
+      "oldName": "e",
+      "newName": "input",
+      "reason": "Function parameter with only one observed reference in provided scope metadata; `input` is a conservative neutral name that avoids over-asserting domain specifics. (low_confidence<0.7)",
+      "confidence": 0.24
+    },
+    {
+      "bindingId": "n@334:6",
+      "oldName": "n",
+      "newName": "result",
+      "reason": "Local `let` with two references is commonly used as an intermediate computed value; `result` is a conservative placeholder without assuming exact type. (low_confidence<0.7)",
+      "confidence": 0.21
+    }
+  ],
+  "renameMode": "quality_skipped",
+  "outputPath": "readable/use-navigate-to-local-conversation-C47OClhF.js"
+}

@@ -1,0 +1,2273 @@
+{
+  "relativePath": "comments-BL219IPZ.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/comments-BL219IPZ.js",
+  "hash": "8740e7b5627d6e5627ce5a4cfa9b52ce6637822e56c538c20309e17a5dcab117",
+  "size": 473586,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 7112 low-signal rename candidates before batching",
+    "llm_note: Did not rename local function bindings be@61:4 and Se@71:2 due to insufficient behavioral/context clues.",
+    "llm_note: Names were chosen to stay conservative, descriptive, and enum-focused without changing protocol strings or exported API contracts.",
+    "llm_note: Renames are conservative and mostly utility-oriented because only dossier metadata and strings were provided, not full source bodies.",
+    "llm_note: High-confidence renames are limited to clear enum/constant objects (DOM node types, spreadsheet alignment, shape geometry).",
+    "llm_note: Potential IPC/thread naming was applied only to the final pair with low confidence to avoid overcommitting.",
+    "llm_note: No exported stable API names or protocol marker strings were renamed.",
+    "llm_note: Renames are conservative and avoid altering exported/stable protocol markers.",
+    "llm_note: Several scopes clearly model CRDT item traversal; generic names like item/currentItem/position were preferred over speculative domain-specific labels.",
+    "llm_note: Low-confidence rename: u@4004:12 inferred only as a local predicate/helper function from call pattern.",
+    "llm_note: Names were kept domain-generic and conservative; no exported API names or protocol strings were altered.",
+    "llm_note: Given the module breadth, some early CRDT-related bindings may still be approximate without full body context.",
+    "llm_note: The scoped binding VariableDeclarator:9168:10 is most confidently interpreted as a normalized border object.",
+    "llm_note: Renames are conservative and based only on observed member usage hints.",
+    "llm_note: No exported API names or string protocol markers were renamed.",
+    "llm_note: Some rendering/layout locals (e.g., lineBuffer, drawCommand, decorationSegment) remain moderately uncertain without full control-flow context.",
+    "llm_note: Kept renames conservative and avoided changing any inferred protocol strings or exported API markers.",
+    "llm_note: Several early string-processing bindings (e.g., n@12432:14, T@12542:14, n@12683:14, e@12872:17, e@12970:18, T@13291:10) are likely parser internals but lacked enough domain certainty for non-generic renames.",
+    "llm_note: Spreadsheet-related scopes provided the strongest semantic evidence and therefore higher-confidence renames.",
+    "llm_note: Renames are conservative and based only on observed member usage patterns from the dossier.",
+    "llm_note: No exported API names or protocol/string markers were renamed.",
+    "llm_note: Several nearby helpers share very similar style/border shapes; where ambiguity remained, broader neutral names were preferred.",
+    "llm_note: Renames are conservative and avoid exported API/protocol marker changes.",
+    "llm_note: Repeated names like layoutRect/paragraph are scoped separately; collisions are expected to be harmless across different local scopes.",
+    "llm_note: Low-certainty case: n@17838:10 was named by array-transformation behavior rather than explicit domain fields.",
+    "llm_note: Renames are conservative and scoped to local/private bindings only; no exported API names or protocol strings were changed.",
+    "llm_note: Several image-related helpers appear adjacent; names prefer neutral 'input/options/payload' wording to avoid overcommitting to exact transport type.",
+    "llm_note: Confidence is reduced where only helper call hints (e.g., callee names) were available without full body context.",
+    "llm_note: Renames are intentionally conservative and avoid changing any exported or protocol-like string identifiers.",
+    "llm_note: For repeated startRow/startCol/rows/cols temporaries with unclear distinct roles, ordinal/generic names were used to minimize semantic overreach.",
+    "llm_note: Renames are conservative and local-semantic; no exported API names or protocol strings were changed.",
+    "llm_note: Many locals are repeated range temporaries; `targetRange` is intentionally reused across different scopes.",
+    "llm_note: For `e@25467:12`, type could be string or array-like; `sourceText` is chosen as a cautious neutral name.",
+    "llm_note: Names were chosen conservatively from observed field usage and mapper patterns.",
+    "llm_note: No exported API names or protocol strings were renamed.",
+    "llm_note: Low-confidence cases kept generic (e.g., targetInput, commentsById) where container type or exact semantics were ambiguous."
+  ],
+  "moduleSummary": "This module appears to implement comment-thread normalization and target-position extraction across presentation and spreadsheet sources. It includes geometry helpers (bounds, points, routing/shape options), conversion of document anchor/position payloads, and mappers for comments, authors, and threads (including resolution metadata).",
+  "interestingStrings": [
+    "./address-utils-CcD4uN9S.js",
+    "./presentation-BWF2spxt.js",
+    "./spreadsheet-BwRZscWq.js",
+    "number",
+    "utf-8",
+    "string",
+    "bigint",
+    "object",
+    "boolean",
+    "Method unimplemented",
+    "Unexpected case",
+    "Unexpected end of array",
+    "Integer out of Range",
+    "10000000-1000-4000-8000-100000000000",
+    "Equality",
+    "function",
+    "[object process]",
+    "production",
+    "true",
+    "--no-colors",
+    "no-color",
+    "--color",
+    "COLORTERM",
+    "TERM",
+    "color",
+    "0schema",
+    "doesn't match",
+    "Check failed",
+    "Constructor match failed",
+    "custom prop",
+    "failed to check custom prop",
+    "[+-]?\\d+.?\\d*",
+    "String doesn't match string template.",
+    "optional",
+    "undefined (optional)",
+    "never",
+    "null",
+    "Object property does not match",
+    "Record",
+    "Key doesn't match schema",
+    "Value doesn't match value",
+    "Tuple",
+    "Array",
+    "Intersectinon",
+    "Union",
+    "symbol",
+    "Expected value to be of type",
+    "Unhandled pattern",
+    "font-weight",
+    "bold",
+    "normal",
+    "blue",
+    "green",
+    "grey",
+    "red",
+    "purple",
+    "orange",
+    "black",
+    "load",
+    "sync",
+    "Type with the name",
+    "has already been defined with a different constructor",
+    "destroyed",
+    "destroy",
+    "[yjs] Tried to remove event handler that doesn't exist.",
+    "beforeObserverCalls",
+    "afterTransaction",
+    "[yjs]",
+    "Changed the client-id because another client seems to be using it.",
+    "afterTransactionCleanup",
+    "update",
+    "updateV2",
+    "subdocs",
+    "afterAllTransactions",
+    "beforeAllTransactions",
+    "beforeTransaction",
+    "stack-item-popped",
+    "redo",
+    "undo",
+    "stack-item-added",
+    "stack-item-updated",
+    "[yjs#509] Not same Y.Doc",
+    "stack-cleared",
+    "You must not compute changes after the event-handler fired.",
+    "delete",
+    "add",
+    "Invalid access: Add Yjs type to a document before reading data.",
+    "Unexpected content type in insert operation",
+    "Length exceeded!",
+    "Unexpected content type",
+    "insert",
+    "retain",
+    "ychange",
+    "removed",
+    "added",
+    "cleanup",
+    "Reference item not found",
+    "UNDEFINED",
+    "data-yjs-hook",
+    "This document was already integrated as a sub-document. You should create a second instance instead with the same guid.",
+    "undefined",
+    "node_env",
+    "development",
+    "__ $YJS$ __",
+    "Yjs was already imported. This breaks constructor checks and will lead to issues! - https://github.com/yjs/yjs/issues/438",
+    "Automatic",
+    "Sum",
+    "Count",
+    "Average",
+    "Max",
+    "Min",
+    "Product",
+    "CountNumbers",
+    "StandardDeviation",
+    "StandardDeviationP",
+    "Variance",
+    "VarianceP",
+    "None",
+    "PercentOfColumnTotal",
+    "PercentOfRowTotal",
+    "PercentOfGrandTotal",
+    "DifferenceFrom",
+    "PercentDifferenceFrom",
+    "General",
+    "Left",
+    "Center",
+    "Right",
+    "Fill",
+    "Justify",
+    "CenterAcrossSelection",
+    "Distributed",
+    "Compact",
+    "Outline",
+    "Tabular",
+    "__IF_TRUE_SENTINEL__",
+    "__IF_FALSE_SENTINEL__",
+    "rangeMetadata",
+    "#VALUE!",
+    "kind",
+    "ArrayValue row metadata is inconsistent",
+    "ArrayValue column metadata is inconsistent",
+    "NumberLiteral",
+    "StringLiteral",
+    "BooleanLiteral",
+    "ErrorLiteral",
+    "ArrayLiteral",
+    "RangeRef",
+    "FunctionCall",
+    "CallExpr",
+    "UnaryOp",
+    "BinaryOp",
+    "MissingArg",
+    "#NOT_IMPLEMENTED!",
+    "#REF!",
+    "Range",
+    "Cell",
+    "INDEX",
+    "_XLFN.INDEX",
+    "#DIV/0!",
+    "#NUM!",
+    "ColumnRange",
+    "WholeColumn",
+    "WholeRow",
+    "Named",
+    "range",
+    "scalar",
+    "#NAME?",
+    "Structured",
+    "Spill",
+    "Error",
+    "Lambda",
+    "!#REF!",
+    "drawingml",
+    "spreadsheetml",
+    "amber-100",
+    "#FEF3C6",
+    "amber-200",
+    "#FEE685",
+    "amber-300",
+    "#FFD230",
+    "amber-400",
+    "#FFB900",
+    "amber-50",
+    "#FFFBEB",
+    "amber-500",
+    "#FE9A00",
+    "amber-600",
+    "#E17100",
+    "amber-700",
+    "#BB4D00",
+    "amber-800",
+    "#973C00",
+    "amber-900",
+    "#7B3306",
+    "amber-950",
+    "#461901",
+    "#000000",
+    "blue-100",
+    "#DBEAFE",
+    "blue-200"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "g@19:8",
+      "oldName": "g",
+      "newName": "PresentationPatternType",
+      "reason": "Member names are PATTERN_TYPE_* constants from the presentation module.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "v@21:8",
+      "oldName": "v",
+      "newName": "PresentationAnchorType",
+      "reason": "Member names are ANCHOR_TYPE_* enum values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "b@23:7",
+      "oldName": "b",
+      "newName": "PresentationElementType",
+      "reason": "Member names are ELEMENT_TYPE_* values for presentation elements.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "S@25:8",
+      "oldName": "S",
+      "newName": "PresentationLegendPosition",
+      "reason": "Member names are LEGEND_POSITION_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "w@27:8",
+      "oldName": "w",
+      "newName": "PresentationColorType",
+      "reason": "Member names are COLOR_TYPE_* enum values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "T@28:8",
+      "oldName": "T",
+      "newName": "PresentationTickMarkType",
+      "reason": "Member names are TICK_MARK_* values.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "E@29:8",
+      "oldName": "E",
+      "newName": "PresentationFillType",
+      "reason": "Member names are FILL_TYPE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "D@30:8",
+      "oldName": "D",
+      "newName": "PresentationParentLabelLayout",
+      "reason": "Member names are PARENT_LABEL_LAYOUT_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "O@31:8",
+      "oldName": "O",
+      "newName": "PresentationMarkerSymbol",
+      "reason": "Member names are MARKER_SYMBOL_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "k@32:8",
+      "oldName": "k",
+      "newName": "PresentationMapArea",
+      "reason": "Member names are MAP_AREA_* enum values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "A@33:8",
+      "oldName": "A",
+      "newName": "PresentationScatterStyle",
+      "reason": "Member names are SCATTER_STYLE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "j@34:8",
+      "oldName": "j",
+      "newName": "PresentationLineStyle",
+      "reason": "Member names are LINE_STYLE_* values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "M@35:8",
+      "oldName": "M",
+      "newName": "PresentationTrendlineType",
+      "reason": "Member names are TRENDLINE_TYPE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "N@36:8",
+      "oldName": "N",
+      "newName": "PresentationAxisCrosses",
+      "reason": "Member names are CROSSES_* axis crossing modes.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "F@41:8",
+      "oldName": "F",
+      "newName": "PresentationChartType",
+      "reason": "Member names are CHART_TYPE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "oe@45:8",
+      "oldName": "oe",
+      "newName": "PresentationAxisPosition",
+      "reason": "Member names are AXIS_POSITION_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "se@46:8",
+      "oldName": "se",
+      "newName": "PresentationMapProjection",
+      "reason": "Member names are MAP_PROJECTION_* values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "I@47:8",
+      "oldName": "I",
+      "newName": "PresentationMapDataLevel",
+      "reason": "Member names are MAP_DATA_LEVEL_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "_e@57:7",
+      "oldName": "_e",
+      "newName": "PresentationLineEndType",
+      "reason": "Member names are LINE_END_TYPE_* values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "ve@58:8",
+      "oldName": "ve",
+      "newName": "PresentationAlignmentType",
+      "reason": "Member names are ALIGNMENT_TYPE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "L@60:23",
+      "oldName": "L",
+      "newName": "SpreadsheetDataValidationOperator",
+      "reason": "Member names are DATA_VALIDATION_OPERATOR_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "R@60:31",
+      "oldName": "R",
+      "newName": "SpreadsheetCellDataType",
+      "reason": "Member names are CELL_DATA_TYPE_* values.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "z@60:39",
+      "oldName": "z",
+      "newName": "SpreadsheetDataValidationType",
+      "reason": "Member names are DATA_VALIDATION_TYPE_* constants.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "Wn@811:2",
+      "oldName": "Wn",
+      "newName": "detectColorSupport",
+      "reason": "Flags like '--no-colors', '--color', 'COLORTERM', 'TERM' indicate terminal color support detection.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "Hr@1146:2",
+      "oldName": "Hr",
+      "newName": "DomNodeType",
+      "reason": "Member set exactly matches DOM Node type constants.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "Us@5572:2",
+      "oldName": "Us",
+      "newName": "SpreadsheetHorizontalAlignment",
+      "reason": "Members match known spreadsheet horizontal alignment enum values.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "Y@7131:4",
+      "oldName": "Y",
+      "newName": "ShapeGeometryType",
+      "reason": "Large constant object with many SHAPE_GEOMETRY_* members indicates geometry type enum/table.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@583:8",
+      "oldName": "e",
+      "newName": "leftValue",
+      "reason": "Parameter is compared using constructor/length/size/keys/get style checks, indicating one side of an equality comparison.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@583:11",
+      "oldName": "t",
+      "newName": "rightValue",
+      "reason": "Companion comparison parameter to leftValue in a symmetric equality routine.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "u@1919:6",
+      "oldName": "u",
+      "newName": "pendingStruct",
+      "reason": "Has id/getMissing/integrate behavior with constructor and length access, consistent with a struct waiting for integration.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "n@2225:8",
+      "oldName": "n",
+      "newName": "item",
+      "reason": "Uses deleted/parentSub/parent plus constructor checks; generic CRDT item entity is most conservative.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@2404:8",
+      "oldName": "e",
+      "newName": "transaction",
+      "reason": "Carries doc/scope/currStackItem/deleteFilter/emit/ignoreRemoteMapChanges fields, matching transaction state.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@2494:41",
+      "oldName": "e",
+      "newName": "transaction",
+      "reason": "Includes changedParentTypes/origin/afterState/beforeState/deleteSet/doc, classic transaction payload fields.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "i@2714:6",
+      "oldName": "i",
+      "newName": "firstSortedEntry",
+      "reason": "Built via map/filter/sort then indexed at [0], indicating first element of sorted results.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "r@3046:6",
+      "oldName": "r",
+      "newName": "currentItem",
+      "reason": "Uses left/right/id/parent/deleted/countable/length, typical for traversal over linked CRDT items.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "r@3224:6",
+      "oldName": "r",
+      "newName": "currentItem",
+      "reason": "Same item-like fields (right/deleted/countable/length/content) in a local traversal/manipulation block.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "o@3322:6",
+      "oldName": "o",
+      "newName": "leftItem",
+      "reason": "Has prev/right/id/countable/deleted/length, suggesting item tracked from the left/previous side.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "s@3360:6",
+      "oldName": "s",
+      "newName": "targetItem",
+      "reason": "Supports right/id/delete with deleted/countable/length checks, indicating an item selected for mutation/deletion.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@3675:11",
+      "oldName": "t",
+      "newName": "position",
+      "reason": "Carries left/right/index/currentAttributes, matching a mutable cursor/position state during insertion/formatting.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "n@3799:14",
+      "oldName": "n",
+      "newName": "position",
+      "reason": "Uses left/right/currentAttributes/forward, again indicating traversal cursor state.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@3889:11",
+      "oldName": "t",
+      "newName": "item",
+      "reason": "Combines content/deleted/countable/delete/left/right, a direct CRDT item being inspected or modified.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@3948:11",
+      "oldName": "t",
+      "newName": "position",
+      "reason": "Contains currentAttributes/left/right/forward/index, consistent with position-tracking object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "i@3998:12",
+      "oldName": "i",
+      "newName": "nextItem",
+      "reason": "Has right link plus content/deleted/length/delete operations, likely the next traversed item.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "i@4177:8",
+      "oldName": "i",
+      "newName": "changeMap",
+      "reason": "Map-like object with forEach/get/set/delete/size in a class method, representing accumulated changes.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@4347:10",
+      "oldName": "e",
+      "newName": "currentItem",
+      "reason": "Local with content/deleted/next/parent in class method context, consistent with item traversal.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@5151:11",
+      "oldName": "t",
+      "newName": "item",
+      "reason": "Referenced with structural fields like id/right/parent/content/deleted/keep/redone, indicating a CRDT-like operation/item node.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "a@5153:6",
+      "oldName": "a",
+      "newName": "currentItem",
+      "reason": "Iterated/updated via markDeleted/keep/redone and link fields right/parent, suggesting loop cursor over items.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@5178:11",
+      "oldName": "t",
+      "newName": "item",
+      "reason": "Uses parent/left/right/content/redone fields; consistent with an item parameter in structural traversal.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "d@5185:6",
+      "oldName": "d",
+      "newName": "scanItem",
+      "reason": "Tracks left/right/redone and lastId while scanning sequence state.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@5408:14",
+      "oldName": "e",
+      "newName": "item",
+      "reason": "Class method parameter with constructor/origin/id/content/deleted/right/keep fields, matching serialized CRDT item record.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@5458:10",
+      "oldName": "e",
+      "newName": "writer",
+      "reason": "Invokes writeInfo/writeLeftID/writeRightID/writeParentInfo/writeString, indicating an encoder/writer object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@5544:20",
+      "oldName": "e",
+      "newName": "summaryFunction",
+      "reason": "Compared against automatic/sum/count/average/max/min/product/countNumbers/standardDeviation variants.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@5561:18",
+      "oldName": "e",
+      "newName": "showDataAs",
+      "reason": "Matched to none/percentOfColumnTotal/percentOfRowTotal/differenceFrom-style display modes.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@5572:18",
+      "oldName": "e",
+      "newName": "horizontalAlignment",
+      "reason": "Compared with general/left/center/right/fill/justify/centerAcrossSelection/distributed alignment tokens.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@5658:12",
+      "oldName": "e",
+      "newName": "valueNode",
+      "reason": "Has kind/value/elements/ref fields, suggesting parsed formula/value AST node.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@5997:15",
+      "oldName": "t",
+      "newName": "evaluationContext",
+      "reason": "Provides currentSheet/getCellValue/resolveNamedReference/resolveStructuredReference methods.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@6055:12",
+      "oldName": "e",
+      "newName": "referenceNode",
+      "reason": "Uses kind/addr/base/name/sheet/reference fields, consistent with reference expression object.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "n@6363:6",
+      "oldName": "n",
+      "newName": "hslColor",
+      "reason": "Initialized from Uc(...) and then uses s/l/h channels.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@6401:15",
+      "oldName": "t",
+      "newName": "colorTransform",
+      "reason": "Contains satMod/lumMod/lumOff/tint/shade properties typically used in OOXML color transforms.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@6955:8",
+      "oldName": "t",
+      "newName": "normalizedToken",
+      "reason": "Created from trim(), then toLowerCase()/startsWith(), indicating normalized string token input.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@7131:19",
+      "oldName": "e",
+      "newName": "shapeGeometryEnum",
+      "reason": "Contains many SHAPE_GEOMETRY_* constants; clearly an enum/object of geometry identifiers.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@8155:16",
+      "oldName": "e",
+      "newName": "fillSpec",
+      "reason": "Fields include color/pattern/stops/gradientKind/angleDeg/imageReference/stretchFillRect, indicating fill definition input.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@8789:10",
+      "oldName": "t",
+      "newName": "styleTables",
+      "reason": "Groups fonts/fills/borders/cellXfs/cellStyles/cellStyleXfs/dxfs/indexedColors/mruColors/numberFormats.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@8847:8",
+      "oldName": "n",
+      "newName": "styleRef",
+      "reason": "Stores fillId/fontId/borderId/numberFormatId and alignment/wrapText references.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@8868:13",
+      "oldName": "e",
+      "newName": "styleInput",
+      "reason": "Method parameter carrying font/fill/border/number format/alignment/wrap fields to build normalized style.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "a@8873:8",
+      "oldName": "a",
+      "newName": "cellXf",
+      "reason": "Constructed with fontId/fillId/borderId/xfId/applyFont and other XF-like properties.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@8921:31",
+      "oldName": "e",
+      "newName": "styleParts",
+      "reason": "Parameter bundles fill/font/border/numberFormat components for style operations.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@9158:16",
+      "oldName": "e",
+      "newName": "borderInput",
+      "reason": "Parameter has top/bottom/left/right/diagonal edge definitions.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@9168:10",
+      "oldName": "t",
+      "newName": "normalizedBorder",
+      "reason": "Local object includes edge fields plus diagonalUp/diagonalDown flags, consistent with normalized border output.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@9180:11",
+      "oldName": "e",
+      "newName": "borderConfig",
+      "reason": "Parameter is accessed via border-side keys (top/bottom/left/right/diagonal*), indicating a border configuration object.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@9203:10",
+      "oldName": "e",
+      "newName": "normalizedBorderConfig",
+      "reason": "Local value in same border-shape context likely stores transformed/normalized border settings.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@9235:10",
+      "oldName": "t",
+      "newName": "cellXfRecord",
+      "reason": "Contains fontId/fillId/borderId/xfId/numFmtId and alignment/apply flags, matching an XF-style record.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@9251:11",
+      "oldName": "e",
+      "newName": "cellStyleInput",
+      "reason": "Method parameter with XF-like fields and number format/alignment properties suggests incoming cell style data.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@9270:10",
+      "oldName": "e",
+      "newName": "normalizedCellStyle",
+      "reason": "Local variable in same XF mapping flow likely represents canonicalized style output.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@9306:12",
+      "oldName": "e",
+      "newName": "borderInput",
+      "reason": "Function parameter with border-side keys indicates border input object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@9307:6",
+      "oldName": "t",
+      "newName": "borderOutput",
+      "reason": "Local value in border-conversion function likely accumulates output border object.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@9527:12",
+      "oldName": "e",
+      "newName": "placeholderStyleConfig",
+      "reason": "Parameter includes placeholderIndex/type, textStyle, levelStyles, fontReference.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "y@9587:6",
+      "oldName": "y",
+      "newName": "placeholderStyleResolver",
+      "reason": "Initialized from a call and used with findPlaceholder/titleLevelStyles/bodyLevelStyles/otherLevelStyles.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "e@9682:12",
+      "oldName": "e",
+      "newName": "fontDescriptor",
+      "reason": "Parameter has style/weight/stretch/family fields consistent with a font descriptor.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@9724:10",
+      "oldName": "n",
+      "newName": "textMetrics",
+      "reason": "Initialized via measureText and holds ascent/descent bounding box metrics.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "n@9897:6",
+      "oldName": "n",
+      "newName": "paragraphListStyle",
+      "reason": "Contains bullet character, indentation, spacing, and autonumbering fields.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@10053:10",
+      "oldName": "t",
+      "newName": "baseStyleEntry",
+      "reason": "Loaded via get(...) and includes basedOn/textStyle/paragraphStyle/tags fields.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "t@10396:17",
+      "oldName": "t",
+      "newName": "paragraphNode",
+      "reason": "Destructured parameter includes textStyle, paragraphStyle, margins/indent, and runs.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "r@10398:15",
+      "oldName": "r",
+      "newName": "layoutContext",
+      "reason": "Companion parameter carries spacing unit, defaults, box width, theme map, wrap, and scale context.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "u@10406:8",
+      "oldName": "u",
+      "newName": "resolvedParagraphStyle",
+      "reason": "Computed from helper call and includes indentation, bullets, line spacing, and autonumber fields.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "j@10450:10",
+      "oldName": "j",
+      "newName": "lineBuffer",
+      "reason": "Array-like local manipulated with push/pop/slice/reduce while laying out text content.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@10777:11",
+      "oldName": "e",
+      "newName": "drawCommand",
+      "reason": "Parameter includes draw/ctx/box/linkRects/rotationDeg used in render path.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "s@10785:8",
+      "oldName": "s",
+      "newName": "canvasContext",
+      "reason": "Uses typical CanvasRenderingContext2D members: save/translate/rotate/font/fillText/strokeStyle.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@10868:22",
+      "oldName": "e",
+      "newName": "lineLayout",
+      "reason": "Arrow param carries segments, width/height, alignment, baselines, and max ascent/descent.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "o@10938:10",
+      "oldName": "o",
+      "newName": "decorationSegment",
+      "reason": "Contains color/startXPx/endXPx with ascent/descent metrics, likely underline/decoration segment data.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "e@11445:12",
+      "oldName": "e",
+      "newName": "baseTextStyle",
+      "reason": "First of two style-like params with anchor/rotation/font/alignment/fill fields; likely merge source.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@11445:15",
+      "oldName": "t",
+      "newName": "overrideTextStyle",
+      "reason": "Second style-like param in same function, heavily referenced, likely applied over base style.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@11714:31",
+      "oldName": "t",
+      "newName": "resolvedTextStyle",
+      "reason": "Local style object includes text formatting plus inset fields, suggesting final merged style.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@12015:16",
+      "oldName": "e",
+      "newName": "ssfNamespace",
+      "reason": "Parameter exposes version, parse_date_code, general format helpers, load, and table internals consistent with SSF namespace object.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "n@12295:23",
+      "oldName": "n",
+      "newName": "dateParts",
+      "reason": "Parameter is accessed via component-like fields (y, m, d, H, M, S, u, q, D), indicating structured date/time parts.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@13511:12",
+      "oldName": "e",
+      "newName": "styleRecord",
+      "reason": "Parameter fields (numFmtId, fillId, fontId, borderId, apply*) match a low-level spreadsheet style record/object.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "n@13511:18",
+      "oldName": "n",
+      "newName": "styleSpec",
+      "reason": "Parameter contains high-level style inputs (numberFormatCode, fill, font, textColor, align, wrapText, borders).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@13662:6",
+      "oldName": "n",
+      "newName": "styleIds",
+      "reason": "Local object tracks fontId/fillId/borderId/numFmtId, representing resolved style identifier set.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "o@14058:4",
+      "oldName": "o",
+      "newName": "columnRange",
+      "reason": "Call result exposes startCol/endCol and rowStart/rowEnd, indicating a parsed range with explicit column bounds.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "i@14142:55",
+      "oldName": "i",
+      "newName": "sheetAdapter",
+      "reason": "Object exposes worksheet-like methods (__getRows, __getCell, __getOrCreateRow, render metadata), acting as an adapter/facade.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "o@14143:4",
+      "oldName": "o",
+      "newName": "rowColumnRange",
+      "reason": "Call result has startRow/endRow and colStart/colEnd, suggesting normalized row/column range bounds.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@14256:12",
+      "oldName": "e",
+      "newName": "fontSpec",
+      "reason": "Parameter fields (color, bold, italic, size, name) are a font/style specification.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@14361:10",
+      "oldName": "t",
+      "newName": "bounds",
+      "reason": "Initialized from getBounds-like call and used with rows/cols properties.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@14366:10",
+      "oldName": "n",
+      "newName": "tableShape",
+      "reason": "Initialized value contains ragged, colCounts, rows, cols, matching structural table shape metadata.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "r@14457:33",
+      "oldName": "r",
+      "newName": "cellContext",
+      "reason": "Arrow-function parameter carries cell plus relativeRow/relativeCol and absolute row/col coordinates.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@14570:10",
+      "oldName": "e",
+      "newName": "cellRangeBounds",
+      "reason": "Initialized from getBounds and used with startRow/startCol/rows/cols.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@14598:10",
+      "oldName": "e",
+      "newName": "selectionBounds",
+      "reason": "Same getBounds-shaped object with startRow/startCol/rows/cols in a nearby method.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "n@14692:8",
+      "oldName": "n",
+      "newName": "worksheet",
+      "reason": "Initialized via getWorksheet and then used for column sync/layout invalidation flow.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "r@14719:31",
+      "oldName": "r",
+      "newName": "cellPosition",
+      "reason": "Parameter carries cell/row/col plus relativeRow/relativeCol fields.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@14765:7",
+      "oldName": "e",
+      "newName": "cellStyle",
+      "reason": "Parameter has styleIndex/fill/font/border/numberFormat/alignment style fields.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@14817:7",
+      "oldName": "e",
+      "newName": "cellStyle",
+      "reason": "Same style payload shape as other style conversion helpers.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "t@14833:8",
+      "oldName": "t",
+      "newName": "borderState",
+      "reason": "Temporary object tracks top/bottom/left/right and diagonal flags.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "n@14834:8",
+      "oldName": "n",
+      "newName": "normalizedBorderState",
+      "reason": "Second border-like temporary with same edge/diagonal members suggests normalized/intermediate state.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "e@14847:7",
+      "oldName": "e",
+      "newName": "borderInput",
+      "reason": "Parameter includes border edges plus insideHorizontal/insideVertical and diagonal settings.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@14849:10",
+      "oldName": "t",
+      "newName": "borderOutput",
+      "reason": "Local built from borderInput-like fields including inside and diagonal flags.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@14863:7",
+      "oldName": "e",
+      "newName": "borderSpec",
+      "reason": "Heavily referenced border parameter containing edge/inside/diagonal properties.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "o@14864:10",
+      "oldName": "o",
+      "newName": "borderBlueprint",
+      "reason": "Local includes border sides plus hasValues, consistent with a blueprint/snapshot object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@14889:7",
+      "oldName": "e",
+      "newName": "styleSpec",
+      "reason": "Style-like parameter with fill/font/border/number format/alignment feature bag fields.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@15085:29",
+      "oldName": "t",
+      "newName": "edgeKey",
+      "reason": "Arrow parameter appears to iterate/select border meta keys (inside/diagonal variants).",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "t@15118:30",
+      "oldName": "t",
+      "newName": "borderKey",
+      "reason": "Parameter spans full border key set including outer/inside/diagonal entries.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@15226:10",
+      "oldName": "e",
+      "newName": "borderBlueprintSnapshot",
+      "reason": "Initialized by getBorderBlueprintSnapshot and read as edge/diagonal object.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@15227:8",
+      "oldName": "t",
+      "newName": "borderSnapshotData",
+      "reason": "Companion local with the same border side fields derived from snapshot context.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "t@15574:6",
+      "oldName": "t",
+      "newName": "fillProto",
+      "reason": "Local comes from toProto and has color/pattern/gradientStops fill-related members.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@15718:19",
+      "oldName": "t",
+      "newName": "textRun",
+      "reason": "Parameter includes run-level fields id/text/hyperlink/citations/review marks/textStyle.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "t@15862:19",
+      "oldName": "t",
+      "newName": "paragraph",
+      "reason": "Parameter contains bullet, indentation, spacing, style, and runs.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@15944:14",
+      "oldName": "e",
+      "newName": "paragraphSpacing",
+      "reason": "Parameter focuses on bullet/margin/indent/spaceBefore/spaceAfter fields.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@16141:12",
+      "oldName": "e",
+      "newName": "paragraphStyleSpec",
+      "reason": "Function parameter includes bullet/indent/margin and paragraphStyle.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@16314:12",
+      "oldName": "e",
+      "newName": "textBoxStyle",
+      "reason": "Parameter includes text box typography/layout properties (bold, lineSpacing, alignment, anchor, autoFit, wrap, insets).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@16315:6",
+      "oldName": "t",
+      "newName": "textBoxClassMap",
+      "reason": "Local includes className plus style flags, suggesting constructed mapping/output style object.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "e@16336:12",
+      "oldName": "e",
+      "newName": "textStyle",
+      "reason": "Scoped function parameter with core text style fields (bold/italic/underline/fontSize/lineSpacing/alignment).",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@17075:7",
+      "oldName": "e",
+      "newName": "paragraphStyleA",
+      "reason": "Private-method parameter has paragraph/text style fields (styleId, textStyle, bulletCharacter, spacing/indent), likely one side of a style comparison/merge.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@17075:10",
+      "oldName": "t",
+      "newName": "paragraphStyleB",
+      "reason": "Sibling parameter with same paragraph-style shape as first parameter, likely second operand.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "e@17135:12",
+      "oldName": "e",
+      "newName": "paragraph",
+      "reason": "Function parameter includes runs plus paragraph-level bullet/indent/spacing/style fields.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@17175:12",
+      "oldName": "e",
+      "newName": "textStyleInput",
+      "reason": "Parameter is read through bold/italic/underline/fontSize/color, indicating inbound text style data.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "t@17177:6",
+      "oldName": "t",
+      "newName": "textStyleProto",
+      "reason": "Local includes fill and toProto usage, suggesting proto-serialization form of text style.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@17232:12",
+      "oldName": "e",
+      "newName": "paragraph",
+      "reason": "Same field profile as other paragraph converters (runs, bulletCharacter, spacing, styleId).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@17283:12",
+      "oldName": "e",
+      "newName": "paragraphStyle",
+      "reason": "Contains only paragraph style attributes (bullet/indent/spacing/styleId/paragraphStyle).",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@17294:12",
+      "oldName": "e",
+      "newName": "fillStyle",
+      "reason": "Fields type/color/pattern/angleDeg/gradientKind/stops strongly indicate fill/gradient descriptor.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@17373:19",
+      "oldName": "t",
+      "newName": "textStyleResolver",
+      "reason": "Defaulted class-method parameter exposes getDefaultTextStyle/setDefaultTextStyle/resolveTextStyle hooks.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@17727:7",
+      "oldName": "e",
+      "newName": "textBoxStyleInput",
+      "reason": "Parameter mixes text style + container layout attributes (anchor, vertical, rotation, lineSpacing).",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@17728:10",
+      "oldName": "t",
+      "newName": "normalizedTextBoxStyle",
+      "reason": "Local mirrors input style fields and is likely a normalized/assembled style object used downstream.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@17779:10",
+      "oldName": "n",
+      "newName": "shapeTextSettings",
+      "reason": "Call result carries style, verticalAlignment, autoFit, wrap, insets properties for text container settings.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "e@18242:16",
+      "oldName": "e",
+      "newName": "layoutRect",
+      "reason": "Parameter holds left/top/width/height plus rotation/flips in non-EMU units.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "t@18263:21",
+      "oldName": "t",
+      "newName": "layoutRectEmu",
+      "reason": "Parameter fields are xEmu/yEmu/widthEmu/heightEmu with rotation/flips.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@18289:15",
+      "oldName": "e",
+      "newName": "layoutRect",
+      "reason": "Same left/top/width/height + transform flags profile as coordinate conversion helpers.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@18294:10",
+      "oldName": "t",
+      "newName": "normalizedLayoutRect",
+      "reason": "Local temporary with left/top/width/height/rotation/flip fields likely used after normalization.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@18386:10",
+      "oldName": "e",
+      "newName": "currentLayoutRect",
+      "reason": "Private-method local stores geometry rectangle with transforms.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@18402:10",
+      "oldName": "t",
+      "newName": "emuRect",
+      "reason": "Private-method parameter explicitly uses xEmu/yEmu/widthEmu/heightEmu fields.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@18440:10",
+      "oldName": "e",
+      "newName": "layoutRect",
+      "reason": "Method parameter is standard rect+transform bundle in non-EMU coordinates.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@18533:10",
+      "oldName": "t",
+      "newName": "emuBounds",
+      "reason": "Local variable carries EMU coordinate properties and transform flags.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "d@18705:4",
+      "oldName": "d",
+      "newName": "padding",
+      "reason": "Initializer produces object with left/right/top/bottom, consistent with padding or insets.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@18891:19",
+      "oldName": "t",
+      "newName": "shapeNode",
+      "reason": "Parameter includes bbox/id/name/zIndex/type/effects/children/placeholderIndex, matching a shape tree node.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@19093:10",
+      "oldName": "e",
+      "newName": "autoFitSettings",
+      "reason": "Local variable groups autoFit, autoFitScale, autoFitLineSpaceReduction, and wrap.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@19209:7",
+      "oldName": "e",
+      "newName": "geometryOptions",
+      "reason": "Parameter fields are geometric transform properties (left/top/width/height/rotation/flip flags).",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@19211:10",
+      "oldName": "t",
+      "newName": "normalizedGeometry",
+      "reason": "Local variable mirrors geometry fields and likely holds transformed/defaulted geometry data.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@19616:12",
+      "oldName": "e",
+      "newName": "imageInput",
+      "reason": "Parameter includes contentType/prompt/dataUrl/blob/uri/path, indicating polymorphic image source input.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@19617:6",
+      "oldName": "t",
+      "newName": "normalizedImageInput",
+      "reason": "Local includes normalized contentType/prompt/data/uri derived from image input variants.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@19667:12",
+      "oldName": "e",
+      "newName": "imagePlacementOptions",
+      "reason": "Fields (alt/fit/position/frame/crop/geometry/blob) indicate image placement and rendering options.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@19672:6",
+      "oldName": "t",
+      "newName": "imageDataPayload",
+      "reason": "Initialized from helper call and contains contentType/prompt/data, likely prepared binary/image payload.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@19673:4",
+      "oldName": "n",
+      "newName": "imageRequestBody",
+      "reason": "Combines placement options with prepared image dataUrl/prompt/content metadata for outgoing request object.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@19982:8",
+      "oldName": "t",
+      "newName": "normalizedImagePromptOptions",
+      "reason": "Initialized via helper and references alt/fit/prompt, indicating normalized prompt-based image options.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@20001:13",
+      "oldName": "e",
+      "newName": "imageGenerationOptions",
+      "reason": "Parameter contains prompt/kind/fit/size/quality/background/outputFormat typical of generation settings.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@20055:8",
+      "oldName": "e",
+      "newName": "imageProto",
+      "reason": "Local appears to come from conversion call and carries proto-related image fields including toProto hint.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@20153:8",
+      "oldName": "t",
+      "newName": "imageSource",
+      "reason": "Private method parameter includes data/uri/contentType/prompt, consistent with raw image source descriptor.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@20361:12",
+      "oldName": "e",
+      "newName": "chartOptions",
+      "reason": "Parameter contains chart-level settings (title/categories/series/legend/display blanks/plot area styling).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "r@20362:6",
+      "oldName": "r",
+      "newName": "normalizedChartOptions",
+      "reason": "Local variable tracks cleaned/expanded chart options including title and per-chart-type options.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@20429:12",
+      "oldName": "e",
+      "newName": "seriesOptions",
+      "reason": "Fields map directly to chart series configuration (values/xValues/formulas/format/stroke/marker).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@20430:6",
+      "oldName": "t",
+      "newName": "normalizedSeriesOptions",
+      "reason": "Local aggregates optional series fields into normalized form.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@20489:6",
+      "oldName": "t",
+      "newName": "barChartOptions",
+      "reason": "Members are bar-chart-specific (direction/grouping/gapWidth/overlap/bar3dShape).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@20563:12",
+      "oldName": "e",
+      "newName": "conditionalFormatRule",
+      "reason": "Fields (type/aboveAverage/stdDev/operator/formula/colors/thresholds) match conditional formatting rule schema.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@20685:12",
+      "oldName": "e",
+      "newName": "fontStyle",
+      "reason": "Contains color/bold/italic/size/name, matching text font style options.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@20698:12",
+      "oldName": "e",
+      "newName": "borderStyle",
+      "reason": "Parameter uses top/bottom/left/right/diagonal properties typical of border styling.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@20700:6",
+      "oldName": "t",
+      "newName": "normalizedBorderStyle",
+      "reason": "Local appears to be normalized representation of border sides/diagonal flags.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@20731:12",
+      "oldName": "e",
+      "newName": "fillStyle",
+      "reason": "Fields include solid/pattern/gradient/image fill characteristics and related geometry.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@20787:6",
+      "oldName": "t",
+      "newName": "normalizedFillStyle",
+      "reason": "Local captures transformed fill properties (gradient stops, rects, image refs, path type).",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@20911:12",
+      "oldName": "e",
+      "newName": "sparklineOptions",
+      "reason": "Members (locationRange/sourceData/axis/markers/dateAxisRange/colors) align with sparkline configuration.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "r@20912:6",
+      "oldName": "r",
+      "newName": "normalizedSparklineOptions",
+      "reason": "Local variable stores resolved sparkline uid/range/color marker properties.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@21023:12",
+      "oldName": "e",
+      "newName": "validationErrorOptions",
+      "reason": "Fields are errorTitle/errorMessage/errorStyle/showErrorMessage, typical data-validation error config.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@21174:12",
+      "oldName": "e",
+      "newName": "placeholderSpec",
+      "reason": "Parameter fields (fill, line, zIndex, placeholderType, placeholderIndex, position, anchor) indicate a placeholder descriptor object.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@21872:12",
+      "oldName": "e",
+      "newName": "iconSetRuleConfig",
+      "reason": "Fields iconSet/thresholds/showValue/reverse/custom/percent match icon-set conditional-format configuration.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@22081:10",
+      "oldName": "e",
+      "newName": "validationRule",
+      "reason": "Fields type/operator/formula1/formula2 align with a data validation rule object.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@22127:10",
+      "oldName": "e",
+      "newName": "errorAlertConfig",
+      "reason": "Fields errorTitle/errorMessage/errorStyle/showErrorMessage indicate validation error alert settings.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@22148:10",
+      "oldName": "t",
+      "newName": "normalizedErrorAlertConfig",
+      "reason": "Same error alert fields as adjacent binding; likely normalized/converted variant.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@22254:6",
+      "oldName": "t",
+      "newName": "trimmedText",
+      "reason": "Used with trim/startsWith/endsWith/slice and length checks, indicating trimmed string processing.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@22904:8",
+      "oldName": "e",
+      "newName": "nextToken",
+      "reason": "Has type/value and comes from peekNonWhitespace in parser-like method.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "n@23203:8",
+      "oldName": "n",
+      "newName": "leftRangeRef",
+      "reason": "Initialized via exprToRangeRef and used with kind/addr/sheet/row/col; likely one side of a pair.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "r@23204:6",
+      "oldName": "r",
+      "newName": "rightRangeRef",
+      "reason": "Sibling to leftRangeRef with identical structure from exprToRangeRef.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@23508:12",
+      "oldName": "e",
+      "newName": "rangeCopyContext",
+      "reason": "Parameter includes source/destination bounds and read/write helpers for formula/value copying.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@23586:12",
+      "oldName": "e",
+      "newName": "shiftOperationContext",
+      "reason": "Contains sourceBounds, direction, destinationRow, and destinationCol for range shift/move logic.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "t@23810:10",
+      "oldName": "t",
+      "newName": "cellStylePatch",
+      "reason": "Holds style/layout fields (fill, font, borders, numberFormat, alignment, row/column sizing).",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@23872:23",
+      "oldName": "e",
+      "newName": "dataValidationConfig",
+      "reason": "Parameter includes rule/prompt/errorAlert/list/allowBlank/showInputMessage etc., matching validation config.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@23878:10",
+      "oldName": "t",
+      "newName": "validationPayload",
+      "reason": "Local object mirrors core validation fields and appears to be transformed/serialized payload.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "r@24190:8",
+      "oldName": "r",
+      "newName": "sheetAdapter",
+      "reason": "Used with workbook/getRange/cell read-write helpers (__getOrCreateCell, __setRawValue, writeCellInputToYjs).",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@24298:10",
+      "oldName": "t",
+      "newName": "normalizedRangeBounds",
+      "reason": "Initializer yields startRow/startCol/rows/cols object in class method; likely normalized rectangular bounds for subsequent operations.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@24337:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Initialized from a call and then used via `rows/cols/startRow/startCol`, indicating a computed range object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@24354:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Same structural usage (`rows/cols/startRow/startCol`) in a nearby class method suggests another computed range.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "i@24378:8",
+      "oldName": "i",
+      "newName": "targetRange",
+      "reason": "Heavily referenced object with range-shape fields strongly suggests main range iteration target.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "a@24379:8",
+      "oldName": "a",
+      "newName": "worksheet",
+      "reason": "Used with workbook/cell internals (`getRange`, `__getCell`, `__getOrCreateCell`, notifications), consistent with a sheet object.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@24595:10",
+      "oldName": "t",
+      "newName": "targetRange",
+      "reason": "Call result with `startRow/startCol/rows/cols` indicates normalized range/bounds.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "n@24648:10",
+      "oldName": "n",
+      "newName": "targetRange",
+      "reason": "Same range-members pattern as other call-initialized locals.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@24698:10",
+      "oldName": "e",
+      "newName": "worksheet",
+      "reason": "Interacts with workbook and low-level cell mutation helpers, matching a sheet/worksheet receiver.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@24700:10",
+      "oldName": "t",
+      "newName": "targetRange",
+      "reason": "Range-dimension fields indicate iteration bounds for cell updates.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@24744:10",
+      "oldName": "e",
+      "newName": "worksheet",
+      "reason": "Same internal sheet-cell APIs as other worksheet-like bindings.",
+      "confidence": 0.75
+    },
+    {
+      "bindingId": "t@24746:10",
+      "oldName": "t",
+      "newName": "targetRange",
+      "reason": "Contains `cols/rows/startRow/startCol`, fitting computed selection bounds.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@24790:10",
+      "oldName": "t",
+      "newName": "worksheet",
+      "reason": "Referenced with `workbook`, `name`, and cell mutation hooks; likely current worksheet context.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "r@24818:18",
+      "oldName": "r",
+      "newName": "cellModel",
+      "reason": "Initialized via `__getOrCreateCell` and accessed as `{formula,value,dataType,address}`.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@24827:18",
+      "oldName": "i",
+      "newName": "cellModel",
+      "reason": "Same arrow-function local shape from `__getOrCreateCell` and cell fields.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@24836:18",
+      "oldName": "i",
+      "newName": "cellModel",
+      "reason": "Same pattern: local cell object with formula/value/dataType/address.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@24859:10",
+      "oldName": "i",
+      "newName": "worksheet",
+      "reason": "Used with workbook/name plus cell-write and notification internals, consistent with sheet context.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "s@24877:10",
+      "oldName": "s",
+      "newName": "selectionRange",
+      "reason": "Call-initialized object with `rows/cols/startRow/startCol`; likely user-selected range.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "c@24878:8",
+      "oldName": "c",
+      "newName": "boundingBox",
+      "reason": "Explicit `init_call:getBoundingBox` plus range fields strongly indicates bounding box result.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@25203:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Private-method local with canonical range dimensions.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@25245:10",
+      "oldName": "n",
+      "newName": "targetRange",
+      "reason": "Private-method call result using range shape fields.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@25262:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Same range object member pattern as nearby bindings.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@25296:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Private method local representing range bounds (`rows/cols/startRow/startCol`).",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@25316:10",
+      "oldName": "e",
+      "newName": "targetRange",
+      "reason": "Repeated range-like call output in private helper.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@25335:7",
+      "oldName": "e",
+      "newName": "cellInput",
+      "reason": "Parameter contains `value`, `dataType`, `formula`, `paragraphs`, matching incoming cell content payload.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@25623:16",
+      "oldName": "e",
+      "newName": "styleSpec",
+      "reason": "Method parameter has style/proto-related members (`proto`, `width`, `weight`, `fill`, `color`, `style`), indicating a style descriptor object.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "s@26025:4",
+      "oldName": "s",
+      "newName": "routingStyle",
+      "reason": "Object includes clearancePx, portStubPx, bendPenaltyPx, cornerRadiusPx, and maxBendsOverride, which match connector/edge routing options.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "d@26035:4",
+      "oldName": "d",
+      "newName": "endAnchor",
+      "reason": "Parallel to another Wx-derived variable with point/normal fields, likely the opposite endpoint anchor.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "i@26226:6",
+      "oldName": "i",
+      "newName": "shapeRect",
+      "reason": "Produced by Cg with x/y/width/height access, indicating a rectangle from shape geometry.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "i@26406:6",
+      "oldName": "i",
+      "newName": "targetRect",
+      "reason": "Also Cg-derived and used as x/y/width/height rectangle in a nearby function.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "n@27330:6",
+      "oldName": "n",
+      "newName": "bounds",
+      "reason": "Initialized by eC and read via minX/maxX/minY/maxY, clearly a bounding box object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@27383:12",
+      "oldName": "e",
+      "newName": "rect",
+      "reason": "Function parameter with x, y, width, height fields; generic rectangle input.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@27457:19",
+      "oldName": "t",
+      "newName": "shapeProto",
+      "reason": "Parameter has proto/className/geometry/fill/line/shadow/position fields, suggesting a raw shape proto payload.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "s@27814:10",
+      "oldName": "s",
+      "newName": "geometryModel",
+      "reason": "Computed via OC and includes bounds, geometry, adjustments, customPaths, and flip flags.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@27934:12",
+      "oldName": "e",
+      "newName": "commentAnchor",
+      "reason": "Parameter carries position/kind/from/to indices and adjustmentList, consistent with anchor/target metadata for comments.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "n@28059:6",
+      "oldName": "n",
+      "newName": "bounds",
+      "reason": "eC result with min/max coordinates, reused as a bounding box in this function.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@28296:22",
+      "oldName": "t",
+      "newName": "targetRef",
+      "reason": "Method param includes slide/element/textRange/cell/range/proto; acts as polymorphic reference to a comment target.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@28472:8",
+      "oldName": "e",
+      "newName": "targetInput",
+      "reason": "Arrow param includes spreadsheetCell/spreadsheetRange/slide/element/textRange variants; normalized target source input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@28538:18",
+      "oldName": "t",
+      "newName": "commentRecord",
+      "reason": "Contains id/authorId/body/parentId/timestamps/reactions/citations; clearly a comment entity payload.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@28653:8",
+      "oldName": "e",
+      "newName": "positionInput",
+      "reason": "Uses xEmu/yEmu/unit/x/y fields; likely converts raw coordinate units into normalized position.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@28670:8",
+      "oldName": "e",
+      "newName": "commentDto",
+      "reason": "Arrow mapper over comment-like fields including body, authorId, reactions, citations, position, timestamps.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "t@28718:18",
+      "oldName": "t",
+      "newName": "authorRecord",
+      "reason": "Parameter fields match author/user identity data (displayName, initials, email, avatarUrl, provider/user ids).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@28773:11",
+      "oldName": "e",
+      "newName": "authorInput",
+      "reason": "Similar author fields without guaranteed id; likely input being normalized into an author model.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@28796:8",
+      "oldName": "e",
+      "newName": "authorDto",
+      "reason": "Arrow mapper including id + display fields, likely DTO-to-model transform for authors.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@28859:16",
+      "oldName": "e",
+      "newName": "threadRecord",
+      "reason": "Contains id/target/comments/status/resolvedBy/resolvedAt, matching a comment thread aggregate.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@28892:21",
+      "oldName": "t",
+      "newName": "threadInput",
+      "reason": "Another thread-shaped param with comments/status/resolution fields, likely conversion/update input.",
+      "confidence": 0.88
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "nt@178:2",
+      "oldName": "nt",
+      "newName": "createTypeError",
+      "reason": "Early small helper function in a cluster with type-related strings likely constructs standardized errors. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "it@194:2",
+      "oldName": "it",
+      "newName": "assertCondition",
+      "reason": "Likely assertion/check helper based on nearby validation/error strings like 'Check failed'. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "B@201:2",
+      "oldName": "B",
+      "newName": "getValueType",
+      "reason": "Common minified helper name in validator blocks; string hints include many JS primitive type labels. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "dt@245:2",
+      "oldName": "dt",
+      "newName": "isObjectLike",
+      "reason": "Frequent foundational predicate in schema/type-check sections. (low_confidence<0.7)",
+      "confidence": 0.35
+    },
+    {
+      "bindingId": "Tt@367:2",
+      "oldName": "Tt",
+      "newName": "isStringValue",
+      "reason": "One of several adjacent primitive validators is likely string-specific. (low_confidence<0.7)",
+      "confidence": 0.3
+    },
+    {
+      "bindingId": "Et@368:2",
+      "oldName": "Et",
+      "newName": "isNumberValue",
+      "reason": "Companion validator in same area; primitive type literals include 'number'. (low_confidence<0.7)",
+      "confidence": 0.3
+    },
+    {
+      "bindingId": "Dt@371:2",
+      "oldName": "Dt",
+      "newName": "isBooleanValue",
+      "reason": "Another adjacent primitive-check helper; 'boolean' appears in type hints. (low_confidence<0.7)",
+      "confidence": 0.29
+    },
+    {
+      "bindingId": "Pt@387:2",
+      "oldName": "Pt",
+      "newName": "isBigIntValue",
+      "reason": "Primitive validation cluster includes 'bigint'. (low_confidence<0.7)",
+      "confidence": 0.29
+    },
+    {
+      "bindingId": "V@389:2",
+      "oldName": "V",
+      "newName": "validateSchemaValue",
+      "reason": "High-reference validator-style helper near schema/error strings ('0schema', 'doesn't match'). (low_confidence<0.7)",
+      "confidence": 0.44
+    },
+    {
+      "bindingId": "An@686:2",
+      "oldName": "An",
+      "newName": "parseUuid",
+      "reason": "UUID literal '10000000-1000-4000-8000-100000000000' strongly suggests UUID utility code nearby. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "H@791:2",
+      "oldName": "H",
+      "newName": "isNodeProcessLike",
+      "reason": "String '[object process]' implies process/environment detection helper. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "U@2075:2",
+      "oldName": "U",
+      "newName": "encodeUtf8",
+      "reason": "Presence of 'utf-8' and integer range/end-of-array errors suggests binary/text encoding helper. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "sa@2126:2",
+      "oldName": "sa",
+      "newName": "decodeUtf8",
+      "reason": "Likely paired with encoding helpers in same binary/text block. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "la@2141:2",
+      "oldName": "la",
+      "newName": "readVarInt",
+      "reason": "Errors like 'Unexpected end of array' and 'Integer out of Range' are common in varint readers. (low_confidence<0.7)",
+      "confidence": 0.38
+    },
+    {
+      "bindingId": "fa@2168:2",
+      "oldName": "fa",
+      "newName": "writeVarInt",
+      "reason": "Likely sibling of integer reader/writer helpers in serialization section. (low_confidence<0.7)",
+      "confidence": 0.38
+    },
+    {
+      "bindingId": "W@2372:2",
+      "oldName": "W",
+      "newName": "createValidationContext",
+      "reason": "Mid-level high-use helper in schema/validation pipeline. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "Ia@2852:2",
+      "oldName": "Ia",
+      "newName": "normalizeAddress",
+      "reason": "Imported address-utils module suggests address normalization helper exists. (low_confidence<0.7)",
+      "confidence": 0.26
+    },
+    {
+      "bindingId": "Ua@3006:2",
+      "oldName": "Ua",
+      "newName": "compareEquality",
+      "reason": "Interesting string 'Equality' suggests comparator/equality utility. (low_confidence<0.7)",
+      "confidence": 0.33
+    },
+    {
+      "bindingId": "To@3653:2",
+      "oldName": "To",
+      "newName": "createRequestHelper",
+      "reason": "Given profile hints, this appears plausibly in request/helper infrastructure; kept generic. (low_confidence<0.7)",
+      "confidence": 0.24
+    },
+    {
+      "bindingId": "xp@11089:2",
+      "oldName": "xp",
+      "newName": "buildThreadRequest",
+      "reason": "Near module tail and profile hints indicate thread/request-related helper; naming kept conservative. (low_confidence<0.7)",
+      "confidence": 0.23
+    },
+    {
+      "bindingId": "Z@11090:2",
+      "oldName": "Z",
+      "newName": "threadRequestHandler",
+      "reason": "Companion high-reference function likely orchestrates thread/channel request flow. (low_confidence<0.7)",
+      "confidence": 0.25
+    },
+    {
+      "bindingId": "kg@18221:4",
+      "oldName": "kg",
+      "newName": "areValuesEqual",
+      "reason": "Function-like binding; nearby utility patterns and equality-oriented hints suggest a general value comparison helper. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "n@1483:10",
+      "oldName": "n",
+      "newName": "structSlice",
+      "reason": "Initialized from a call and then accessed via _map/_start/_length, suggesting a sliced/mapped struct segment. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "e@1851:8",
+      "oldName": "e",
+      "newName": "updateDecoder",
+      "reason": "Parameter exposes restDecoder/readClient/readInfo/readLen/readLeftID/readRightID/readParentInfo/readString methods, matching update decoding context. (action_name_non_function)",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "i@1901:6",
+      "oldName": "i",
+      "newName": "sortedPending",
+      "reason": "Variable is filtered/sorted/popped and length-checked, indicating a pending queue/list processed in order. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "o@1911:6",
+      "oldName": "o",
+      "newName": "missingRefState",
+      "reason": "Initialized from require and used with refs/i fields; likely tracks unresolved references and index/state. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "e@2620:13",
+      "oldName": "e",
+      "newName": "updateDecoder",
+      "reason": "Function parameter again provides readClient/readInfo/readLeftID/readRightID/readParentInfo/readString/readLen APIs. (action_name_non_function)",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "u@4004:12",
+      "oldName": "u",
+      "newName": "shouldStop",
+      "reason": "Function-valued local helper in traversal/manipulation flow; likely predicate-like control callback. (low_confidence<0.7)",
+      "confidence": 0.41
+    },
+    {
+      "bindingId": "t@6844:6",
+      "oldName": "t",
+      "newName": "hexPrefix",
+      "reason": "Derived via index access and uppercase slice operations; likely a leading token/prefix in hex-color parsing. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "n@13403:12",
+      "oldName": "n",
+      "newName": "parts",
+      "reason": "Initialized from call result and used with indexed access, length, and join, consistent with an array of parsed parts. (indexed_value_non_tuple_name)",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "f@12532:22",
+      "oldName": "f",
+      "newName": "input",
+      "reason": "Parameter is heavily processed with string operations (match/replace/indexOf/substr/charAt), but specific domain is unclear. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "o@12715:22",
+      "oldName": "o",
+      "newName": "input",
+      "reason": "Parameter is treated as a string undergoing normalization/parsing operations; conservative generic name is safest. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "n@17838:10",
+      "oldName": "n",
+      "newName": "mappedRuns",
+      "reason": "Derived from index 0 and array operations (map/filter/every/length), likely transformed run list. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "n@21274:6",
+      "oldName": "n",
+      "newName": "resourceInfoA",
+      "reason": "Object has path/prompt/dataUrl/contentType/uri; likely one of two similarly processed resource descriptors. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@21319:6",
+      "oldName": "t",
+      "newName": "resourceInfoB",
+      "reason": "Matches sibling variable shape (path/prompt/dataUrl/contentType/uri), suggesting paired resource descriptor handling. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "r@23940:10",
+      "oldName": "r",
+      "newName": "rangeBoundsA",
+      "reason": "Constructed object with startRow/startCol/rows/cols; specific semantic role unclear, so generic bounds naming. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "n@23961:10",
+      "oldName": "n",
+      "newName": "rangeBoundsB",
+      "reason": "Same bounds shape as adjacent variables; likely another intermediate range region. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "n@23991:10",
+      "oldName": "n",
+      "newName": "rangeBoundsC",
+      "reason": "Same startRow/startCol/rows/cols structure; conservative ordinal naming due to ambiguity. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "a@24025:10",
+      "oldName": "a",
+      "newName": "rangeBoundsD",
+      "reason": "Another computed bounds object with the same rectangular range fields. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "a@24060:10",
+      "oldName": "a",
+      "newName": "rangeBoundsE",
+      "reason": "Range rectangle object; exact role unclear, so generic suffix naming kept conservative. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "e@24166:10",
+      "oldName": "e",
+      "newName": "rangeBoundsF",
+      "reason": "Same range bounds schema as neighboring temporaries. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "n@24189:8",
+      "oldName": "n",
+      "newName": "activeRangeBounds",
+      "reason": "High-reference bounds object (rows/cols/startRow/startCol) likely central range in method flow. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "e@25467:12",
+      "oldName": "e",
+      "newName": "sourceText",
+      "reason": "Function parameter used with string/array-like operations (`includes`, `indexOf`, `slice`, `length`); text-like is safest. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "n@25900:6",
+      "oldName": "n",
+      "newName": "pathSegments",
+      "reason": "Initialized from split(), then accessed by index and length and sliced; likely a segmented string/path token list. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "u@26029:6",
+      "oldName": "u",
+      "newName": "startAnchor",
+      "reason": "Created via Wx and used with point/normal fields; likely one endpoint anchor in a connector computation. (action_name_non_function)",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "l@28067:4",
+      "oldName": "l",
+      "newName": "normalizedCorners",
+      "reason": "Array from map(), indexed at 0..3 and length-checked, likely transformed corner points/values. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "t@28868:18",
+      "oldName": "t",
+      "newName": "threadSeedComment",
+      "reason": "Includes target/author/body/position/status metadata, likely used to initialize/create a thread from first comment. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "r@29156:10",
+      "oldName": "r",
+      "newName": "commentsById",
+      "reason": "Local created and populated via add() from thread comments and ids/targets, suggesting an id-indexed comment collection/set/map. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "t@16337:6",
+      "oldName": "t",
+      "newName": "textStyle",
+      "reason": "Local object is accessed via bold/italic/underline/fontSize/lineSpacing/alignment/color/style fields, matching a text style aggregate. (collision)",
+      "confidence": 0.9
+    }
+  ],
+  "renameMode": "applied",
+  "outputPath": "readable/comments-BL219IPZ.js"
+}

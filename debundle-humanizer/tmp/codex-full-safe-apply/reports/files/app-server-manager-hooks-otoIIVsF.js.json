@@ -1,0 +1,720 @@
+{
+  "relativePath": "app-server-manager-hooks-otoIIVsF.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/app-server-manager-hooks-otoIIVsF.js",
+  "hash": "e809d16d772807df86c86f9e3d210f5fe6a0a674e140ae14a33113b3247d1e7b",
+  "size": 7623,
+  "parserUsed": "babel",
+  "bundleType": "esm",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 3 low-signal rename candidates before batching",
+    "llm_note: Renames are intentionally conservative and avoid changing any stable string protocol markers.",
+    "llm_note: Many imported helper bindings from vscode-api/send-app-server-request are ambiguous without full callsite bodies; they were left unchanged to avoid overfitting.",
+    "llm_note: If you provide the full source text, confidence and coverage can be increased significantly.",
+    "llm_note: Renames were kept highly conservative due to limited per-binding behavioral context in the provided scope metadata.",
+    "llm_note: No string protocol/channel markers were renamed.",
+    "llm_note: Most single-letter function bindings were not renamed because available hints were insufficient to distinguish specific IPC/request semantics safely.",
+    "llm_note: Renames are intentionally conservative and scoped by bindingId to avoid collisions across repeated minified names.",
+    "llm_note: No string protocol markers or likely stable exported API names were renamed.",
+    "llm_note: Several early function-local bindings remain somewhat uncertain due to limited structural context; confidence reflects that.",
+    "llm_note: Renames are conservative and focused on bindings with direct API/member evidence (getMaybeForConversationId, getForHostId, getHostId, addRegistryCallback).",
+    "llm_note: Several short-lived params (e.g., single-reference e/t variables without member usage) were intentionally left unchanged due to ambiguity.",
+    "llm_note: No string protocol markers or stable exported API names were renamed.",
+    "llm_note: Renames are conservative and avoid changing known protocol markers (e.g., \"recent-conversations\", \"recent-conversations-meta\").",
+    "llm_note: For low-confidence entries (especially around 196 and destructured fields at 204), names are intentionally generic to reduce semantic overreach.",
+    "llm_note: No exported stable API names were targeted in this set.",
+    "llm_note: Renames are conservative due to limited local evidence (no member-access hints for this scope).",
+    "llm_note: No string protocol markers or stable exported API names were altered.",
+    "llm_note: If AST/property-level context is available, conversationId/hostId assignments should be revalidated for exactness.",
+    "llm_note: Rename is conservative and based only on local member usage plus module-level string hints.",
+    "llm_note: No exported API names or protocol marker strings were altered.",
+    "llm_note: Renames are intentionally conservative due to scope-limited evidence and missing full function body.",
+    "llm_note: No stable exported API names or protocol strings were changed.",
+    "llm_note: If broader file context is provided, domain-specific renames (conversation/host/thread-oriented) could be made with higher confidence.",
+    "llm_note: Renames were limited to high-confidence bindings to stay conservative.",
+    "llm_note: Most tuple/indexed variables (useState/useMemo-like arrays) were left unchanged due ambiguous slot semantics.",
+    "llm_note: No exported API names or protocol/string markers were altered.",
+    "llm_note: Renames were kept conservative due to partial scope visibility and lack of full AST/body context.",
+    "llm_note: Callback parameters tied to explicit member hints (`addAnyConversationCallback`, `addAnyConversationMetaCallback`, `getMaybeForConversationId`) were prioritized as highest-confidence.",
+    "llm_note: Stable string protocol markers (e.g., `recent-conversations`, `recent-conversations-meta`) were not altered.",
+    "llm_note: Renames were kept conservative and limited to bindings with direct behavioral clues (member usage or nearby string signals).",
+    "llm_note: Did not rename ambiguous short locals (e.g., m/h/_/x/S/r/i/t) where intent is plausible but not sufficiently provable from provided hints.",
+    "llm_note: No string protocol markers or presumed exported API names were changed.",
+    "llm_note: skipped rename apply due to quality gate (reject rate 0.48 above threshold 0.35)"
+  ],
+  "moduleSummary": "This module appears to implement React hooks around AppServerManager lifecycle and conversation/thread data syncing, including cache updates for recent conversations and meta queries. It interacts with config notices, emits/logs failures like \"recent_conversations_refresh_failed\", and handles missing manager cases for conversationId/hostId. The code likely bridges VS Code/API request helpers with query-cache state updates for conversation-related IPC/data channels.",
+  "interestingStrings": [
+    "./react-BE0_fAZJ.js",
+    "./logger-BJWlfVIC.js",
+    "./vscode-api-D-CkvzxH.js",
+    "./send-app-server-request-BTldVjKF.js",
+    "./statsig-BxGAmDt2.js",
+    "./config-queries-jUrDLWnn.js",
+    "4114442250",
+    "features.remote_connections",
+    "object",
+    "remote_connections",
+    "1042620455",
+    "remote_control_connections",
+    "thread-sort-key",
+    "updated_at",
+    "registry_delete_manager",
+    "disconnected",
+    "No AppServerManager registered for conversationId:",
+    "No AppServerManager registered for hostId:",
+    "connected",
+    "unauthed",
+    "created_at",
+    "recent_conversations_refresh_failed",
+    "AppServerManager for host",
+    "not found",
+    "react.memo_cache_sentinel",
+    "recent-conversations",
+    "recent-conversations-meta",
+    "always"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "n@3:14",
+      "oldName": "n",
+      "newName": "createLogger",
+      "reason": "Imported from the logger module and used as a call to initialize a module-level logger instance.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "C@27:4",
+      "oldName": "C",
+      "newName": "logger",
+      "reason": "Initialized from the logger factory and used repeatedly as a logging object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "E@51:9",
+      "oldName": "E",
+      "newName": "getManagerForConversationId",
+      "reason": "Strong string signal: \"No AppServerManager registered for conversationId:\" suggests this function resolves/validates manager lookup by conversation ID.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "D@82:9",
+      "oldName": "D",
+      "newName": "getManagerForHostId",
+      "reason": "Strong string signal: \"No AppServerManager registered for hostId:\" suggests host-based manager lookup helper.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "x@25:14",
+      "oldName": "x",
+      "newName": "isStatsigGateEnabled",
+      "reason": "Imported from statsig module, called as a function, and nearby literals reference feature gates (e.g., remote_connections).",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "A@146:2",
+      "oldName": "A",
+      "newName": "React",
+      "reason": "Initializer appears to be the React module import/alias and the binding is used via React APIs (`useState`, `useSyncExternalStore`, `useRef`, `useEffect`).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "i@35:6",
+      "oldName": "i",
+      "newName": "managerForConversation",
+      "reason": "Nearby strings reference missing AppServerManager by conversationId.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@52:6",
+      "oldName": "e",
+      "newName": "recentConversationsHookTuple",
+      "reason": "Indexed tuple with many indices suggests complex hook state tied to recent conversations.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "s@63:6",
+      "oldName": "s",
+      "newName": "flattenedConversationLists",
+      "reason": "Uses flatMap, consistent with flattening grouped conversation arrays.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "e@82:11",
+      "oldName": "e",
+      "newName": "managerOptions",
+      "reason": "Parameter exposes members autoConnect and hostId, indicating options object.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@90:15",
+      "oldName": "e",
+      "newName": "manager",
+      "reason": "Parameter has getHostId member hint, matching manager instance shape.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "t@91:10",
+      "oldName": "t",
+      "newName": "hostId",
+      "reason": "Initialized via getHostId call.",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "e@96:24",
+      "oldName": "e",
+      "newName": "predicate",
+      "reason": "Marked called_as_function in class method; generic predicate/function argument is safest.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "e@102:18",
+      "oldName": "e",
+      "newName": "hostId",
+      "reason": "Method likely host-scoped; module contains explicit hostId-not-found messaging.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "t@103:26",
+      "oldName": "t",
+      "newName": "entry",
+      "reason": "Filter callback parameter; neutral name avoids overcommitting to internal structure.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@119:25",
+      "oldName": "e",
+      "newName": "conversationId",
+      "reason": "Used in a class method that immediately looks up a manager via getMaybeForConversationId, matching conversationId semantics.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@120:10",
+      "oldName": "t",
+      "newName": "managerMaybe",
+      "reason": "Initialized from getMaybeForConversationId, so value is likely an optional AppServerManager.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@127:24",
+      "oldName": "e",
+      "newName": "hostId",
+      "reason": "Passed into a method that calls getForHostId.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@128:10",
+      "oldName": "t",
+      "newName": "manager",
+      "reason": "Initialized from getForHostId, indicating a concrete manager for a host.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@132:39",
+      "oldName": "e",
+      "newName": "hostId",
+      "reason": "Also used with getForHostId in another class method.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@133:10",
+      "oldName": "t",
+      "newName": "manager",
+      "reason": "Result of getForHostId; likely the resolved AppServerManager instance.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@147:32",
+      "oldName": "e",
+      "newName": "managerRegistry",
+      "reason": "Object-pattern param exposes getDefault/getAll, consistent with a registry/provider of managers.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@148:6",
+      "oldName": "n",
+      "newName": "defaultHostId",
+      "reason": "Initialized via getHostId from a default-like source in the same function.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@167:32",
+      "oldName": "e",
+      "newName": "managerRegistry",
+      "reason": "Object-pattern param includes getAll and addRegistryCallback, strongly indicating registry responsibilities.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "r@168:6",
+      "oldName": "r",
+      "newName": "managerRegistry",
+      "reason": "Binding is a mutable map-like container with get/set/delete/values usage, consistent with a registry of AppServerManager instances.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "i@170:10",
+      "oldName": "i",
+      "newName": "allManagers",
+      "reason": "Initialized from a call with getAll and then mapped, indicating a collection of manager objects.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "a@171:8",
+      "oldName": "a",
+      "newName": "hasManagerForHost",
+      "reason": "Used with has() against host identity derived from parameter.getHostId(), indicating a host-membership check.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@200:25",
+      "oldName": "e",
+      "newName": "manager",
+      "reason": "Parameter used with addAnyConversationCallback and addAnyConversationMetaCallback, matching manager instance behavior.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "t@200:28",
+      "oldName": "t",
+      "newName": "onUpdate",
+      "reason": "Second argument passed through callback registration methods, suggesting listener handler.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "e@209:14",
+      "oldName": "e",
+      "newName": "manager",
+      "reason": "Single-parameter arrow uses getRecentConversations, which is consistent with a manager/service object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@210:11",
+      "oldName": "e",
+      "newName": "leftConversation",
+      "reason": "Comparator-style function accesses createdAt/updatedAt on first operand.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "t@210:14",
+      "oldName": "t",
+      "newName": "rightConversation",
+      "reason": "Comparator-style function accesses createdAt/updatedAt on second operand.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "e@227:19",
+      "oldName": "e",
+      "newName": "appServerManager",
+      "reason": "The parameter is used via `refreshRecentConversations`, which strongly suggests it is an AppServerManager-like object responsible for refreshing conversation data.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@244:28",
+      "oldName": "i",
+      "newName": "trackingSet",
+      "reason": "Member usage `has`/`add`/`delete` strongly indicates a Set-like structure used to track membership/state.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@275:44",
+      "oldName": "e",
+      "newName": "leftItem",
+      "reason": "Used in a comparator callback with localeCompare; this is the left-hand comparison operand.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@275:47",
+      "oldName": "t",
+      "newName": "rightItem",
+      "reason": "Used in a comparator callback with localeCompare; this is the right-hand comparison operand.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@296:11",
+      "oldName": "e",
+      "newName": "hostId",
+      "reason": "Function is associated with registry lookup via getForHostId and related host-specific manager messaging.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "n@298:4",
+      "oldName": "n",
+      "newName": "appServerManagerRegistry",
+      "reason": "Variable is initialized from a helper and used with addRegistryCallback/getForHostId, indicating a registry object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@316:11",
+      "oldName": "e",
+      "newName": "conversationId",
+      "reason": "Function behavior aligns with getForConversationId/default-manager fallback and conversation-specific error strings.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "n@318:4",
+      "oldName": "n",
+      "newName": "appServerManagerRegistry",
+      "reason": "Used with addRegistryCallback/getDefault/getForConversationId, strongly indicating the AppServerManager registry instance.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "e@338:11",
+      "oldName": "e",
+      "newName": "conversationId",
+      "reason": "In the same function, another binding is initialized from a registry-like call with member hint `getMaybeForConversationId`, strongly suggesting this parameter is the conversation identifier used for lookup.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@340:4",
+      "oldName": "n",
+      "newName": "maybeManager",
+      "reason": "Initialized from a call chain that includes `getMaybeForConversationId`, indicating an optional AppServerManager result.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@379:11",
+      "oldName": "e",
+      "newName": "onConversationUpdate",
+      "reason": "Parameter is associated with member hint `addAnyConversationCallback`, so this is a callback invoked for conversation updates.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "e@398:11",
+      "oldName": "e",
+      "newName": "onConversationMetaUpdate",
+      "reason": "Parameter is associated with member hint `addAnyConversationMetaCallback`, so this callback handles conversation metadata updates.",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "g@413:4",
+      "oldName": "g",
+      "newName": "queryClient",
+      "reason": "Initializer is a call and the binding is used with member `setQueryData`, which strongly matches a query client instance.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "v@418:6",
+      "oldName": "v",
+      "newName": "managerRef",
+      "reason": "Binding is initialized from a call and used via `.current`, indicating a React ref that likely stores an AppServerManager instance.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "n@504:4",
+      "oldName": "n",
+      "newName": "configNoticesService",
+      "reason": "Binding exposes `addConfigNoticeCallback` and `getConfigNotices`, indicating a service/store for config notices.",
+      "confidence": 0.97
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "O@85:4",
+      "oldName": "O",
+      "newName": "recentConversationsQuery",
+      "reason": "Initialized via a request/query helper and tied to literals like \"recent-conversations\" / refresh-failure handling. (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "e@29:6",
+      "oldName": "e",
+      "newName": "hookStateTuple",
+      "reason": "Initialized from a call and heavily accessed by numeric indices, consistent with a React hook tuple. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "t@30:12",
+      "oldName": "t",
+      "newName": "setHookState",
+      "reason": "Derived from helper call and paired with tuple-style state usage. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "n@31:4",
+      "oldName": "n",
+      "newName": "workspaceRoot",
+      "reason": "Result of a helper call in this domain often represents active workspace context. (low_confidence<0.7)",
+      "confidence": 0.38
+    },
+    {
+      "bindingId": "r@33:6",
+      "oldName": "r",
+      "newName": "conversationId",
+      "reason": "Module centers on conversation-scoped manager access; local variable likely carries that key. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "t@53:5",
+      "oldName": "t",
+      "newName": "recentConversationsChannelData",
+      "reason": "Initialized from call and appears in block associated with recent-conversations strings. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "n@54:5",
+      "oldName": "n",
+      "newName": "recentConversationsMetaData",
+      "reason": "Sibling call result likely pairs with \"recent-conversations-meta\" handling. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "r@55:4",
+      "oldName": "r",
+      "newName": "refreshRecentConversations",
+      "reason": "Area includes refresh failure marker \"recent_conversations_refresh_failed\". (low_confidence<0.7)",
+      "confidence": 0.63
+    },
+    {
+      "bindingId": "i@57:6",
+      "oldName": "i",
+      "newName": "refreshError",
+      "reason": "Likely stores error/result around refresh flow in this function. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "o@59:6",
+      "oldName": "o",
+      "newName": "logContext",
+      "reason": "Small local likely passed into logging/telemetry path. (low_confidence<0.7)",
+      "confidence": 0.33
+    },
+    {
+      "bindingId": "c@64:4",
+      "oldName": "c",
+      "newName": "sortedConversations",
+      "reason": "Likely post-processed collection, with sort-key strings present in module. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "l@68:6",
+      "oldName": "l",
+      "newName": "latestConversation",
+      "reason": "Short-lived derived value in conversation list processing. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "e@87:16",
+      "oldName": "e",
+      "newName": "conversationId",
+      "reason": "Class method parameter likely key used for manager registration/lookup. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@92:26",
+      "oldName": "e",
+      "newName": "conversationId",
+      "reason": "Callback parameter used with includes likely checks membership in conversation ID list. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "e@94:27",
+      "oldName": "e",
+      "newName": "registeredConversationId",
+      "reason": "Single-use callback parameter in manager registry filtering/removal context. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@97:10",
+      "oldName": "t",
+      "newName": "matchingManagers",
+      "reason": "Likely receives filtered registry values after applying callback argument. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "n@98:31",
+      "oldName": "n",
+      "newName": "managerEntry",
+      "reason": "Callback param with get member hint suggests map entry access. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "t@147:57",
+      "oldName": "t",
+      "newName": "hostIdFilter",
+      "reason": "Companion param exposes has(...), suggesting a Set/Map-like host filtering structure. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "e@151:13",
+      "oldName": "e",
+      "newName": "managerEntry",
+      "reason": "Arrow param is accessed with getHostId, implying each iterated item is a manager/entry carrying host identity. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "t@167:50",
+      "oldName": "t",
+      "newName": "onRegistryAdd",
+      "reason": "Called as a function alongside registry callback wiring; likely callback invoked on registration/add events. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "n@167:73",
+      "oldName": "n",
+      "newName": "onRegistryRemove",
+      "reason": "Second callback-like function param in same registry-listener function; plausibly removal/unregister path. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "i@169:4",
+      "oldName": "i",
+      "newName": "removeManagerByHostId",
+      "reason": "Initialized as a function near registry logic; conservative host-based removal naming aligns with registry_delete_manager and map delete patterns. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "e@171:27",
+      "oldName": "e",
+      "newName": "conversationLike",
+      "reason": "Parameter exposes getHostId(); likely a conversation/thread object used to resolve host-scoped manager lookup. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "e@196:11",
+      "oldName": "e",
+      "newName": "channel",
+      "reason": "Two-parameter function likely wiring subscription/request behavior; first arg plausibly a channel/topic identifier. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "t@196:14",
+      "oldName": "t",
+      "newName": "callback",
+      "reason": "Common paired signature for subscribe-style helpers is (channel, callback). (low_confidence<0.7)",
+      "confidence": 0.32
+    },
+    {
+      "bindingId": "e@204:32",
+      "oldName": "e",
+      "newName": "hostId",
+      "reason": "Object-pattern parameter in manager/request context likely carries host identity used for lookup/routing. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "t@204:57",
+      "oldName": "t",
+      "newName": "workspaceRoot",
+      "reason": "Given profile hints about workspace roots and server requests, this object field is plausibly workspace-scoping input. (low_confidence<0.7)",
+      "confidence": 0.39
+    },
+    {
+      "bindingId": "n@204:69",
+      "oldName": "n",
+      "newName": "conversationId",
+      "reason": "Object destructuring in this module often includes conversation identifiers for manager retrieval and request scoping. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "e@220:9",
+      "oldName": "e",
+      "newName": "params",
+      "reason": "Binding is a function parameter in a scope labeled ObjectPattern; \"params\" is a conservative structural name when exact field semantics are unclear. (low_confidence<0.7)",
+      "confidence": 0.34
+    },
+    {
+      "bindingId": "t@221:21",
+      "oldName": "t",
+      "newName": "conversationId",
+      "reason": "Module strings and hints are heavily conversation/thread oriented, and this parameter is referenced multiple times, consistent with an identifier used for manager lookup. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "n@222:24",
+      "oldName": "n",
+      "newName": "hostId",
+      "reason": "The module includes explicit host-level manager error strings (\"No AppServerManager registered for hostId:\"), suggesting a paired host identifier parameter in this function context. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "r@223:11",
+      "oldName": "r",
+      "newName": "options",
+      "reason": "Parameter has limited observable usage and no direct member hints; \"options\" is a safe, non-committal rename for trailing config-like arguments. (low_confidence<0.7)",
+      "confidence": 0.31
+    },
+    {
+      "bindingId": "e@241:9",
+      "oldName": "e",
+      "newName": "item",
+      "reason": "Very limited evidence (single reference) suggests a generic iterated/function argument; a neutral name is safest. (low_confidence<0.7)",
+      "confidence": 0.3
+    },
+    {
+      "bindingId": "t@242:21",
+      "oldName": "t",
+      "newName": "key",
+      "reason": "Single-use parameter in a likely collection/helper context; \"key\" is a conservative generic for map/set/object traversal. (low_confidence<0.7)",
+      "confidence": 0.27
+    },
+    {
+      "bindingId": "n@243:11",
+      "oldName": "n",
+      "newName": "value",
+      "reason": "Two references and typical minified pairing with key-like params suggest generic payload/value role. (low_confidence<0.7)",
+      "confidence": 0.31
+    },
+    {
+      "bindingId": "a@406:4",
+      "oldName": "a",
+      "newName": "requestHelper",
+      "reason": "Initialized via call `c(...)` and reused multiple times in a larger orchestration function; likely a memoized/request utility binding. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "s@407:4",
+      "oldName": "s",
+      "newName": "managerRegistry",
+      "reason": "Initialized from `V(...)` in a context where manager lookup and missing-manager messages are prominent; likely registry/access layer for AppServerManager. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "t@404:6",
+      "oldName": "t",
+      "newName": "hookState",
+      "reason": "High-reference tuple/indexed-access local (`index:0..9`) suggests a composite hook return being unpacked/consumed throughout the function. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "d@408:30",
+      "oldName": "d",
+      "newName": "refreshResult",
+      "reason": "Initialized by a call (`E(...)`) and referenced in nearby logic likely tied to recent-conversation refresh handling. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "f@409:4",
+      "oldName": "f",
+      "newName": "returnValue",
+      "reason": "Terminal local with few references in a function tail position; likely used as final returned object/value. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "e@510:15",
+      "oldName": "e",
+      "newName": "notice",
+      "reason": "Single-use arrow-function parameter in the config notices flow; `notice` is a conservative semantic fit. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "e@429:12",
+      "oldName": "e",
+      "newName": "refreshRecentConversations",
+      "reason": "Function-valued local in the section with recent-conversation refresh/error strings; likely encapsulates refresh logic. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "w@486:6",
+      "oldName": "w",
+      "newName": "refreshError",
+      "reason": "Local appears in the same operational region as refresh-failure handling; likely carries an error/result for refresh. (low_confidence<0.7)",
+      "confidence": 0.52
+    }
+  ],
+  "renameMode": "quality_skipped",
+  "outputPath": "readable/app-server-manager-hooks-otoIIVsF.js"
+}

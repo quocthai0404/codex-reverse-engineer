@@ -1,0 +1,1798 @@
+{
+  "relativePath": "vscode-api-D-CkvzxH.js",
+  "absolutePath": "/mnt/c/Users/thai/Documents/Codex/2026-04-21-xin-ch-o-t-i-t/app_asar_extract/webview_selected/vscode-api-D-CkvzxH.js",
+  "hash": "b809d34c6ff21ed101e22eb3d2d05d2209ccccbbedb9f789e4a19e98c2450411",
+  "size": 174955,
+  "parserUsed": "babel",
+  "bundleType": "hybrid",
+  "transforms": [
+    "strip_leading_import_fragment",
+    "strip_source_mapping_url",
+    "normalize_wrapper_params",
+    "prettier"
+  ],
+  "finalStatus": "completed",
+  "errors": [
+    "llm_note: pruned 3845 low-signal rename candidates before batching",
+    "llm_note: Most candidates were left unchanged due to insufficient semantic evidence from the provided dossier-only context.",
+    "llm_note: No stable exported API names or protocol-like string markers were renamed.",
+    "llm_note: If code excerpts around the 3336-3573 region are provided, additional conservative renames for those factory-created bindings may be possible.",
+    "llm_note: Did not rename `Un`, `Wn`, `$n`, `ir`, `or`, `lr`, `dr`, `fr`, `hr`, `_r`, `vr`, `wr`, `Er`, `Or`, `kr`, `Ar`, `Mr`, `Pr`, `Br`, `Vr`, `Kr`, `Xr`, `Zr`: each appears to be a value returned from a generic factory call (`t(...)`) with insufficient local semantic evidence.",
+    "llm_note: Did not rename `Qr@4410:2`: `initializer_is_call` with member hint `c` is too ambiguous for a safe semantic name.",
+    "llm_note: Conservative policy followed: no changes to protocol-like strings or potentially stable API surface names.",
+    "llm_note: Kept renames conservative and pattern-based; avoided speculative IPC/conversation/thread names without direct string/member evidence in this scope.",
+    "llm_note: Did not rename stable exports or protocol strings.",
+    "llm_note: Most function bindings in this slice lack explicit member/literal hints, so they were intentionally left unchanged.",
+    "llm_note: Renames were limited to bindings with concrete member/literal hints; highly ambiguous short helpers (e.g., X, Z, ph/gh/yh/...) were intentionally left unchanged.",
+    "llm_note: No stable exported API names or string protocol markers were renamed.",
+    "llm_note: Confidence is conservative due to lack of full source context and AST body details.",
+    "llm_note: Renames are conservative and role-based because only dossier-level hints were provided, not full source context.",
+    "llm_note: Indexed-access temporaries were intentionally named as tuple slots/entries to avoid over-asserting semantics.",
+    "llm_note: No stable exported API names or string protocol markers were renamed.",
+    "llm_note: Renames are intentionally conservative and local; no exported names or protocol-like strings were changed.",
+    "llm_note: Several short lifecycle helpers (e.g., around 1139-1159 and 2014/2133) have limited evidence, so names remain generic.",
+    "llm_note: Given the scope hint targeting 2231:5, `action` is the highest-confidence rename in this slice.",
+    "llm_note: Renames are conservative and avoid changing any apparent exported symbol names or protocol string markers.",
+    "llm_note: The final binding at 4307:6 is the least certain; naming leans on provided profile hints rather than strong member evidence.",
+    "llm_note: Several scopes repeat the same semantic role (defaulted query options, query instance, store context), so parallel naming was kept consistent.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol strings were changed.",
+    "llm_note: Several bindings were named from observed member usage (e.g., .current, issues/value, subscribe/get) rather than inferred library internals.",
+    "llm_note: Where evidence was weak, callee-derived or neutral tuple/result names were used to avoid over-assertive semantics.",
+    "llm_note: Renames are conservative and local; no exported API names or protocol/string markers were changed.",
+    "llm_note: Several params likely share a common internal shape; repeated name choices (e.g., issueContext, checkSpec) reflect that inferred consistency.",
+    "llm_note: Confidence is reduced where only generic signals (e.g., length or split) were available.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol strings were altered.",
+    "llm_note: Several repeated names (e.g., `runResult`, `parseContext`) are reused across distinct scopes because behavior patterns are near-identical.",
+    "llm_note: `t@7441:10` remains lower-confidence due to limited context beyond `get(...).id`.",
+    "llm_note: Renames are intentionally conservative and local; no exported API names or protocol string markers were changed.",
+    "llm_note: Several bindings appear in repeated parser helpers; where semantics were uncertain, neutral names (e.g., normalizedValue, trimmedValue) were chosen.",
+    "llm_note: Given bundle size and mixed concerns, broader architectural naming (IPC/conversation/thread/workspace) was only applied where supported by member-field evidence.",
+    "llm_note: Renames are conservative and local; no exported API names or protocol string markers were changed.",
+    "llm_note: Tuple/index-based bindings at 11056 and 11167 are intentionally generic due to limited semantic certainty.",
+    "llm_note: Transport-related names were chosen from explicit field hints (`requestId`, `responseType`, `headers`, `bodyJsonString`, `error`)."
+  ],
+  "moduleSummary": "This module appears to be a bundled mix of runtime helpers and React-facing data APIs: string/path normalization utilities, subscription/disposable wiring, an IPC/request-response transport layer (with requestId/status/headers/body/error handling), and React Query-style hooks (query/mutation observers, optimistic results, suspense/throwOnError handling, external store subscriptions). The scoped bindings here are mostly local minified temporaries for tuple destructuring, observer instances, and options/results objects.",
+  "interestingStrings": [
+    "./react-BE0_fAZJ.js",
+    "./logger-BJWlfVIC.js",
+    "./jsx-runtime-ebkFq_df.js",
+    "init",
+    "function",
+    "no atom init",
+    "atom not writable",
+    "atom",
+    "set.recurse is not allowed in cleanup",
+    "debugLabel",
+    ":ref",
+    "Deno",
+    "number",
+    "all",
+    "active",
+    "inactive",
+    "boolean",
+    "object",
+    "isPrototypeOf",
+    "[object Object]",
+    "Missing queryFn: '",
+    "visibilitychange",
+    "hidden",
+    "pending",
+    "fulfilled",
+    "rejected",
+    "online",
+    "offline",
+    "CancelledError",
+    "always",
+    "idle",
+    "success",
+    "setState",
+    "static",
+    "observerAdded",
+    "observerRemoved",
+    "invalidate",
+    "signal",
+    "fetch",
+    "failed",
+    "pause",
+    "continue",
+    "data is undefined",
+    "error",
+    "paused",
+    "fetching",
+    "updated",
+    "Expected enabled to be a boolean or a callback that returns a boolean",
+    "observerOptionsUpdated",
+    "promise",
+    "data",
+    "experimental_prefetchInRender feature flag is not enabled",
+    "isRestoring",
+    "observerResultsUpdated",
+    "abort",
+    "backward",
+    "forward",
+    "No mutationFn found",
+    "string",
+    "added",
+    "removed",
+    "none",
+    "offlineFirst",
+    "optimistic",
+    "store",
+    "set",
+    "Missing query client",
+    "Missing scope instance",
+    "cached",
+    "querySignal requires a QueryClient on Scope",
+    "return this",
+    "[object Null]",
+    "[object Undefined]",
+    "[object AsyncFunction]",
+    "[object Function]",
+    "[object GeneratorFunction]",
+    "[object Proxy]",
+    "__core-js_shared__",
+    "Symbol(src)_1.",
+    "\\$&",
+    "$1.*?",
+    "Map",
+    "create",
+    "__lodash_hash_undefined__",
+    "symbol",
+    "__proto__",
+    "hash",
+    "[object Boolean]",
+    "[object Date]",
+    "[object Error]",
+    "[object Map]",
+    "[object Number]",
+    "[object RegExp]",
+    "[object Set]",
+    "[object String]",
+    "[object Symbol]",
+    "[object ArrayBuffer]",
+    "[object DataView]",
+    "[object Arguments]",
+    "callee",
+    "[object Array]",
+    "[object WeakMap]",
+    "[object Float32Array]",
+    "[object Float64Array]",
+    "[object Int8Array]",
+    "[object Int16Array]",
+    "[object Int32Array]",
+    "[object Uint8Array]",
+    "[object Uint8ClampedArray]",
+    "[object Uint16Array]",
+    "[object Uint32Array]",
+    "util",
+    "length",
+    "offset",
+    "parent",
+    "buffer",
+    "byteLength",
+    "byteOffset",
+    "constructor",
+    "DataView",
+    "Promise",
+    "Set",
+    "WeakMap",
+    "[object Promise]",
+    "__wrapped__",
+    "Missing parent scope",
+    "https://chatgpt.com/codex",
+    "newThread",
+    "codex.command.newThread",
+    "codex.commandGroup.thread",
+    "new chat",
+    "new conversation",
+    "commandMenu",
+    "electronMenu",
+    "vscodeCommand",
+    "quickChat",
+    "codex.command.quickChat",
+    "quick chat",
+    "new quick chat",
+    "openThreadOverlay",
+    "codex.command.openThreadOverlay",
+    "pop out",
+    "overlay",
+    "window",
+    "mini window",
+    "openControlWindow",
+    "codex.command.openControlWindow",
+    "codex.commandGroup.app",
+    "control",
+    "voice control",
+    "app control",
+    "openAvatarOverlay",
+    "codex.command.openAvatarOverlay",
+    "codex",
+    "avatar",
+    "mascot",
+    "previousThread",
+    "codex.command.previousThread",
+    "codex.commandGroup.navigation",
+    "previous thread",
+    "previous chat",
+    "earlier thread",
+    "nextThread",
+    "codex.command.nextThread",
+    "next thread",
+    "next chat",
+    "later thread",
+    "settings",
+    "codex.command.settings",
+    "preferences",
+    "mcpSettings",
+    "codex.command.mcpSettings",
+    "codex.commandGroup.configure",
+    "mcp",
+    "servers",
+    "personalitySettings",
+    "codex.command.personalitySettings",
+    "personality",
+    "tone",
+    "style",
+    "manageTasks",
+    "codex.command.manageTasks",
+    "automations",
+    "manage",
+    "tasks",
+    "forceReloadSkills",
+    "codex.command.forceReloadSkills",
+    "codex.commandGroup.skills",
+    "skills",
+    "reload",
+    "refresh",
+    "installPrimaryRuntime",
+    "codex.command.installPrimaryRuntime",
+    "runtime",
+    "alpha",
+    "node_repl",
+    "artifact_tool",
+    "dependencies",
+    "openSkills",
+    "codex.command.openSkills"
+  ],
+  "endpoints": [],
+  "ipcChannels": [],
+  "acceptedRenames": [
+    {
+      "bindingId": "xe@708:4",
+      "oldName": "xe",
+      "newName": "mapCache",
+      "reason": "Binding is used with has/set/get/delete, which strongly matches a Map-like cache container.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "Te@749:2",
+      "oldName": "Te",
+      "newName": "timerApi",
+      "reason": "Member usage includes setTimeout/clearTimeout/setInterval/clearInterval, indicating a timer facade/reference object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "N@1066:4",
+      "oldName": "N",
+      "newName": "notifyManager",
+      "reason": "Exposes batch and batchCalls methods and is initialized from a factory call, matching a notification batching manager pattern.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "F@4412:2",
+      "oldName": "F",
+      "newName": "React",
+      "reason": "Initializer result is used with canonical React API members (`createContext`, `useContext`, `useRef`, `useLayoutEffect`, `useSyncExternalStore`, `useEffect`, `useState`, `useCallback`), strongly indicating the React namespace binding.",
+      "confidence": 0.99
+    },
+    {
+      "bindingId": "R@4958:9",
+      "oldName": "R",
+      "newName": "createLazyInit",
+      "reason": "Frequently called as a factory, and many variables are initialized via callee R with later '.init' usage, indicating a lazy module/init wrapper creator.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "V@5685:2",
+      "oldName": "V",
+      "newName": "lazyInitA",
+      "reason": "Initialized by createLazyInit-pattern call and referenced with 'init'; concrete domain role is unclear, so suffix kept generic.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "H@6090:2",
+      "oldName": "H",
+      "newName": "lazyInitB",
+      "reason": "Same structural pattern as other R(...) products with init member usage; likely another lazily-loaded internal block.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "U@6206:2",
+      "oldName": "U",
+      "newName": "lazyInitC",
+      "reason": "Initializer handle produced by shared lazy-init factory; no strong domain-specific clue beyond initialization role.",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "G@8016:2",
+      "oldName": "G",
+      "newName": "lazyInitD",
+      "reason": "Created from the same factory and used with init semantics; renamed conservatively to avoid over-claiming module purpose.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "q@8165:4",
+      "oldName": "q",
+      "newName": "lazyInitE",
+      "reason": "Another R(...) lazy initializer instance with init-oriented usage pattern.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "kd@8944:4",
+      "oldName": "kd",
+      "newName": "releaseChannelLabels",
+      "reason": "Member hints include Dev, Agent, Nightly, and InternalAlpha, which strongly suggests a release/channel label object or enum-like map.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "Ad@8952:2",
+      "oldName": "Ad",
+      "newName": "releaseChannelsCsv",
+      "reason": "Initializer appears to use values().join(...) and includes(...), consistent with a comma-separated list derived from channel values for matching/logging.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "Q@9311:4",
+      "oldName": "Q",
+      "newName": "extensionSettingKeys",
+      "reason": "Member hints are all uppercase config-style identifiers (GIT_*, AMBIENT_SUGGESTIONS_ENABLED, WORKTREE_*), indicating a central settings key constant object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "gm@10387:2",
+      "oldName": "gm",
+      "newName": "normalizedJoinedPath",
+      "reason": "Member hints show normalize and join usage, indicating a path value produced by joining then normalizing.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "Em@10453:2",
+      "oldName": "Em",
+      "newName": "optionalRefinedSchema",
+      "reason": "Hints include optional and refine call chain, typical of a schema/validator transformed to optional with additional refinement.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "d@139:6",
+      "oldName": "d",
+      "newName": "stack",
+      "reason": "Array.from plus push/pop/length strongly matches stack-like temporary storage semantics.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "r@285:8",
+      "oldName": "r",
+      "newName": "tupleSlot3Value",
+      "reason": "Used via many fixed numeric indexes (including index 3), indicating destructured/array-return value; slot-oriented name is safest.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "r@326:8",
+      "oldName": "r",
+      "newName": "tupleSlot1Value",
+      "reason": "Indexed-access temporary from call result with index 1 among others; conservative tuple-slot naming.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "o@430:6",
+      "oldName": "o",
+      "newName": "moduleInteropObject",
+      "reason": "Initialized via require and used through v/d/e/n-style properties, typical of interop wrapper patterns.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "i@471:6",
+      "oldName": "i",
+      "newName": "pendingSet",
+      "reason": "Call result with .add usage strongly suggests set-like collection tracking pending items.",
+      "confidence": 0.73
+    },
+    {
+      "bindingId": "r@542:4",
+      "oldName": "r",
+      "newName": "atomLifecycleHooks",
+      "reason": "Object/member hints include read/init/write, matching lifecycle hook bundle for atom-like entity.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "n@574:4",
+      "oldName": "n",
+      "newName": "atomConfig",
+      "reason": "Includes effect, INTERNAL_onInit, debugLabel hints, strongly indicating atom configuration object.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "p@656:10",
+      "oldName": "p",
+      "newName": "tupleSlot1Entry",
+      "reason": "Indexed-access local from call output; generic tuple/entry naming avoids over-committing semantics.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "E@668:8",
+      "oldName": "E",
+      "newName": "subscriptionSet",
+      "reason": "Exposes add/delete methods; canonical set-like subscription container.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "g@610:12",
+      "oldName": "g",
+      "newName": "guardRecurseSetter",
+      "reason": "Function helper with recurse member and nearby string about disallowing set.recurse in cleanup.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "n@711:6",
+      "oldName": "n",
+      "newName": "atomStateMap",
+      "reason": "Map-like operations get/set/delete/size strongly indicate internal state map.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@787:15",
+      "oldName": "t",
+      "newName": "query",
+      "reason": "Parameter exposes queryHash/options/queryKey/isActive/isStale/state; clearly query-shaped object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@981:4",
+      "oldName": "n",
+      "newName": "deferredResult",
+      "reason": "Has status plus resolve/reject/catch behavior, matching deferred/promise controller structure.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@1121:12",
+      "oldName": "e",
+      "newName": "retryerConfig",
+      "reason": "Parameter carries retry/cancel/pause/continue/fn/retryDelay fields, matching a retryer configuration object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "i@1125:4",
+      "oldName": "i",
+      "newName": "pendingThenable",
+      "reason": "Initialized from helper call and used with status/resolve/reject members, consistent with a deferred/pending thenable.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@1230:16",
+      "oldName": "e",
+      "newName": "queryConfig",
+      "reason": "Class method param includes defaultOptions/options/client/queryKey/queryHash/state fields for query construction.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@1505:7",
+      "oldName": "e",
+      "newName": "action",
+      "reason": "Private method param has reducer-like discriminant `type` and payload fields (data/error/failureCount/manual/meta).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@1506:23",
+      "oldName": "t",
+      "newName": "stateDraft",
+      "reason": "Arrow param updated/read for counters and data/error tracking, consistent with mutable next-state draft.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@1666:8",
+      "oldName": "t",
+      "newName": "resolvedOptions",
+      "reason": "Local includes _defaulted/enabled/staleTime, indicating normalized/defaulted options.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@1798:15",
+      "oldName": "e",
+      "newName": "query",
+      "reason": "Method param exposing query state/options/hash strongly indicates a query instance.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@1798:18",
+      "oldName": "t",
+      "newName": "observerOptions",
+      "reason": "Second param includes placeholderData/select/enabled/_optimisticResults used by observer result computation.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "l@1806:6",
+      "oldName": "l",
+      "newName": "queryState",
+      "reason": "Local tracks fetchStatus/data/error/dataUpdatedAt/update counts, matching current query state snapshot.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "x@1853:6",
+      "oldName": "x",
+      "newName": "observerResult",
+      "reason": "Local groups status/error/data/promise fields typical of computed observer result object.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@1933:8",
+      "oldName": "e",
+      "newName": "builtQuery",
+      "reason": "Created via `build`, has state and addObserver usage; indicates newly built query object.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@1988:14",
+      "oldName": "t",
+      "newName": "queryFnContext",
+      "reason": "Param contains options/fetchOptions/state/signal/client/queryKey/fetchFn used to invoke query function.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@2088:14",
+      "oldName": "e",
+      "newName": "mutationConfig",
+      "reason": "Method param includes client/mutationId/mutationCache/state/options, consistent with mutation constructor config.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@2231:5",
+      "oldName": "e",
+      "newName": "action",
+      "reason": "Private method parameter has `type` plus mutation lifecycle payload fields (variables/context/data/error/failureCount/isPaused).",
+      "confidence": 0.98
+    },
+    {
+      "bindingId": "t@2642:10",
+      "oldName": "t",
+      "newName": "defaultedQueryOptions",
+      "reason": "Initialized via defaultQueryOptions and read for staleTime; likely normalized options object.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@2643:8",
+      "oldName": "n",
+      "newName": "queryInstance",
+      "reason": "Created via build and then used with state/isStaleByTime, indicating a query object instance.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@2751:10",
+      "oldName": "t",
+      "newName": "defaultedQueryOptions",
+      "reason": "Again produced by defaultQueryOptions and used for retry/staleTime.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "n@2753:10",
+      "oldName": "n",
+      "newName": "queryInstance",
+      "reason": "Built query object used for state, isStaleByTime, and fetch.",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "t@2821:10",
+      "oldName": "t",
+      "newName": "queryOptions",
+      "reason": "Carries queryHash/queryKey/queryFn/enabled and refetch/network-related flags.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "o@2873:8",
+      "oldName": "o",
+      "newName": "defaultedObserverOptions",
+      "reason": "Derived from defaultQueryOptions and includes _optimisticResults usage in observer setup.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@2891:10",
+      "oldName": "t",
+      "newName": "queryObserver",
+      "reason": "Exposes getOptimisticResult/getCurrentResult/getCurrentQuery and subscribe semantics.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "n@2896:14",
+      "oldName": "n",
+      "newName": "unsubscribe",
+      "reason": "Result of subscribe call and invoked like a teardown function.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "a@2933:10",
+      "oldName": "a",
+      "newName": "bindingCacheEntry",
+      "reason": "Created via helper and tied to signalBindings/cachedBindings.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "i@2946:19",
+      "oldName": "i",
+      "newName": "storeContext",
+      "reason": "Parameter carries store/atom/get/scope/resolve fields, suggesting a store resolution context.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "r@2959:6",
+      "oldName": "r",
+      "newName": "resolvedAtomValue",
+      "reason": "Computed through get with scope/resolve and used as resolved retrieval output.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "c@2976:10",
+      "oldName": "c",
+      "newName": "derivedFamilySignal",
+      "reason": "Produced by Gt and associated with derived/family/get/signal members.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@3159:18",
+      "oldName": "n",
+      "newName": "queryStoreContext",
+      "reason": "Parameter includes queryClient and store; likely bridge context between query and atom/store.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "r@3202:6",
+      "oldName": "r",
+      "newName": "resolvedQueryConfig",
+      "reason": "Created via cn from queryOptions/queryClient; likely normalized query config.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "c@3276:8",
+      "oldName": "c",
+      "newName": "cachedValue",
+      "reason": "Comes from get and guarded with has/get/set map-like operations.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "d@3281:8",
+      "oldName": "d",
+      "newName": "derivedSignal",
+      "reason": "Constructed via Gt with derived/family/get/signal usage.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@3322:15",
+      "oldName": "t",
+      "newName": "storeContext",
+      "reason": "Function parameter includes store/atom/scope/resolve similarly to other resolver paths.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "u@3822:30",
+      "oldName": "u",
+      "newName": "keyedStore",
+      "reason": "Parameter exposes get/set/delete interface, indicating map-like keyed storage.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@3911:15",
+      "oldName": "e",
+      "newName": "leftValue",
+      "reason": "Compared against second parameter using byteLength/byteOffset/buffer/name/message/size traits.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "t@3911:18",
+      "oldName": "t",
+      "newName": "rightValue",
+      "reason": "Peer comparison operand to leftValue in deep/equality-style checks.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "t@4245:18",
+      "oldName": "t",
+      "newName": "sourceValue",
+      "reason": "Parameter inspected via constructor, likely the value being indexed/cached.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "c@4245:30",
+      "oldName": "c",
+      "newName": "cacheStore",
+      "reason": "Companion parameter with get/set/delete methods used for caching.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "c@4441:4",
+      "oldName": "c",
+      "newName": "currentRef",
+      "reason": "Initialized via helper and accessed through .current, matching common ref container usage.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "r@4572:6",
+      "oldName": "r",
+      "newName": "cacheMap",
+      "reason": "Used with size/delete and obtained via get(); map-like cache container is likely.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@4594:12",
+      "oldName": "e",
+      "newName": "store",
+      "reason": "Parameter has subscribe/get/scope/resolve members, indicating a store-like API object.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "i@4622:4",
+      "oldName": "i",
+      "newName": "instanceRef",
+      "reason": "Uses .current and behaves like a retained mutable ref.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "e@5052:12",
+      "oldName": "e",
+      "newName": "pathText",
+      "reason": "String operations startsWith/endsWith/slice/length suggest path-like text normalization.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "r@5059:4",
+      "oldName": "r",
+      "newName": "pathParts",
+      "reason": "Derived via toString/split/match, likely representing parsed path segments/tokens.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "t@5155:6",
+      "oldName": "t",
+      "newName": "caughtError",
+      "reason": "Used with error/message fields in error-oriented control flow.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "e@5357:12",
+      "oldName": "e",
+      "newName": "issue",
+      "reason": "Contains path/message/inst, matching a validation issue descriptor.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@5396:10",
+      "oldName": "e",
+      "newName": "schemaDef",
+      "reason": "References name/_zod/message, suggesting a schema/type definition object.",
+      "confidence": 0.7
+    },
+    {
+      "bindingId": "o@5477:6",
+      "oldName": "o",
+      "newName": "runResult",
+      "reason": "Initialized from run() and then consumed via issues/value fields.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "o@5499:6",
+      "oldName": "o",
+      "newName": "runResult",
+      "reason": "Same local pattern: run() output with issues/value members.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "a@5521:6",
+      "oldName": "a",
+      "newName": "runResult",
+      "reason": "Validation run output object containing issues/value.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "a@5548:6",
+      "oldName": "a",
+      "newName": "runResult",
+      "reason": "Consistent with adjacent run() result handling via issues/value.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@5696:34",
+      "oldName": "t",
+      "newName": "boundCheck",
+      "reason": "Parameter exposes value/inclusive/abort, consistent with a numeric/string bound-check descriptor.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@5718:37",
+      "oldName": "t",
+      "newName": "boundCheck",
+      "reason": "Same field pattern (value/inclusive/abort) indicates another bound-check parameter.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@5762:38",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Parameter is accessed via fields like format and abort, suggesting a validation/check descriptor object.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "t@5885:38",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Used with length and abort, matching a check descriptor for length-related validation.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "t@5922:38",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Has format/pattern/abort access; likely same check-descriptor shape as nearby validators.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "t@5973:34",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Fields includes/position/pattern/abort imply a contains/includes validation spec.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "t@5997:36",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Uses prefix/pattern/abort, suggesting a startsWith-style check specification.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@6018:34",
+      "oldName": "t",
+      "newName": "checkSpec",
+      "reason": "Uses suffix/pattern/abort, suggesting an endsWith-style check specification.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "e@6090:21",
+      "oldName": "e",
+      "newName": "schemaDef",
+      "reason": "Heavy use of _zod indicates this param is a schema/definition object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "t@6232:24",
+      "oldName": "t",
+      "newName": "urlValue",
+      "reason": "Accesses hostname/protocol/normalize with abort handling, consistent with URL validation input.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "n@6234:23",
+      "oldName": "n",
+      "newName": "issueContext",
+      "reason": "Has value and issues fields, typical of parse issue accumulator context.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "t@6383:6",
+      "oldName": "t",
+      "newName": "normalizedText",
+      "reason": "Derived via replace and used with length/padEnd, likely normalized/padded string content.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@6586:6",
+      "oldName": "t",
+      "newName": "objectKeys",
+      "reason": "Initialized from keys() and used with length, indicating a key list.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@6665:20",
+      "oldName": "t",
+      "newName": "issueContext",
+      "reason": "value + issues shape matches local parse/validation issue context.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "s@6740:12",
+      "oldName": "s",
+      "newName": "compiledPattern",
+      "reason": "Created via compile() in a validation path, likely compiled regex/pattern artifact.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@6823:39",
+      "oldName": "t",
+      "newName": "unionConfig",
+      "reason": "Uses options/discriminator/unionFallback, strongly indicating union parsing configuration.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "r@6982:18",
+      "oldName": "r",
+      "newName": "issueContext",
+      "reason": "value/issues access pattern again indicates parse issue context object.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "n@7055:23",
+      "oldName": "n",
+      "newName": "issueContext",
+      "reason": "Frequent value/issues usage aligns with validation context and issue collector.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "r@7268:12",
+      "oldName": "r",
+      "newName": "runPromise",
+      "reason": "Initialized from run() and consumed with then, indicating async run result.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@7292:12",
+      "oldName": "i",
+      "newName": "runPromise",
+      "reason": "Same local pattern as nearby binding: run() call followed by then chaining.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "r@7316:12",
+      "oldName": "r",
+      "newName": "runResult",
+      "reason": "Initialized from `.run(...)`, then checked for `.then` and result fields.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "r@7359:12",
+      "oldName": "r",
+      "newName": "runResult",
+      "reason": "Created from a `run` call and then promise-checked via `.then`.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "r@7384:10",
+      "oldName": "r",
+      "newName": "runResult",
+      "reason": "Same local pattern: value from `run`, then async/sync branching.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@7391:24",
+      "oldName": "e",
+      "newName": "schema",
+      "reason": "Accesses `._zod`, typical internal schema handle.",
+      "confidence": 0.81
+    },
+    {
+      "bindingId": "i@7406:10",
+      "oldName": "i",
+      "newName": "fnResult",
+      "reason": "Result of `fn(...)` call with `.then` async detection.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@8109:24",
+      "oldName": "e",
+      "newName": "stringSchema",
+      "reason": "Uses string-specific checks like `minLength`, `maxLength`, `regex`, `includes`, `startsWith`, `endsWith`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@8131:23",
+      "oldName": "e",
+      "newName": "stringFormatSchema",
+      "reason": "Contains format validators (`email`, `url`, `jwt`, `uuid*`, `guid`, `emoji`).",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@8225:23",
+      "oldName": "e",
+      "newName": "numberSchema",
+      "reason": "Numeric constraints (`gt`, `gte`, `lt`, `lte`, `int`, `safe`, `positive`).",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "n@8243:8",
+      "oldName": "n",
+      "newName": "jsonSchemaNumberConstraints",
+      "reason": "Builds/holds `minimum`, `maximum`, exclusives, `multipleOf`, `format`.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@8269:25",
+      "oldName": "e",
+      "newName": "bigintSchema",
+      "reason": "Constraint set mirrors numeric comparisons and sign checks, likely bigint variant.",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "e@8311:24",
+      "oldName": "e",
+      "newName": "arraySchema",
+      "reason": "Uses `element`, `nonempty`, `length`, `min`, `max`, `unwrap`.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "e@8324:25",
+      "oldName": "e",
+      "newName": "objectSchema",
+      "reason": "Object-shape operations: `keyof`, `catchall`, `passthrough`, `strict`, `strip`, `extend`.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@8440:23",
+      "oldName": "e",
+      "newName": "enumSchema",
+      "reason": "Uses `enum`, `options`, `extract`, `exclude`.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "i@8517:10",
+      "oldName": "i",
+      "newName": "transformResult",
+      "reason": "Initialized from `transform(...)` and checked for async `.then`.",
+      "confidence": 0.89
+    },
+    {
+      "bindingId": "e@8547:26",
+      "oldName": "e",
+      "newName": "defaultSchemaWrapper",
+      "reason": "Has `unwrap`, `removeDefault`, and `._zod`; likely default-value wrapper schema.",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@8584:24",
+      "oldName": "e",
+      "newName": "catchSchemaWrapper",
+      "reason": "Has `unwrap`, `removeCatch`, and `._zod`; likely catch/fallback wrapper schema.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@8817:6",
+      "oldName": "n",
+      "newName": "leftVersion",
+      "reason": "Produced by parser (`gd`) and compared via `major/minor/patch/prerelease` fields.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "r@8818:4",
+      "oldName": "r",
+      "newName": "rightVersion",
+      "reason": "Peer of previous parsed version with same semver component fields.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "t@8846:6",
+      "oldName": "t",
+      "newName": "versionMatch",
+      "reason": "Initialized via `exec(...)` and accessed through `.groups`, consistent with regex match object for version parsing.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@8868:6",
+      "oldName": "t",
+      "newName": "versionMeta",
+      "reason": "Initialized from helper call and then accessed via .version and .suffix, indicating a version descriptor object.",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "n@8887:6",
+      "oldName": "n",
+      "newName": "monthDayParts",
+      "reason": "Object is used with .month and .day fields.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "t@8904:6",
+      "oldName": "t",
+      "newName": "regexMatch",
+      "reason": "Value comes from exec() result and uses .groups.",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "e@8915:12",
+      "oldName": "e",
+      "newName": "versionParts",
+      "reason": "Parameter is accessed with .major, .minor, .patch.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "t@8916:6",
+      "oldName": "t",
+      "newName": "versionText",
+      "reason": "Created via String(...) and manipulated with startsWith/slice.",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "n@8925:6",
+      "oldName": "n",
+      "newName": "monthDayParts",
+      "reason": "Same usage pattern: .month and .day.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "s@9072:14",
+      "oldName": "s",
+      "newName": "locationInfo",
+      "reason": "Carries path/line/side and start_* variants, consistent with structured location payload.",
+      "confidence": 0.83
+    },
+    {
+      "bindingId": "e@9141:10",
+      "oldName": "e",
+      "newName": "elementContext",
+      "reason": "Includes page/frame URL info, selector, role/name, nearbyText, kind.",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@9403:12",
+      "oldName": "e",
+      "newName": "sshHostConfig",
+      "reason": "Fields include sshAlias/sshHost/sshPort/identity/hostId/displayName.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@9421:12",
+      "oldName": "e",
+      "newName": "hostEnvironmentStatus",
+      "reason": "Contains host/env identifiers plus online/busy/os/arch/version/lastSeenAt status data.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@9714:12",
+      "oldName": "e",
+      "newName": "accessPolicy",
+      "reason": "Combines type/readOnlyAccess/networkAccess and temp-dir exclusion flags.",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "t@9782:15",
+      "oldName": "t",
+      "newName": "sandboxPolicy",
+      "reason": "Parameter has sandbox_mode, approval_policy, sandbox_workspace_write.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "n@9796:18",
+      "oldName": "n",
+      "newName": "sandboxPolicyInput",
+      "reason": "Same policy-shape fields as adjacent function, likely source/variant of sandbox policy config.",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@9823:12",
+      "oldName": "e",
+      "newName": "wireSandboxConfig",
+      "reason": "Snake_case keys (writable_roots, network_access, exclude_*) suggest protocol/wire-format config object.",
+      "confidence": 0.91
+    },
+    {
+      "bindingId": "t@9895:6",
+      "oldName": "t",
+      "newName": "trimmedValue",
+      "reason": "Produced via trim() and then checked with includes().",
+      "confidence": 0.72
+    },
+    {
+      "bindingId": "t@9963:6",
+      "oldName": "t",
+      "newName": "filteredParts",
+      "reason": "Built from filter(), then length/slice operations.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "a@10148:8",
+      "oldName": "a",
+      "newName": "posixPathApi",
+      "reason": "Used with .posix, .resolve, .normalize; represents path utility namespace/object.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@10103:15",
+      "oldName": "n",
+      "newName": "pathText",
+      "reason": "Heavily string-indexed via length/charCodeAt/lastIndexOf/slice in path parsing logic.",
+      "confidence": 0.82
+    },
+    {
+      "bindingId": "t@10143:18",
+      "oldName": "t",
+      "newName": "parsedPath",
+      "reason": "Parameter exposes dir/root/base/name/ext fields, matching parsed path object shape.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "e@10168:27",
+      "oldName": "e",
+      "newName": "inputPath",
+      "reason": "Function parameter treated as string via length and charCodeAt in path-processing routine.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@10191:26",
+      "oldName": "e",
+      "newName": "leftStr",
+      "reason": "Used with string primitives (`length`, `charCodeAt`) alongside a second string param, suggesting a two-string comparison/scan helper.",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "t@10191:29",
+      "oldName": "t",
+      "newName": "rightStr",
+      "reason": "Second string-like parameter in same routine (`length`, `charCodeAt`, `slice`).",
+      "confidence": 0.71
+    },
+    {
+      "bindingId": "e@10330:23",
+      "oldName": "e",
+      "newName": "pathStr",
+      "reason": "String parsing nearby path-shape object (`root/base/name/ext/dir`) indicates this is likely an input path string.",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@10332:12",
+      "oldName": "t",
+      "newName": "parsedPath",
+      "reason": "Object members exactly match parsed path fields (`root`, `dir`, `base`, `name`, `ext`).",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "t@10406:6",
+      "oldName": "t",
+      "newName": "normalizedName",
+      "reason": "Lowercasing and `replaceAll` indicate normalization/sanitization of a text token.",
+      "confidence": 0.76
+    },
+    {
+      "bindingId": "n@10629:12",
+      "oldName": "n",
+      "newName": "unsubscribe",
+      "reason": "Initialized from `.subscribe(...)` and used as a callable cleanup/disposer.",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "e@10747:20",
+      "oldName": "e",
+      "newName": "responseMessage",
+      "reason": "Carries transport response fields (`requestId`, `responseType`, `status`, `headers`, `bodyJsonString`, `error`).",
+      "confidence": 0.92
+    },
+    {
+      "bindingId": "t@10748:10",
+      "oldName": "t",
+      "newName": "pendingRequest",
+      "reason": "Lookup result with `resolve`/`reject` via `.get(...)`, consistent with pending request map entry.",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "n@10809:17",
+      "oldName": "n",
+      "newName": "streamHandlers",
+      "reason": "Defaulted param containing callbacks (`onEvent`, `onError`, `onComplete`) plus headers/body.",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@10897:8",
+      "oldName": "e",
+      "newName": "queryOptions",
+      "reason": "Contains React Query option flags (`suspense`, `throwOnError`, `retryOnMount`, `experimental_prefetchInRender`).",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "e@10907:12",
+      "oldName": "e",
+      "newName": "queryResult",
+      "reason": "Destructured object with canonical query result fields (`isError`, `isFetching`, `data`, `error`).",
+      "confidence": 0.94
+    },
+    {
+      "bindingId": "e@10918:8",
+      "oldName": "e",
+      "newName": "defaultedOptions",
+      "reason": "Option object examined for query timing policy (`suspense`, `staleTime`, `gcTime`).",
+      "confidence": 0.78
+    },
+    {
+      "bindingId": "a@10936:4",
+      "oldName": "a",
+      "newName": "queryClient",
+      "reason": "Has `defaultQueryOptions`, `getDefaultOptions`, and `getQueryCache`, matching QueryClient shape.",
+      "confidence": 0.96
+    },
+    {
+      "bindingId": "o@10937:4",
+      "oldName": "o",
+      "newName": "resolvedOptions",
+      "reason": "Produced via `defaultQueryOptions(...)` and then read for query behavior flags and hash.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "c@10944:5",
+      "oldName": "c",
+      "newName": "queryObserver",
+      "reason": "Exposes observer methods (`getOptimisticResult`, `subscribe`, `updateResult`, `trackResult`, `setOptions`).",
+      "confidence": 0.97
+    },
+    {
+      "bindingId": "l@10945:4",
+      "oldName": "l",
+      "newName": "optimisticResult",
+      "reason": "Initialized from `getOptimisticResult` and later inspected for `error`.",
+      "confidence": 0.93
+    },
+    {
+      "bindingId": "r@10993:5",
+      "oldName": "r",
+      "newName": "mutationObserver",
+      "reason": "Observer-like object with `mutate`, `subscribe`, `setOptions`, `getCurrentResult`.",
+      "confidence": 0.95
+    },
+    {
+      "bindingId": "i@10997:6",
+      "oldName": "i",
+      "newName": "mutationResult",
+      "reason": "Value returned from external store subscription and read for `error`/`mutate`.",
+      "confidence": 0.9
+    }
+  ],
+  "rejectedRenames": [
+    {
+      "bindingId": "B@5154:9",
+      "oldName": "B",
+      "newName": "isPlainObjectLike",
+      "reason": "Interesting strings include object-shape checks ('object', 'isPrototypeOf', '[object Object]'), and this helper is heavily reused; likely an object-type predicate. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "a@50:10",
+      "oldName": "a",
+      "newName": "listenerSet",
+      "reason": "Uses add/delete/size and originates from get(...), a common pattern for storing subscribed callbacks/listeners in a Set. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "i@167:8",
+      "oldName": "i",
+      "newName": "tupleValues",
+      "reason": "Heavy indexed access after initializer call suggests destructured tuple/array payload stored as a local array-like variable. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "T@182:6",
+      "oldName": "T",
+      "newName": "atomStoreHandle",
+      "reason": "Initialized from a call and repeatedly accessed via members like n/m/d/v/e, suggesting a central internal handle/object for atom/store operations. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "te@197:6",
+      "oldName": "te",
+      "newName": "runInitStep",
+      "reason": "Small locally-defined callable helper with limited references; likely a step in initialization flow. (low_confidence<0.7)",
+      "confidence": 0.38
+    },
+    {
+      "bindingId": "ne@200:6",
+      "oldName": "ne",
+      "newName": "runCleanupStep",
+      "reason": "Paired tiny helper near another local function; naming as complementary lifecycle step is plausible but uncertain. (low_confidence<0.7)",
+      "confidence": 0.31
+    },
+    {
+      "bindingId": "f@335:6",
+      "oldName": "f",
+      "newName": "derivedGetterResult",
+      "reason": "Initialized from call and then used with .d and get-related behavior; likely result tied to derived/get access. (low_confidence<0.7)",
+      "confidence": 0.49
+    },
+    {
+      "bindingId": "r@350:8",
+      "oldName": "r",
+      "newName": "tupleSlot4Value",
+      "reason": "Another indexed tuple-like temporary with frequent numeric access including index 4. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "g@362:6",
+      "oldName": "g",
+      "newName": "upstreamGetterResult",
+      "reason": "Call result with member .u and get-related hint suggests upstream/getter-linked object. (low_confidence<0.7)",
+      "confidence": 0.43
+    },
+    {
+      "bindingId": "r@403:8",
+      "oldName": "r",
+      "newName": "tupleSlot5Value",
+      "reason": "Indexed temporary from helper call (k), primarily tuple-like access pattern. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "u@410:6",
+      "oldName": "u",
+      "newName": "listenerRegistration",
+      "reason": "Call result exposing multiple small members (l/t/u) and get-hint fits registration/subscription-style object. (low_confidence<0.7)",
+      "confidence": 0.4
+    },
+    {
+      "bindingId": "e@580:26",
+      "oldName": "e",
+      "newName": "getContext",
+      "reason": "Function parameter heavily used via .get member; likely context API carrying get method. (action_name_non_function)",
+      "confidence": 0.79
+    },
+    {
+      "bindingId": "_@659:8",
+      "oldName": "_",
+      "newName": "atomStateRecord",
+      "reason": "Call via g with members c/m/u suggests compact internal state record for atom bookkeeping. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "D@669:8",
+      "oldName": "D",
+      "newName": "versionedValue",
+      "reason": "Call result with d/v members often indicates data + version/value pair in internals. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "n@697:6",
+      "oldName": "n",
+      "newName": "cleanupRegistry",
+      "reason": "Uses get/delete and created from call; likely map/registry used for cleanup tracking. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "n@1010:4",
+      "oldName": "n",
+      "newName": "invokeOnce",
+      "reason": "Local function with very limited references; likely tiny control helper. Name remains intentionally generic. (low_confidence<0.7)",
+      "confidence": 0.32
+    },
+    {
+      "bindingId": "a@1017:4",
+      "oldName": "a",
+      "newName": "runCleanup",
+      "reason": "Local function value with very few references in a function-heavy control path; likely a small cleanup/execution helper. (low_confidence<0.7)",
+      "confidence": 0.5
+    },
+    {
+      "bindingId": "a@1126:4",
+      "oldName": "a",
+      "newName": "cancelRetry",
+      "reason": "Nearby retryer setup suggests a local function controlling cancellation/retry flow. (low_confidence<0.7)",
+      "confidence": 0.59
+    },
+    {
+      "bindingId": "l@1139:4",
+      "oldName": "l",
+      "newName": "pauseRetry",
+      "reason": "Short local function in retry lifecycle region; likely pause-related control helper. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "u@1143:4",
+      "oldName": "u",
+      "newName": "continueRetry",
+      "reason": "Companion lifecycle helper likely paired with pause/cancel behavior. (low_confidence<0.7)",
+      "confidence": 0.52
+    },
+    {
+      "bindingId": "f@1147:4",
+      "oldName": "f",
+      "newName": "scheduleRetry",
+      "reason": "Called function with several references in retry logic block; likely scheduling next attempt. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "p@1150:4",
+      "oldName": "p",
+      "newName": "notifyFailure",
+      "reason": "Small helper in same region likely emits failure callback/state update. (low_confidence<0.7)",
+      "confidence": 0.46
+    },
+    {
+      "bindingId": "m@1159:4",
+      "oldName": "m",
+      "newName": "runAttempt",
+      "reason": "Core called helper in retry loop likely executes one fetch attempt. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "a@1422:8",
+      "oldName": "a",
+      "newName": "fetchContext",
+      "reason": "Local object includes fetchOptions/fetchFn/options and is passed through fetch execution path. (action_name_non_function)",
+      "confidence": 0.8
+    },
+    {
+      "bindingId": "e@1408:14",
+      "oldName": "e",
+      "newName": "createAbortSignal",
+      "reason": "Initialized from helper call in fetch setup zone; likely signal/abort utility generator. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "d@2014:12",
+      "oldName": "d",
+      "newName": "executeFetch",
+      "reason": "Inner function helper in fetch callback likely triggers the actual execution path. (low_confidence<0.7)",
+      "confidence": 0.57
+    },
+    {
+      "bindingId": "t@2133:8",
+      "oldName": "t",
+      "newName": "notifyObservers",
+      "reason": "Small local function in class method likely encapsulates notification side effect. (low_confidence<0.7)",
+      "confidence": 0.51
+    },
+    {
+      "bindingId": "e@3080:12",
+      "oldName": "e",
+      "newName": "nodeChain",
+      "reason": "Parameter has chain and node members; appears to represent traversal/linked structure input. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "r@3715:10",
+      "oldName": "r",
+      "newName": "setPrototype",
+      "reason": "Loaded via require and accessed with size/set; likely Set-related constructor/prototype reference. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "c@4307:6",
+      "oldName": "c",
+      "newName": "createConversationThread",
+      "reason": "Initialized by zn(...) and called as function; profile hints emphasize conversation/thread semantics. (low_confidence<0.7)",
+      "confidence": 0.55
+    },
+    {
+      "bindingId": "o@4351:6",
+      "oldName": "o",
+      "newName": "jrValue",
+      "reason": "Initialized from a call to Jr and then reused briefly; neutral callee-derived name is safest without more context. (low_confidence<0.7)",
+      "confidence": 0.43
+    },
+    {
+      "bindingId": "s@4352:6",
+      "oldName": "s",
+      "newName": "vrValue",
+      "reason": "Initialized from vr() with minimal behavioral hints; callee-derived placeholder preserves conservative intent. (low_confidence<0.7)",
+      "confidence": 0.43
+    },
+    {
+      "bindingId": "c@4353:6",
+      "oldName": "c",
+      "newName": "orValue",
+      "reason": "Initialized from Or(); limited usage suggests a short-lived computed value. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "r@4393:6",
+      "oldName": "r",
+      "newName": "wrValue",
+      "reason": "Initialized from wr() with little semantic evidence; callee-derived local name is conservative. (low_confidence<0.7)",
+      "confidence": 0.42
+    },
+    {
+      "bindingId": "t@4419:6",
+      "oldName": "t",
+      "newName": "resultTuple",
+      "reason": "Indexed at positions 0..2, indicating tuple-like return data. (low_confidence<0.7)",
+      "confidence": 0.65
+    },
+    {
+      "bindingId": "t@4435:34",
+      "oldName": "t",
+      "newName": "cacheNode",
+      "reason": "Uses parent/getKey/retain/id, which strongly suggests a retained keyed node in a cache/tree structure. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "a@4551:6",
+      "oldName": "a",
+      "newName": "storeAccess",
+      "reason": "Exposes get/set behavior and is initialized from get-like call; likely an accessor object. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "n@4606:6",
+      "oldName": "n",
+      "newName": "resultTuple4",
+      "reason": "Indexed at positions 0..3, indicating a 4-item tuple result. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "r@5358:6",
+      "oldName": "r",
+      "newName": "issueContext",
+      "reason": "Holds message/inst/continue/input-related fields used while processing an issue. (low_confidence<0.7)",
+      "confidence": 0.64
+    },
+    {
+      "bindingId": "r@5432:4",
+      "oldName": "r",
+      "newName": "runCheck",
+      "reason": "Function-valued local used as callable helper in validation flow. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "r@5768:10",
+      "oldName": "r",
+      "newName": "formatRule",
+      "reason": "Local object references format/minimum/maximum/pattern, consistent with a normalized rule for string format checks. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "e@6052:10",
+      "oldName": "e",
+      "newName": "pathString",
+      "reason": "Class method param is split(), likely processing a delimited path/text input. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "a@6135:23",
+      "oldName": "a",
+      "newName": "parseOptions",
+      "reason": "References skipChecks/direction/async, which looks like parse traversal options. (action_name_non_function)",
+      "confidence": 0.85
+    },
+    {
+      "bindingId": "o@6150:12",
+      "oldName": "o",
+      "newName": "parsePromise",
+      "reason": "Initialized from parse call and consumed with then, indicating async parse result. (action_name_non_function)",
+      "confidence": 0.88
+    },
+    {
+      "bindingId": "i@6767:6",
+      "oldName": "i",
+      "newName": "firstMatch",
+      "reason": "Result of filter() then index 0 access pattern suggests selecting first matching item. (indexed_value_non_tuple_name)",
+      "confidence": 0.77
+    },
+    {
+      "bindingId": "e@6910:12",
+      "oldName": "e",
+      "newName": "entries",
+      "reason": "Function parameter mainly inspected by length; likely an array/list of entries. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "r@6972:6",
+      "oldName": "r",
+      "newName": "parseResult",
+      "reason": "Contains valid/data/mergeErrorPath from ps() call, matching parsed result object. (action_name_non_function)",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "e@7314:23",
+      "oldName": "e",
+      "newName": "parseResult",
+      "reason": "Referenced via `.value` and `.issues`, consistent with a parse/validation result object. (action_name_non_function)",
+      "confidence": 0.74
+    },
+    {
+      "bindingId": "t@7346:25",
+      "oldName": "t",
+      "newName": "ioPair",
+      "reason": "Has `.in` and `.out` members; likely an input/output pair wrapper. (low_confidence<0.7)",
+      "confidence": 0.61
+    },
+    {
+      "bindingId": "t@7441:10",
+      "oldName": "t",
+      "newName": "itemById",
+      "reason": "Comes from `get(...)` and then `.id` is used. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "n@7924:5",
+      "oldName": "n",
+      "newName": "parseContext",
+      "reason": "Carries `addIssue`, `issues`, and `value`, matching parse context usage. (action_name_non_function)",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "e@7973:10",
+      "oldName": "e",
+      "newName": "fieldIssue",
+      "reason": "Uses `.name`, `.message`, `.issues`; likely issue formatting/aggregation item. (low_confidence<0.7)",
+      "confidence": 0.62
+    },
+    {
+      "bindingId": "n@8504:21",
+      "oldName": "n",
+      "newName": "parseContext",
+      "reason": "Again exposes `addIssue`, `issues`, and `value` in validation flow. (action_name_non_function)",
+      "confidence": 0.86
+    },
+    {
+      "bindingId": "t@8977:6",
+      "oldName": "t",
+      "newName": "firstCapture",
+      "reason": "Assigned from match(...)[1], indicating first regex capture group. (indexed_value_non_tuple_name)",
+      "confidence": 0.87
+    },
+    {
+      "bindingId": "r@8979:4",
+      "oldName": "r",
+      "newName": "normalizedValue",
+      "reason": "Derived through toLowerCase() and then matched. (low_confidence<0.7)",
+      "confidence": 0.68
+    },
+    {
+      "bindingId": "i@8980:4",
+      "oldName": "i",
+      "newName": "secondCapture",
+      "reason": "Assigned from match(...)[1] in nearby parsing logic. (indexed_value_non_tuple_name)",
+      "confidence": 0.84
+    },
+    {
+      "bindingId": "e@9128:12",
+      "oldName": "e",
+      "newName": "messagePayload",
+      "reason": "Contains body, anchor, screenshot, attachedImages, viewport metadata. (low_confidence<0.7)",
+      "confidence": 0.69
+    },
+    {
+      "bindingId": "t@9935:6",
+      "oldName": "t",
+      "newName": "execCaptures",
+      "reason": "Comes from regex exec() and uses indexed capture positions [1]/[2]. (indexed_value_non_tuple_name)",
+      "confidence": 0.9
+    },
+    {
+      "bindingId": "e@10233:25",
+      "oldName": "e",
+      "newName": "inputStr",
+      "reason": "Single string-like parameter (`length`, `charCodeAt`, `slice`) in a helper function. (low_confidence<0.7)",
+      "confidence": 0.67
+    },
+    {
+      "bindingId": "e@10252:26",
+      "oldName": "e",
+      "newName": "baseStr",
+      "reason": "String-like first parameter in a two-argument string helper. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "t@10252:29",
+      "oldName": "t",
+      "newName": "compareStr",
+      "reason": "Second string-like parameter (`length`, `charCodeAt`) used against the first string. (low_confidence<0.7)",
+      "confidence": 0.66
+    },
+    {
+      "bindingId": "t@10661:6",
+      "oldName": "t",
+      "newName": "matchGroups",
+      "reason": "Array-like indexed destructuring (0..5) from a call result strongly suggests regex or token match groups. (low_confidence<0.7)",
+      "confidence": 0.58
+    },
+    {
+      "bindingId": "t@10683:6",
+      "oldName": "t",
+      "newName": "matchParts",
+      "reason": "Array-like indexed extraction (0..3) from call result; likely parsed segments. (low_confidence<0.7)",
+      "confidence": 0.56
+    },
+    {
+      "bindingId": "t@11056:6",
+      "oldName": "t",
+      "newName": "dispatchTuple",
+      "reason": "Heavily indexed array-like result (0..9), likely internal hook tuple/state machine output. (low_confidence<0.7)",
+      "confidence": 0.45
+    },
+    {
+      "bindingId": "n@11167:6",
+      "oldName": "n",
+      "newName": "resultTuple",
+      "reason": "Indexed array-like initializer (0..4), likely a local destructured helper tuple. (low_confidence<0.7)",
+      "confidence": 0.49
+    }
+  ],
+  "renameMode": "applied",
+  "outputPath": "readable/vscode-api-D-CkvzxH.js"
+}
